@@ -1,0 +1,25 @@
+{
+  "cwd": "C:\\dev\\CourtVision",
+  "head": "ea82dbff80c3948ffcd0c0f46b615ad55c81b008",
+  "python": "3.12.14",
+  "source_sha256": {
+    "cv/src/candidate_tracker.py": "c8733eaa037afe6238ff3a5adfa4d50c1f1becaab5be09643c535eb9b2271c3d",
+    "cv/src/shots.py": "f06c32b15d41b5ed2bd1297d0f572b94e52b3ce227a0b59aa5f7aa07153c1730",
+    "cv/src/tracker.py": "303739a757e69740cee705f27d4d73785753beb16b449b30a16a4d28f3cd8491",
+    "cv/src/contract.py": "b258adb8f566a5889d276ccc0637f572c75b5fbcf108259c69c6c9c85d4fbbe0",
+    "cv/src/pipeline.py": "0515dc56c7cfae3cdffccaea0cefeec78700b65d68e68d681065ed1b380d94f6",
+    "cv/src/scenes.py": "3999082e869dc19b2800d276956a868f2a894b697c9c6bcbade11a876aedba6a",
+    "cv/tests/test_acquisition_evidence.py": "cdc0eadc031c948b675460af777d29a14090a87987b851b1602ac8265219f8fa",
+    "cv/tests/fixtures/acquisition_miss.json": "974fc1a6bf2fa265bec20cefc413b8026475c3a4c500d3d832803cdd8d730dda",
+    "tools/accuracy_replay.py": "09b7bad97d045c2e914af41affbcaaee8f253da6e82223fa93b9d6b5cbe4fbe1",
+    "tools/accuracy_regression.py": "b66bc7c05633e02ba1473240ffc5823b00980dd9e73774a4ca88c77d72c778f2"
+  },
+  "before_sha256": {
+    "candidate_before.py": "d6dc94aff038edf54242243ab7bcdbdcb4ef53d1a789777700c5a8e1fad8ebaa",
+    "shots_before.py": "430557078cdf4f967a55a10d69e6a116d73e73be75c350f8d16817bbac7cd63e"
+  },
+  "data_logs": [
+    "data\\phone-staging-2026-11-27\\app-data\\jobs\\fd7fc5e7-e983-4edf-b8db-a61f13afdff0\\attempt-1\\detections.jsonl"
+  ],
+  "scene_scope": "Historical detections replay only; no image scene detector in ablation. Coordinator owns image boundary pipeline; no COU-8 edits there."
+}

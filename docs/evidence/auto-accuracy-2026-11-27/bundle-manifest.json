@@ -1,0 +1,386 @@
+{
+  "archive_sha256": "c4edfb675c801387b0a6e37937a7aef6079a21fbe52a0d700f1d3967d574aca0",
+  "archive_bytes": 1243467,
+  "files": {
+    "cv/experiments/shot-review.json": {
+      "bytes": 2041,
+      "sha256": "bc637ea3d45135084cbc58c4584d0dbc4b16be8225ab740c234fa6a70020b494"
+    },
+    "cv/experiments/threepointshootout25-review.json": {
+      "bytes": 1620,
+      "sha256": "0bd1f827dd9476ba747099fc0d238dba4e8fabae62fb4290e046e6bb0ed25c44"
+    },
+    "cv/output/m3-made/recovered-detections/detections.jsonl": {
+      "bytes": 28516,
+      "sha256": "629c8c2bb19fe3dfa1992f3adf834863676ca60579ed87a6923758e4fb5de1f3"
+    },
+    "cv/output/m3-made/recovered-detections/summary.json": {
+      "bytes": 658,
+      "sha256": "152b9079b172822fb7d6d9c48bc9a802fc8cc4eb45a75dfc66adacd4090fc761"
+    },
+    "cv/output/m3-miss/recovered-detections/detections.jsonl": {
+      "bytes": 31513,
+      "sha256": "f7e07915a9db4205bedac8cb7405a1959f22942bf36f515cfde66a058b89b811"
+    },
+    "cv/output/m3-miss/recovered-detections/summary.json": {
+      "bytes": 660,
+      "sha256": "4c4d3b05c09852ded4fa94faad97356a587ded47fb3f559a56863a560020fbb9"
+    },
+    "cv/output/m3-threepointshootout25/model-detections/detections.jsonl": {
+      "bytes": 1163043,
+      "sha256": "a717fd5e0578cc520424e93117223b94db84cbe374f8a8ad82350df8e0a5c933"
+    },
+    "cv/output/m3-threepointshootout25/model-detections/summary.json": {
+      "bytes": 364,
+      "sha256": "89493b5646990731768ffbfd4ae03f64f7f6f62ed6b81df8d53743776a9929ad"
+    },
+    "cv/output/m3-threepointshootout25/recovered-detections/detections.jsonl": {
+      "bytes": 1163020,
+      "sha256": "c751f9c6d793f3ab14d16bd25fed323ab7a4f3cf98f7913803b431cbeb0e4c24"
+    },
+    "cv/output/m3-threepointshootout25/recovered-detections/summary.json": {
+      "bytes": 662,
+      "sha256": "4ff042accc1750fe454e92e5eab4d4e7b934596f7e9aa134846c95acfbebf9a6"
+    },
+    "cv/output/threemade/detections.jsonl": {
+      "bytes": 27728,
+      "sha256": "35635a7e9b8d88a6d37235823ac087e7f04f0754c9077724929122dfc104e0ff"
+    },
+    "cv/output/threemade/summary.json": {
+      "bytes": 360,
+      "sha256": "e349edcde6c6afc94da0290fa5a21d64cd3a91ebf4378ce1ce7dff038edf5fdf"
+    },
+    "cv/output/threemiss/detections.jsonl": {
+      "bytes": 29712,
+      "sha256": "41d6da4a58fe76b0443a1b7b02acdfd212bd392416a2f382a3ba4fdb11ea1c34"
+    },
+    "cv/output/threemiss/summary.json": {
+      "bytes": 361,
+      "sha256": "fba83e448b478c5030573aa4ff94bdb4e3cdb29f627f4c31fc543c00e169bd4d"
+    },
+    "cv/src/candidate_tracker.py": {
+      "bytes": 7835,
+      "sha256": "c8733eaa037afe6238ff3a5adfa4d50c1f1becaab5be09643c535eb9b2271c3d"
+    },
+    "cv/src/shots.py": {
+      "bytes": 8206,
+      "sha256": "f06c32b15d41b5ed2bd1297d0f572b94e52b3ce227a0b59aa5f7aa07153c1730"
+    },
+    "cv/tests/fixtures/acquisition_miss.json": {
+      "bytes": 69077,
+      "sha256": "974fc1a6bf2fa265bec20cefc413b8026475c3a4c500d3d832803cdd8d730dda"
+    },
+    "cv/tests/test_acquisition_evidence.py": {
+      "bytes": 4049,
+      "sha256": "cdc0eadc031c948b675460af777d29a14090a87987b851b1602ac8265219f8fa"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/candidate_before.py": {
+      "bytes": 6257,
+      "sha256": "d6dc94aff038edf54242243ab7bcdbdcb4ef53d1a789777700c5a8e1fad8ebaa"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/cv-tests.log": {
+      "bytes": 10765,
+      "sha256": "0ea4a97845d94d6b8e69c7afb70e48d389b829bda95e0df185f1ca37b206d5e5"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/full-tests-host.json": {
+      "bytes": 463,
+      "sha256": "63f3238d16b9aebd4398edced17d10f3c2a180cb6a7df3ab6c3e6505beedf596"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/full-tests-host.log": {
+      "bytes": 17813,
+      "sha256": "3ea76da4de239de32c39005805eb96334bd5c48e050b9242d0585c85d2fa5905"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/full-tests.json": {
+      "bytes": 462,
+      "sha256": "ed6d5b213c1fd1ded9be6d2747698a3c0ad5c620574aba7702cb74402a426e11"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/full-tests.log": {
+      "bytes": 16744,
+      "sha256": "5e744d503cd34a9d7529c2b971d067e44d4a5a6c999d1c09562775d834e30a08"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/provenance.json": {
+      "bytes": 1669,
+      "sha256": "4ff4c01952e16bcd4b5a0f9ac605755a71f959f13fc90c5b319f81cf04ad0e68"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/regression-final/after.log": {
+      "bytes": 268,
+      "sha256": "ed7585f643d3dfbf9385f7d2e66141b8169bd5237f565f2c52e819e4a1f7945a"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/regression-final/before.log": {
+      "bytes": 895,
+      "sha256": "14d5b9038821b9b3f8f7dd3d6d11047d9af89c98b499b66932b8948d334453af"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/regression-final/results.json": {
+      "bytes": 479,
+      "sha256": "d1a808e8dca74f5e48e7f74fe97c85a5eb2e1847086bffdc22df083f4d540cba"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/regression-final/shots_only.log": {
+      "bytes": 895,
+      "sha256": "ae595afe90c3b4073d32d2609af049b5c552d7752a02e632be5db000ec358a9d"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/regression-final/tracker_only.log": {
+      "bytes": 895,
+      "sha256": "61cc85ee92a96b82bc01f30d7098021d848dee9b3b1f6253df0ebc17a86917ef"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/report.md": {
+      "bytes": 11093,
+      "sha256": "9e47080d45070398de33fca35dc316395a978405b19596a382c8f41e9a971cb7"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/shots_before.py": {
+      "bytes": 7091,
+      "sha256": "430557078cdf4f967a55a10d69e6a116d73e73be75c350f8d16817bbac7cd63e"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/0-threemade-baseline-states.jsonl": {
+      "bytes": 5614,
+      "sha256": "e18aa699222725b3334ff868ae746c21e73c0c3ac1c68694b2dceb038ca95349"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/0-threemade-baseline-tracks.jsonl": {
+      "bytes": 29714,
+      "sha256": "543830f5981ffab99bbc89d71518acf30ee84a30d8f5d687aa84022fb2c03600"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/0-threemade-candidate_after-states.jsonl": {
+      "bytes": 5614,
+      "sha256": "e18aa699222725b3334ff868ae746c21e73c0c3ac1c68694b2dceb038ca95349"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/0-threemade-candidate_after-tracks.jsonl": {
+      "bytes": 30812,
+      "sha256": "047e1738af95586a35c9dccab8f4be6659892075907b4f7321d47cf7e7ef4be0"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/0-threemade-candidate_before-states.jsonl": {
+      "bytes": 5614,
+      "sha256": "e18aa699222725b3334ff868ae746c21e73c0c3ac1c68694b2dceb038ca95349"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/0-threemade-candidate_before-tracks.jsonl": {
+      "bytes": 30812,
+      "sha256": "047e1738af95586a35c9dccab8f4be6659892075907b4f7321d47cf7e7ef4be0"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/0-threemade-shots_only-states.jsonl": {
+      "bytes": 5614,
+      "sha256": "e18aa699222725b3334ff868ae746c21e73c0c3ac1c68694b2dceb038ca95349"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/0-threemade-shots_only-tracks.jsonl": {
+      "bytes": 30812,
+      "sha256": "047e1738af95586a35c9dccab8f4be6659892075907b4f7321d47cf7e7ef4be0"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/0-threemade-tracker_only-states.jsonl": {
+      "bytes": 5614,
+      "sha256": "e18aa699222725b3334ff868ae746c21e73c0c3ac1c68694b2dceb038ca95349"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/0-threemade-tracker_only-tracks.jsonl": {
+      "bytes": 30812,
+      "sha256": "047e1738af95586a35c9dccab8f4be6659892075907b4f7321d47cf7e7ef4be0"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/1-threemiss-baseline-states.jsonl": {
+      "bytes": 6298,
+      "sha256": "207ba8b73208397a59d5a5a68af6be23f9c1a27d7a3b2daed35dd17280de958d"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/1-threemiss-baseline-tracks.jsonl": {
+      "bytes": 32039,
+      "sha256": "132471af1f8b06fd25fb5395ed4be561b77334bf7feff303a2bccda5744e0778"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/1-threemiss-candidate_after-states.jsonl": {
+      "bytes": 6298,
+      "sha256": "207ba8b73208397a59d5a5a68af6be23f9c1a27d7a3b2daed35dd17280de958d"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/1-threemiss-candidate_after-tracks.jsonl": {
+      "bytes": 34491,
+      "sha256": "6c1b4860643300e5787af5f4395ac26aed05af4158a0ed75e0e5deb4fc23ee96"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/1-threemiss-candidate_before-states.jsonl": {
+      "bytes": 6298,
+      "sha256": "207ba8b73208397a59d5a5a68af6be23f9c1a27d7a3b2daed35dd17280de958d"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/1-threemiss-candidate_before-tracks.jsonl": {
+      "bytes": 34491,
+      "sha256": "6c1b4860643300e5787af5f4395ac26aed05af4158a0ed75e0e5deb4fc23ee96"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/1-threemiss-shots_only-states.jsonl": {
+      "bytes": 6298,
+      "sha256": "207ba8b73208397a59d5a5a68af6be23f9c1a27d7a3b2daed35dd17280de958d"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/1-threemiss-shots_only-tracks.jsonl": {
+      "bytes": 34491,
+      "sha256": "6c1b4860643300e5787af5f4395ac26aed05af4158a0ed75e0e5deb4fc23ee96"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/1-threemiss-tracker_only-states.jsonl": {
+      "bytes": 6298,
+      "sha256": "207ba8b73208397a59d5a5a68af6be23f9c1a27d7a3b2daed35dd17280de958d"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/1-threemiss-tracker_only-tracks.jsonl": {
+      "bytes": 34491,
+      "sha256": "6c1b4860643300e5787af5f4395ac26aed05af4158a0ed75e0e5deb4fc23ee96"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/2-threepointshootout25-baseline-states.jsonl": {
+      "bytes": 139394,
+      "sha256": "5027967d5a367dee0159f9021dc7d494d534c41652ccb1626252dc4806d1cd2c"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/2-threepointshootout25-baseline-tracks.jsonl": {
+      "bytes": 765296,
+      "sha256": "261c451dde0855b114ba17a5f2177ee08f49104c71c664a09db0d830cfd7baae"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/2-threepointshootout25-candidate_after-states.jsonl": {
+      "bytes": 140590,
+      "sha256": "c1f2b9e692095f77cd48295efce24b0865fcb96448203d243867e8d7631d1cd5"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/2-threepointshootout25-candidate_after-tracks.jsonl": {
+      "bytes": 814546,
+      "sha256": "ee7909d52101feac6b4ffc04ab86af0ab2324fd6f715412eb3d4538195e7ea1b"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/2-threepointshootout25-candidate_before-states.jsonl": {
+      "bytes": 140560,
+      "sha256": "d2230485f89b871e936a2dab3a5743c5c1cf3aa9cf242661985b93a4d6d4f8c3"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/2-threepointshootout25-candidate_before-tracks.jsonl": {
+      "bytes": 768812,
+      "sha256": "d9696d84de51e0f5c94746f142902ab8647a1b6990110877fc8dd44d3f6e096a"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/2-threepointshootout25-shots_only-states.jsonl": {
+      "bytes": 140560,
+      "sha256": "d2230485f89b871e936a2dab3a5743c5c1cf3aa9cf242661985b93a4d6d4f8c3"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/2-threepointshootout25-shots_only-tracks.jsonl": {
+      "bytes": 768812,
+      "sha256": "d9696d84de51e0f5c94746f142902ab8647a1b6990110877fc8dd44d3f6e096a"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/2-threepointshootout25-tracker_only-states.jsonl": {
+      "bytes": 140560,
+      "sha256": "d2230485f89b871e936a2dab3a5743c5c1cf3aa9cf242661985b93a4d6d4f8c3"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/2-threepointshootout25-tracker_only-tracks.jsonl": {
+      "bytes": 814546,
+      "sha256": "ee7909d52101feac6b4ffc04ab86af0ab2324fd6f715412eb3d4538195e7ea1b"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/3-threemade-baseline-states.jsonl": {
+      "bytes": 5665,
+      "sha256": "e339c88a75000cd2b08aa30840c2a574344bd003e6db910d8db302ff94244bcb"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/3-threemade-baseline-tracks.jsonl": {
+      "bytes": 30140,
+      "sha256": "d77e13b93deb705d65d3985520741cbeb371973e0afc173dd5e4fcfdfe835963"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/3-threemade-candidate_after-states.jsonl": {
+      "bytes": 5614,
+      "sha256": "e18aa699222725b3334ff868ae746c21e73c0c3ac1c68694b2dceb038ca95349"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/3-threemade-candidate_after-tracks.jsonl": {
+      "bytes": 30812,
+      "sha256": "047e1738af95586a35c9dccab8f4be6659892075907b4f7321d47cf7e7ef4be0"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/3-threemade-candidate_before-states.jsonl": {
+      "bytes": 5614,
+      "sha256": "e18aa699222725b3334ff868ae746c21e73c0c3ac1c68694b2dceb038ca95349"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/3-threemade-candidate_before-tracks.jsonl": {
+      "bytes": 30812,
+      "sha256": "047e1738af95586a35c9dccab8f4be6659892075907b4f7321d47cf7e7ef4be0"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/3-threemade-shots_only-states.jsonl": {
+      "bytes": 5614,
+      "sha256": "e18aa699222725b3334ff868ae746c21e73c0c3ac1c68694b2dceb038ca95349"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/3-threemade-shots_only-tracks.jsonl": {
+      "bytes": 30812,
+      "sha256": "047e1738af95586a35c9dccab8f4be6659892075907b4f7321d47cf7e7ef4be0"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/3-threemade-tracker_only-states.jsonl": {
+      "bytes": 5614,
+      "sha256": "e18aa699222725b3334ff868ae746c21e73c0c3ac1c68694b2dceb038ca95349"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/3-threemade-tracker_only-tracks.jsonl": {
+      "bytes": 30812,
+      "sha256": "047e1738af95586a35c9dccab8f4be6659892075907b4f7321d47cf7e7ef4be0"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/4-threemiss-baseline-states.jsonl": {
+      "bytes": 6335,
+      "sha256": "7522997de62b0f1a2080d991df86837e1b13c12c5767a1d0c080fe456ab6480b"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/4-threemiss-baseline-tracks.jsonl": {
+      "bytes": 33082,
+      "sha256": "5fb493ae1705ec06a6534f647a352d34243ea35bcee02e7f674574bb225b0293"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/4-threemiss-candidate_after-states.jsonl": {
+      "bytes": 6331,
+      "sha256": "e542eff19634fbf17b111ce99adf4cacb36ef823b9903cb0f99cc823acbc4bed"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/4-threemiss-candidate_after-tracks.jsonl": {
+      "bytes": 36995,
+      "sha256": "24243bef2e9c9b58966e02b9ca34ea70efed3880b298df363f7d6e25a69f4b97"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/4-threemiss-candidate_before-states.jsonl": {
+      "bytes": 6338,
+      "sha256": "74239839720444436737016709450f1ca3178af8ad6ea952d24704fba28af347"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/4-threemiss-candidate_before-tracks.jsonl": {
+      "bytes": 35991,
+      "sha256": "3293cf802c10a7f54ef8e7aaf906849e0e22554dd90b4074e68a56a54fc03e08"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/4-threemiss-shots_only-states.jsonl": {
+      "bytes": 6338,
+      "sha256": "74239839720444436737016709450f1ca3178af8ad6ea952d24704fba28af347"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/4-threemiss-shots_only-tracks.jsonl": {
+      "bytes": 35991,
+      "sha256": "3293cf802c10a7f54ef8e7aaf906849e0e22554dd90b4074e68a56a54fc03e08"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/4-threemiss-tracker_only-states.jsonl": {
+      "bytes": 6338,
+      "sha256": "74239839720444436737016709450f1ca3178af8ad6ea952d24704fba28af347"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/4-threemiss-tracker_only-tracks.jsonl": {
+      "bytes": 36995,
+      "sha256": "24243bef2e9c9b58966e02b9ca34ea70efed3880b298df363f7d6e25a69f4b97"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/5-threepointshootout25-baseline-states.jsonl": {
+      "bytes": 139400,
+      "sha256": "a01fe0c81394daf90b237ecb06b7c145f51ea12a99b98e6800a4b796944c87d8"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/5-threepointshootout25-baseline-tracks.jsonl": {
+      "bytes": 764276,
+      "sha256": "885fc8031634e3b7797e89461d7eac0a462911c630e863bdd15d04e920556650"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/5-threepointshootout25-candidate_after-states.jsonl": {
+      "bytes": 140600,
+      "sha256": "b467d08921cd44629f26a44e9b7d43c646b0388d5fdf40cc1f8393d04e1d01e0"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/5-threepointshootout25-candidate_after-tracks.jsonl": {
+      "bytes": 816265,
+      "sha256": "29c478e7bbb06e615b014451da3792cd539f2c51a53ea1b2966536d04d5ac6a7"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/5-threepointshootout25-candidate_before-states.jsonl": {
+      "bytes": 140570,
+      "sha256": "a8a83107750a3f771fea4732c344b40fe0593f1bcee9aa6a6739aaa61130e86c"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/5-threepointshootout25-candidate_before-tracks.jsonl": {
+      "bytes": 770531,
+      "sha256": "d9e9ae3394610c5edb5df0e6823c7a3cb8df722934ebc114a4b7f813ee315c6f"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/5-threepointshootout25-shots_only-states.jsonl": {
+      "bytes": 140570,
+      "sha256": "a8a83107750a3f771fea4732c344b40fe0593f1bcee9aa6a6739aaa61130e86c"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/5-threepointshootout25-shots_only-tracks.jsonl": {
+      "bytes": 770531,
+      "sha256": "d9e9ae3394610c5edb5df0e6823c7a3cb8df722934ebc114a4b7f813ee315c6f"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/5-threepointshootout25-tracker_only-states.jsonl": {
+      "bytes": 140570,
+      "sha256": "a8a83107750a3f771fea4732c344b40fe0593f1bcee9aa6a6739aaa61130e86c"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/5-threepointshootout25-tracker_only-tracks.jsonl": {
+      "bytes": 816265,
+      "sha256": "29c478e7bbb06e615b014451da3792cd539f2c51a53ea1b2966536d04d5ac6a7"
+    },
+    "docs/evidence/auto-accuracy-2026-11-27/verified/report.json": {
+      "bytes": 705822,
+      "sha256": "bef3bfc5e1543ce93fb09316d66a894801a00ffa325585e1a96d912830d3c072"
+    },
+    "tools/accuracy_regression.py": {
+      "bytes": 2043,
+      "sha256": "b66bc7c05633e02ba1473240ffc5823b00980dd9e73774a4ca88c77d72c778f2"
+    },
+    "tools/accuracy_replay.py": {
+      "bytes": 8273,
+      "sha256": "09b7bad97d045c2e914af41affbcaaee8f253da6e82223fa93b9d6b5cbe4fbe1"
+    }
+  }
+}

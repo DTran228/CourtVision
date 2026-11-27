@@ -1,0 +1,17 @@
+test_saved_miss_preserves_observed_rim_crossing (cv.tests.test_acquisition_evidence.AcquisitionEvidenceTests.test_saved_miss_preserves_observed_rim_crossing) ... FAIL
+
+======================================================================
+FAIL: test_saved_miss_preserves_observed_rim_crossing (cv.tests.test_acquisition_evidence.AcquisitionEvidenceTests.test_saved_miss_preserves_observed_rim_crossing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\dev\CourtVision\cv\tests\test_acquisition_evidence.py", line 30, in test_saved_miss_preserves_observed_rim_crossing
+    self.assertEqual(event["outcome"], "possible_miss")
+AssertionError: 'unknown' != 'possible_miss'
+- unknown
++ possible_miss
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.006s
+
+FAILED (failures=1)

@@ -14,12 +14,15 @@ class CandidateTracker:
         self.selected = None
         self.previous_hoop = None
         self.last_time = None
+        self.frame_number = -1
         self.trail = deque(maxlen=max(2, round(fps*.5)))
 
     def update(self, detections, timestamp, shot_active=False):
         if self.last_time is not None and timestamp <= self.last_time:
             raise ValueError("Timestamps must increase")
         self.last_time = timestamp
+        self.frame_number += 1
+        previous_selected = self.selected
         hoops = [d for d in detections if d["class"] == "hoop"]
         hoop = max(hoops, key=lambda d: d["confidence"] or 0) if hoops else None
         if hoop:
@@ -85,8 +88,21 @@ class CandidateTracker:
             ident = self.next_id
             self.next_id += 1
             self.tracks[ident] = {"center": center, "time": timestamp, "velocity": [0, 0],
-                                  "size": math.sqrt(max(0, w*h)), "history": deque([(timestamp, center)], maxlen=round(self.fps)+2)}
+                                  "size": math.sqrt(max(0, w*h)), "history": deque([(timestamp, center)], maxlen=round(self.fps)+2),
+                                  "observations": deque(maxlen=max(2, math.ceil(self.fps*self.gap)+1))}
             observed[ident] = ball
+        # Keep actual observations while motion confirms a candidate. Selection
+        # can happen after rim contact; discarding warm-up loses that evidence.
+        for ident, ball in observed.items():
+            observations = self.tracks[ident]["observations"]
+            while observations and (timestamp-observations[0]["timestamp_seconds"] > self.gap+1e-6
+                    or self.frame_number-observations[0]["frame"] > math.floor(self.fps*self.gap)):
+                observations.popleft()
+            observations.append({"frame": self.frame_number, "timestamp_seconds": timestamp,
+                "track": {"track_id": ident, "status": "observed", "center": list(box_center(ball)),
+                          "bbox": ball["bbox"], "confidence": ball["confidence"],
+                          "source": ball.get("source", "model")},
+                "detections": [hoop] if hoop else []})
         if self.selected not in self.tracks:
             self.selected = None
             self.trail.clear()
@@ -116,9 +132,16 @@ class CandidateTracker:
             ball = observed[ident]
             center = list(box_center(ball))
             self.trail.append((round(timestamp*self.fps), center))
-            return {"track_id": ident, "status": "observed", "center": center,
+            result = {"track_id": ident, "status": "observed", "center": center,
                     "predicted_center": predictions.get(ident), "bbox": ball["bbox"],
                     "confidence": ball["confidence"], "source": ball.get("source", "model"), "missing_frames": 0}
+            if ident != previous_selected:
+                # Relative frame offsets survive tracker recreation at scene cuts.
+                result["acquisition_observations"] = [
+                    {"frames_ago": self.frame_number-p["frame"],
+                     "timestamp_seconds": p["timestamp_seconds"], "track": p["track"], "detections": p["detections"]}
+                    for p in list(self.tracks[ident]["observations"])[:-1]]
+            return result
         return self.empty("missing" if ident else "searching", predictions.get(ident))
 
     def empty(self, status, prediction):

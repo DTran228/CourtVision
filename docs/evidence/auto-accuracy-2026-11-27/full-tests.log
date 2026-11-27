@@ -1,0 +1,160 @@
+test_legacy_mode_does_not_consume_warmup (test_acquisition_evidence.AcquisitionEvidenceTests.test_legacy_mode_does_not_consume_warmup) ... ok
+test_observation_buffer_is_bounded_and_emitted_only_on_acquisition (test_acquisition_evidence.AcquisitionEvidenceTests.test_observation_buffer_is_bounded_and_emitted_only_on_acquisition) ... ok
+test_recreated_tracker_uses_global_analyzer_frames (test_acquisition_evidence.AcquisitionEvidenceTests.test_recreated_tracker_uses_global_analyzer_frames) ... ok
+test_saved_miss_preserves_observed_rim_crossing (test_acquisition_evidence.AcquisitionEvidenceTests.test_saved_miss_preserves_observed_rim_crossing) ... ok
+test_warmup_cannot_cross_gap_identity_or_future_frame (test_acquisition_evidence.AcquisitionEvidenceTests.test_warmup_cannot_cross_gap_identity_or_future_frame) ... ok
+test_edited_center_is_rejected (test_analyze_shots.ShotCommandTests.test_edited_center_is_rejected) ... ok
+test_existing_output_is_preserved (test_analyze_shots.ShotCommandTests.test_existing_output_is_preserved) ... ok
+test_extra_log_record_is_rejected (test_analyze_shots.ShotCommandTests.test_extra_log_record_is_rejected) ... ok
+test_misaligned_timestamp_is_rejected (test_analyze_shots.ShotCommandTests.test_misaligned_timestamp_is_rejected) ... ok
+test_valid_logs_produce_event_states_and_review (test_analyze_shots.ShotCommandTests.test_valid_logs_produce_event_states_and_review) ... ok
+test_ambiguous_crossing_breaks_identity (test_candidate_tracker.CandidateTests.test_ambiguous_crossing_breaks_identity) ... ok
+test_camera_cut_resets_selection (test_candidate_tracker.CandidateTests.test_camera_cut_resets_selection) ... ok
+test_locked_track_follows_rebound_without_switching_to_spare (test_candidate_tracker.CandidateTests.test_locked_track_follows_rebound_without_switching_to_spare) ... ok
+test_moving_ball_beats_stationary_spare_at_30_and_60fps (test_candidate_tracker.CandidateTests.test_moving_ball_beats_stationary_spare_at_30_and_60fps) ... ok
+test_non_increasing_time_rejected (test_candidate_tracker.CandidateTests.test_non_increasing_time_rejected) ... ok
+test_predictions_do_not_become_shot_evidence_and_gap_expires (test_candidate_tracker.CandidateTests.test_predictions_do_not_become_shot_evidence_and_gap_expires) ... ok
+test_time_aware_outcomes_and_cooldown_agree_at_30_and_60fps (test_candidate_tracker.CandidateTests.test_time_aware_outcomes_and_cooldown_agree_at_30_and_60fps) ... ok
+test_duplicate_miss_unknown_and_false_positive_have_correct_denominators (test_dataset.DatasetTests.test_duplicate_miss_unknown_and_false_positive_have_correct_denominators) ... ok
+test_frame_selection_includes_missing (test_dataset.DatasetTests.test_frame_selection_includes_missing) ... ok
+test_negative_interval_and_fixed_tolerance (test_dataset.DatasetTests.test_negative_interval_and_fixed_tolerance) ... ok
+test_partial_review_excludes_unreviewed_predictions (test_dataset.DatasetTests.test_partial_review_excludes_unreviewed_predictions) ... ok
+test_session_split_leakage_rejected (test_dataset.DatasetTests.test_session_split_leakage_rejected) ... ok
+test_changed_prediction_file_is_rejected (test_evaluate_review.ReviewTests.test_changed_prediction_file_is_rejected) ... ok
+test_missing_candidate_judgment_is_rejected (test_evaluate_review.ReviewTests.test_missing_candidate_judgment_is_rejected) ... ok
+test_only_selected_split_and_reviewed_frames_are_scored (test_evaluate_review.ReviewTests.test_only_selected_split_and_reviewed_frames_are_scored) ... ok
+test_cutoff_includes_equal_score_and_counts_lost_correct_boxes (test_evaluate_review.ThresholdTests.test_cutoff_includes_equal_score_and_counts_lost_correct_boxes) ... ok
+test_no_correct_candidates_has_undefined_retention (test_evaluate_review.ThresholdTests.test_no_correct_candidates_has_undefined_retention) ... ok
+test_no_surviving_predictions_has_undefined_precision (test_evaluate_review.ThresholdTests.test_no_surviving_predictions_has_undefined_precision) ... ok
+test_crossing_time_takes_precedence_over_start (test_evaluate_shots.ShotEvaluationTests.test_crossing_time_takes_precedence_over_start) ... ok
+test_matching_outcome_and_duplicate_are_separate (test_evaluate_shots.ShotEvaluationTests.test_matching_outcome_and_duplicate_are_separate) ... ok
+test_no_predictions_reports_missed_attempt (test_evaluate_shots.ShotEvaluationTests.test_no_predictions_reports_missed_attempt) ... ok
+test_no_shot_review_window_can_record_a_false_alarm (test_evaluate_shots.ShotEvaluationTests.test_no_shot_review_window_can_record_a_false_alarm) ... ok
+test_overlapping_review_windows_are_rejected (test_evaluate_shots.ShotEvaluationTests.test_overlapping_review_windows_are_rejected) ... ok
+test_unknown_prediction_is_not_a_correct_make (test_evaluate_shots.ShotEvaluationTests.test_unknown_prediction_is_not_a_correct_make) ... ok
+test_unknown_review_does_not_score_outcome (test_evaluate_shots.ShotEvaluationTests.test_unknown_review_does_not_score_outcome) ... ok
+test_unreviewed_times_are_not_false_alarms (test_evaluate_shots.ShotEvaluationTests.test_unreviewed_times_are_not_false_alarms) ... ok
+test_visibility_window_cannot_extend_past_attempt (test_evaluate_shots.ShotEvaluationTests.test_visibility_window_cannot_extend_past_attempt) ... ok
+test_wrong_outcome_is_recorded (test_evaluate_shots.ShotEvaluationTests.test_wrong_outcome_is_recorded) ... ok
+test_long_gap_clears_active_path (test_recovery.MotionRecoveryTests.test_long_gap_clears_active_path) ... ok
+test_missing_frame_does_not_emit_prediction (test_recovery.MotionRecoveryTests.test_missing_frame_does_not_emit_prediction) ... ok
+test_missing_hoop_clears_background (test_recovery.MotionRecoveryTests.test_missing_hoop_clears_background) ... ok
+test_precontact_reversal_is_rejected (test_recovery.MotionRecoveryTests.test_precontact_reversal_is_rejected) ... ok
+test_rebound_after_contact_can_be_followed (test_recovery.MotionRecoveryTests.test_rebound_after_contact_can_be_followed) ... ok
+test_requires_three_descending_observations (test_recovery.MotionRecoveryTests.test_requires_three_descending_observations) ... ok
+test_static_image_never_emits_ball (test_recovery.MotionRecoveryTests.test_static_image_never_emits_ball) ... ok
+test_stationary_color_does_not_start_path (test_recovery.MotionRecoveryTests.test_stationary_color_does_not_start_path) ... ok
+test_cut_breaks_otherwise_plausible_make_in_real_pipeline (test_scenes.SceneTests.test_cut_breaks_otherwise_plausible_make_in_real_pipeline) ... ok
+test_first_frame_is_not_a_boundary_and_large_cut_is (test_scenes.SceneTests.test_first_frame_is_not_a_boundary_and_large_cut_is) ... ok
+test_one_frame_flash_is_withheld_but_does_not_split_scene (test_scenes.SceneTests.test_one_frame_flash_is_withheld_but_does_not_split_scene) ... ok
+test_pan_preserving_colors_is_not_a_hard_cut (test_scenes.SceneTests.test_pan_preserving_colors_is_not_a_hard_cut) ... ok
+test_small_motion_or_brightness_change_is_not_a_cut (test_scenes.SceneTests.test_small_motion_or_brightness_change_is_not_a_cut) ... ok
+test_empty_has_no_fg_percentage (test_shot_results.ResultTests.test_empty_has_no_fg_percentage) ... ok
+test_known_outcomes_produce_counts_and_crossing_timestamp (test_shot_results.ResultTests.test_known_outcomes_produce_counts_and_crossing_timestamp) ... ok
+test_unknown_does_not_become_miss_or_disappear_from_denominator (test_shot_results.ResultTests.test_unknown_does_not_become_miss_or_disappear_from_denominator) ... ok
+test_bounded_gap_keeps_candidate_without_fabricating_evidence (test_shots.GapAndReboundTests.test_bounded_gap_keeps_candidate_without_fabricating_evidence) ... ok
+test_long_gap_is_unknown (test_shots.GapAndReboundTests.test_long_gap_is_unknown) ... ok
+test_one_upward_jitter_is_not_a_rebound (test_shots.GapAndReboundTests.test_one_upward_jitter_is_not_a_rebound) ... ok
+test_upward_rebound_is_possible_miss (test_shots.GapAndReboundTests.test_upward_rebound_is_possible_miss) ... ok
+test_aligned_descent_is_only_a_possible_make (test_shots.ShotTests.test_aligned_descent_is_only_a_possible_make) ... ok
+test_candidate_times_out (test_shots.ShotTests.test_candidate_times_out) ... ok
+test_changed_track_cannot_complete_a_shot (test_shots.ShotTests.test_changed_track_cannot_complete_a_shot) ... ok
+test_cooldown_prevents_duplicate_event (test_shots.ShotTests.test_cooldown_prevents_duplicate_event) ... ok
+test_crossing_needs_a_later_below_hoop_observation (test_shots.ShotTests.test_crossing_needs_a_later_below_hoop_observation) ... ok
+test_edge_crossing_is_unknown (test_shots.ShotTests.test_edge_crossing_is_unknown) ... ok
+test_end_of_video_flushes_unfinished_candidate (test_shots.ShotTests.test_end_of_video_flushes_unfinished_candidate) ... ok
+test_hoop_jump_interrupts_active_candidate (test_shots.ShotTests.test_hoop_jump_interrupts_active_candidate) ... ok
+test_missing_ball_is_unknown_not_a_miss (test_shots.ShotTests.test_missing_ball_is_unknown_not_a_miss) ... ok
+test_missing_hoop_is_unknown (test_shots.ShotTests.test_missing_hoop_is_unknown) ... ok
+test_outside_descent_is_possible_miss (test_shots.ShotTests.test_outside_descent_is_possible_miss) ... ok
+test_upward_motion_and_low_dribbling_do_not_start_candidates (test_shots.ShotTests.test_upward_motion_and_low_dribbling_do_not_start_candidates) ... ok
+test_distance_boundary_is_inclusive_and_trail_is_bounded (test_tracker.TrackerTests.test_distance_boundary_is_inclusive_and_trail_is_bounded) ... ok
+test_empty_start_does_not_invent_track (test_tracker.TrackerTests.test_empty_start_does_not_invent_track) ... ok
+test_expiration_clears_trail_then_reacquires_with_new_id (test_tracker.TrackerTests.test_expiration_clears_trail_then_reacquires_with_new_id) ... ok
+test_far_candidate_cannot_teleport_active_track (test_tracker.TrackerTests.test_far_candidate_cannot_teleport_active_track) ... ok
+test_nearest_candidate_beats_a_distant_high_score (test_tracker.TrackerTests.test_nearest_candidate_beats_a_distant_high_score) ... ok
+test_short_gap_keeps_identity_and_marks_gap_in_trail (test_tracker.TrackerTests.test_short_gap_keeps_identity_and_marks_gap_in_trail) ... ok
+test_start_uses_confidence_and_ignores_hoops (test_tracker.TrackerTests.test_start_uses_confidence_and_ignores_hoops) ... ok
+test_zero_gap_expires_on_first_missing_frame (test_tracker.TrackerTests.test_zero_gap_expires_on_first_missing_frame) ... ok
+test_adjacent_observations_are_connected (test_tracker.TrailDrawingTests.test_adjacent_observations_are_connected) ... ok
+test_missing_interval_is_not_connected (test_tracker.TrailDrawingTests.test_missing_interval_is_not_connected) ... ok
+test_empty_detection_does_not_claim_no_shots (tests.test_automatic_analysis.AutomaticAnalysisTests.test_empty_detection_does_not_claim_no_shots) ... ok
+test_resolved_events_are_not_evidence_of_whole_video_accuracy (tests.test_automatic_analysis.AutomaticAnalysisTests.test_resolved_events_are_not_evidence_of_whole_video_accuracy) ... ok
+test_stored_summary_cannot_certify_automatic_results (tests.test_automatic_analysis.AutomaticAnalysisTests.test_stored_summary_cannot_certify_automatic_results) ... ok
+test_unknown_is_preserved_and_not_a_miss (tests.test_automatic_analysis.AutomaticAnalysisTests.test_unknown_is_preserved_and_not_a_miss) ... ok
+test_failure_before_runtime_still_counts_against_input (tests.test_benchmarks.BenchmarkTests.test_failure_before_runtime_still_counts_against_input) ... ok
+test_failures_cold_warm_and_cache_are_separate (tests.test_benchmarks.BenchmarkTests.test_failures_cold_warm_and_cache_are_separate) ... ok
+test_parity_flags_quality_and_config_differences (tests.test_benchmarks.BenchmarkTests.test_parity_flags_quality_and_config_differences) ... ok
+test_small_samples_never_publish_p95 (tests.test_benchmarks.BenchmarkTests.test_small_samples_never_publish_p95) ... ok
+test_tail_summary_shows_sample_count_and_interval (tests.test_benchmarks.BenchmarkTests.test_tail_summary_shows_sample_count_and_interval) ... ok
+test_ambiguous_dispatch_cannot_blindly_retry (tests.test_cloud.CloudTests.test_ambiguous_dispatch_cannot_blindly_retry) ... ok
+test_artifacts_download_hashes_and_cpu_schema_parity (tests.test_cloud.CloudTests.test_artifacts_download_hashes_and_cpu_schema_parity) ... ok
+test_corrupt_or_traversing_cloud_artifacts_rejected (tests.test_cloud.CloudTests.test_corrupt_or_traversing_cloud_artifacts_rejected) ... ok
+test_known_call_resumes_after_store_and_runner_restart (tests.test_cloud.CloudTests.test_known_call_resumes_after_store_and_runner_restart) ... ok
+tests.test_preflight (unittest.loader._FailedTest.tests.test_preflight) ... ERROR
+tests.test_product (unittest.loader._FailedTest.tests.test_product) ... ERROR
+tests.test_replay_video (unittest.loader._FailedTest.tests.test_replay_video) ... ERROR
+
+======================================================================
+ERROR: tests.test_preflight (unittest.loader._FailedTest.tests.test_preflight)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_preflight
+Traceback (most recent call last):
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "C:\dev\CourtVision\tests\test_preflight.py", line 8, in <module>
+    from unittest.mock import patch
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\mock.py", line 26, in <module>
+    import asyncio
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\asyncio\__init__.py", line 43, in <module>
+    from .windows_events import *
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\asyncio\windows_events.py", line 8, in <module>
+    import _overlapped
+OSError: [WinError 10106] The requested service provider could not be loaded or initialized
+
+
+======================================================================
+ERROR: tests.test_product (unittest.loader._FailedTest.tests.test_product)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_product
+Traceback (most recent call last):
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "C:\dev\CourtVision\tests\test_product.py", line 1, in <module>
+    import asyncio
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\asyncio\__init__.py", line 25, in <module>
+    __all__ = (base_events.__all__ +
+               ^^^^^^^^^^^
+NameError: name 'base_events' is not defined
+
+
+======================================================================
+ERROR: tests.test_replay_video (unittest.loader._FailedTest.tests.test_replay_video)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_replay_video
+Traceback (most recent call last):
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "C:\dev\CourtVision\tests\test_replay_video.py", line 5, in <module>
+    from unittest.mock import patch
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\mock.py", line 26, in <module>
+    import asyncio
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\asyncio\__init__.py", line 25, in <module>
+    __all__ = (base_events.__all__ +
+               ^^^^^^^^^^^
+NameError: name 'base_events' is not defined
+
+
+----------------------------------------------------------------------
+Ran 96 tests in 3.341s
+
+FAILED (errors=3)

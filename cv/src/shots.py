@@ -46,6 +46,25 @@ class ShotAnalyzer:
         if frame <= self.cooldown_until:
             return "cooldown", None
 
+        # Experimental association waits for motion before selecting a ball.
+        # Consume its bounded, observed warm-up once, preserving original frame
+        # indices, hoop references and track identity. Never use predictions.
+        if self.time_aware and self.previous is None and self.active is None:
+            warmup = track.get("acquisition_observations", [])
+            prior_frame = -1
+            for observation in warmup:
+                prior = observation["track"]
+                index = frame-observation["frames_ago"]
+                if (not prior_frame < index < frame or prior["track_id"] != track["track_id"]
+                        or prior["status"] != "observed"
+                        or frame-index > self.max_gap+1):
+                    raise ValueError("Invalid acquisition observations")
+                prior_frame = index
+                state, event = self.update(index, prior, observation["detections"])
+                if event:
+                    # The buffer is at most 0.2 s, shorter than the 1 s cooldown.
+                    return state, event
+
         hoops = [item for item in detections if item["class"] == "hoop"]
         if track["status"] != "observed" or not hoops:
             if self.previous is not None and frame-self.previous["frame"] <= self.max_gap:
