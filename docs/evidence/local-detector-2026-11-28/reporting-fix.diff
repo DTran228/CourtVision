@@ -1,0 +1,83 @@
+--- utility-at-training.py
++++ tools/local_detector_pilot.py
+@@ -34,8 +34,9 @@
+ 
+ 
+ def save(path, value):
++    encoded = json.dumps(value, indent=2, allow_nan=False)
+     with Path(path).open('x', encoding='utf-8') as f:
+-        json.dump(value, f, indent=2, allow_nan=False)
++        f.write(encoded)
+ 
+ 
+ def game_id(name):
+@@ -360,9 +361,9 @@
+          'scope':'Frozen 64/32 publisher object development subset; not shot accuracy'})
+ 
+ 
+-def read_recipe(data, recipe_path):
++def read_recipe(data, recipe_path, training_utility=None):
+     recipe = json.loads(recipe_path.read_text())
+-    if digest(__file__) != recipe['utility_sha256']:
++    if digest(training_utility or __file__) != recipe['utility_sha256']:
+         raise ValueError('Utility changed after predeclaration')
+     verify_two_class(data,recipe['data_manifest_sha256'])
+     for name,key in (('yolo11s.pt','initial_sha256'),('ebard-yolov8n.pt','shipped_sha256')):
+@@ -421,8 +422,14 @@
+             raise RuntimeError('Training exceeded hard 300-second limit; no automatic retry')
+ 
+ 
+-def compare_two_class(data, recipe_path, result_path):
+-    recipe = read_recipe(data,recipe_path)
++
++def per_class_metrics(metrics):
++    """Normalize the validator's NumPy scalars to portable JSON numbers."""
++    return [{k:(int(v) if k in ('Images','Instances') else str(v) if k == 'Class' else float(v))
++             for k,v in row.items()} for row in metrics.summary(decimals=9)]
++
++def compare_two_class(data, recipe_path, result_path, training_utility=None):
++    recipe = read_recipe(data,recipe_path,training_utility)
+     output = Path(recipe['arguments']['project'])/recipe['arguments']['name']
+     trained = json.loads((output/'training-result.json').read_text())
+     checkpoint = output/'weights/best.pt'
+@@ -452,14 +459,19 @@
+              plots=False,save=False,save_json=False,half=False,augment=False,
+              project=str(recipe_path.parent.resolve()),name=name+'-validation',exist_ok=False,
+              **recipe['validation'])
+-        results[name] = {'weights_sha256':digest(weights),'per_class':metrics.summary(decimals=9),
++        results[name] = {'weights_sha256':digest(weights),'per_class':per_class_metrics(metrics),
+                          'aggregate':{k:float(v) for k,v in metrics.results_dict.items()}}
+         batches[name] = seen
+     if not batches['shipped'] or batches['shipped'] != batches['candidate']:
+         raise ValueError('Validation preprocessing or image order differs')
+-    read_recipe(data,recipe_path)
++    read_recipe(data,recipe_path,training_utility)
++    expected_files = [Path(r['image']).name for r in json.loads((data/'manifest.json').read_text())['images']
++                      if r['new_split'] == 'validation']
++    actual_files = [f for batch in batches['shipped'] for f in batch['files']]
++    if sorted(actual_files) != sorted(expected_files):
++        raise ValueError('Validation did not evaluate every declared image exactly once')
+     save(result_path, {'models':results,'validation_batches':batches,'identical_model_inputs':True,
+-         'recipe_sha256':digest(recipe_path),'training':trained,'reserved_test_used':False,
++         'recipe_sha256':digest(recipe_path),'reporting_utility_sha256':digest(__file__),'training':trained,'reserved_test_used':False,
+          'production_model_changed':False,'scope':'Object boxes only, not shot outcomes; P/R at validator best-F1 operating point'})
+ 
+ def main():
+@@ -469,6 +481,8 @@
+     p = sub.add_parser('train');p.add_argument('prepared',type=Path);p.add_argument('output',type=Path)
+     for command in ('declare-two','train-two','_fit-two','compare-two'):
+         p = sub.add_parser(command); p.add_argument('data',type=Path); p.add_argument('recipe',type=Path)
++        if command == 'compare-two':
++            p.add_argument('--training-utility',type=Path,help='Archived training source, hash-checked against the recipe; reporting fixes only')
+         if command in ('declare-two','compare-two'):
+             p.add_argument('output',type=Path)
+     p = sub.add_parser('build-two'); p.add_argument('prepared',type=Path); p.add_argument('dest',type=Path)
+@@ -486,7 +500,7 @@
+     elif args.command == '_fit-two':
+         fit_two_class(args.data,args.recipe)
+     elif args.command == 'compare-two':
+-        compare_two_class(args.data,args.recipe,args.output)
++        compare_two_class(args.data,args.recipe,args.output,args.training_utility)
+ 
+ 
+ if __name__ == '__main__':

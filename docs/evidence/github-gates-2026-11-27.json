@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/DTran228/CourtVision",
+  "source": "Git ls-remote and public GitHub API; read-only",
+  "remote_main": "ea82dbff80c3948ffcd0c0f46b615ad55c81b008",
+  "private": false,
+  "main_protected": false,
+  "workflow_count": 0,
+  "local_workflow": ".github/workflows/checks.yml",
+  "local_workflow_state": "Prepared in dirty checkout; not pushed or executed on GitHub",
+  "required_ci_enforced": false,
+  "scope": "No branch, pull request, remote ref or GitHub policy changed."
+}

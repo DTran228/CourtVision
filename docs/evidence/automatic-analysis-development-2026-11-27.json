@@ -1,0 +1,284 @@
+{
+  "utc": "2026-11-27T22:01:04.167917+00:00",
+  "head": "fd61bf57626e67e6cac0daa9e8a96b577d150910",
+  "dirty": true,
+  "pipeline_code_sha256": "1b851ba92c3a823afcdb7e97148e4cb6c45fef24de7b605b4e2bddcc0e311a4e",
+  "qualification": "not_qualified_for_reliable_automatic_moving_game_statistics",
+  "production_deployed": false,
+  "shipped_default_tracker": "baseline",
+  "shipped_default_image_size": 704,
+  "requires_user_review_to_view_report": false,
+  "native_new_screen_acceptance": false,
+  "qa_full_checks": {
+    "command": "python -m tools.checks",
+    "utc": "2026-11-27T21:47:18.145186+00:00",
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "tests_run": 119,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "successful": true,
+    "elapsed_seconds": 17.904708500020206,
+    "pipeline_code_sha256": "1b851ba92c3a823afcdb7e97148e4cb6c45fef24de7b605b4e2bddcc0e311a4e",
+    "scope": "Offline unittest suite; no paid cloud or phone interaction"
+  },
+  "coordinator_qualified_cpu_affected_checks": {
+    "tests": 33,
+    "failures": 0,
+    "errors": 0,
+    "scope": "Affected modules in production-clean-venv-2026-11-27"
+  },
+  "mobile_checks": {
+    "utc": "2026-11-27T21:57:44.2278347Z",
+    "node": "v24.15.0",
+    "typecheck_exit_code": 0,
+    "component_tests_exit_code": 0,
+    "component_tests": 9,
+    "scope": "Real TSX source with simulated hooks/native/video/transport; not native phone acceptance or model accuracy"
+  },
+  "exports": {
+    "ios": {
+      "bundle_sha256": "1a7241bb28cc1ee7709aac4959763d053e87acf3250c14ea156a64dea11c4326",
+      "bytes": 1563344,
+      "scope": "Hermes export, not native phone execution"
+    },
+    "android": {
+      "bundle_sha256": "41c391cd48b05f4a91630720e77521125509fcb7c590169bfa10dc5426f5891c",
+      "bytes": 1567752,
+      "scope": "Hermes export, not native phone execution"
+    }
+  },
+  "http_smoke": {
+    "status": "succeeded",
+    "synthetic_video": true,
+    "real_model": true,
+    "api_worker_separate_processes": true,
+    "api_restart_review_persisted": true,
+    "review_revision": 1,
+    "job_id": "cd5bd8ab-0406-4451-a131-31a009006444",
+    "automatic_summary": {
+      "candidates": 0,
+      "makes": 0,
+      "misses": 0,
+      "unknown": 0,
+      "review_complete": false,
+      "fg_percent": null
+    },
+    "benchmark_run": {
+      "schema_version": 1,
+      "run_id": "d30280c0-409e-45fb-abd3-47747638335f",
+      "clip_sha256": "00eab181bfd4f924f42176028306823050baea6ec15c09911f49b8e272a319c6",
+      "runner": "local",
+      "config_sha256": "7d722584999fecaf3f81d8bd159a90321b6067e1bd1790a8870c46b14b6b43ed",
+      "code_sha256": "1b851ba92c3a823afcdb7e97148e4cb6c45fef24de7b605b4e2bddcc0e311a4e",
+      "model_sha256": "dfe3534d51bb21024d1a400c37f0c1fbf0c8b96ea9a56a5f3cb5454813bfd641",
+      "requested_temperature": "unclassified",
+      "repeat": 0,
+      "pilot": true,
+      "started_at": "2026-11-27T21:57:52.834873+00:00",
+      "status": "succeeded",
+      "duration_seconds": 1.2000000000000002,
+      "resolution": [
+        200,
+        200
+      ],
+      "fps": 30.0,
+      "concurrency": 1,
+      "cache_hit": false,
+      "stages": {
+        "cloud_queue_seconds": null,
+        "cloud_startup_seconds": null,
+        "encode_seconds": null,
+        "measured_cloud_cost_usd": null,
+        "client_upload_validation_seconds": 0.05291119997855276,
+        "client_result_fetch_seconds": 0.02214099996490404,
+        "media_validation_seconds": 0.021385699976235628,
+        "model_initialization_seconds": 3.4688904999638908,
+        "decode_seconds": 0.021031599957495928,
+        "inference_seconds": 13.361940400034655,
+        "tracking_classification_seconds": 0.01977199997054413,
+        "artifact_write_seconds": 0.002699800068512559,
+        "pipeline_seconds": 16.96964049997041,
+        "backend_queue_seconds": 0.686897
+      },
+      "cost_note": "Unmeasured; use provider billing export",
+      "client_review_ready_seconds": 18.755257399985567,
+      "summary": {
+        "candidates": 0,
+        "makes": 0,
+        "misses": 0,
+        "unknown": 0,
+        "review_complete": false,
+        "fg_percent": null
+      },
+      "job_id": "cd5bd8ab-0406-4451-a131-31a009006444",
+      "attempt": 1,
+      "observed_temperature": "unclassified",
+      "hardware": "local CPU; see server runtime metadata",
+      "execution": {},
+      "processed_fps": 2.1214356308881603,
+      "seconds_per_video_minute": 848.4820249985204,
+      "client_total_seconds": 18.778512299992144
+    },
+    "note": "Loopback plumbing only, not basketball accuracy, phone latency or a controlled benchmark"
+  },
+  "owner_clip_saved_inference_replay": {
+    "scope": "Saved-inference replay only; no new model run, ground truth or accuracy claim",
+    "reference_run_id": "027f1fa7-7883-4610-aba1-b419c49f1a32",
+    "new_run_id": "ba48beb6-6867-47f4-934a-abe3f161574d",
+    "video_sha256": "b490efd9549b99f31f7d7517544c4edd2a16d6a6da748ac9c8a2a15890e2dba9",
+    "detections_sha256": "4c814fe6cf26a4dacd4e800986377b64d5865ff0b5aa1353ab9ea58e83163f93",
+    "reference_code_sha256": "6a485e24e059e76f08b408720a9b58101806d7af121f90a88dfebebde010b57b",
+    "new_code_sha256": "1b851ba92c3a823afcdb7e97148e4cb6c45fef24de7b605b4e2bddcc0e311a4e",
+    "before_summary": {
+      "candidates": 2,
+      "makes": 0,
+      "misses": 0,
+      "unknown": 2,
+      "review_complete": false,
+      "fg_percent": null
+    },
+    "after_summary": {
+      "candidates": 2,
+      "makes": 0,
+      "misses": 0,
+      "unknown": 2,
+      "review_complete": false,
+      "fg_percent": null
+    },
+    "scene_analysis": {
+      "method": "thumbnail_color_change_v1",
+      "status": "experimental",
+      "scene_count": 5,
+      "boundaries": [
+        {
+          "frame": 622,
+          "timestamp_seconds": 20.733333333333334,
+          "first_changed_frame": 621,
+          "scene_id": 1,
+          "boundary": true,
+          "transition": false,
+          "histogram_distance": 0.643895,
+          "pixel_change": 0.240083
+        },
+        {
+          "frame": 818,
+          "timestamp_seconds": 27.266666666666666,
+          "first_changed_frame": 817,
+          "scene_id": 2,
+          "boundary": true,
+          "transition": false,
+          "histogram_distance": 0.814045,
+          "pixel_change": 0.25172
+        },
+        {
+          "frame": 1163,
+          "timestamp_seconds": 38.766666666666666,
+          "first_changed_frame": 1162,
+          "scene_id": 3,
+          "boundary": true,
+          "transition": false,
+          "histogram_distance": 0.675719,
+          "pixel_change": 0.276174
+        },
+        {
+          "frame": 1821,
+          "timestamp_seconds": 60.7,
+          "first_changed_frame": 1820,
+          "scene_id": 4,
+          "boundary": true,
+          "transition": false,
+          "histogram_distance": 0.875734,
+          "pixel_change": 0.236695
+        }
+      ],
+      "note": "Heuristic hard cuts only; not complete segmentation, camera stabilization or replay deduplication."
+    }
+  },
+  "basketball51_development_probe": {
+    "source": {
+      "source_file": "Basketball_51 dataset/2p0/2p0_v108_000437_x264.mp4",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2F2p0%2F2p0_v108_000437_x264.mp4",
+      "status": 200,
+      "bytes": 637758,
+      "content_type": "video/mp4"
+    },
+    "publisher_version": 1,
+    "publisher_license": "Apache 2.0",
+    "video_sha256": "f7d5100c95c9f3a12271c7e9218265518273d2057c41133851b406cbe476a175",
+    "publisher_class": "2p0",
+    "contact_window_ground_truth": false,
+    "confirmed_session_provenance": false,
+    "scope": "Single earlier development sample; presence counts not accuracy; not promoted",
+    "runs": [
+      {
+        "variant": "baseline704",
+        "summary": {
+          "candidates": 0,
+          "makes": 0,
+          "misses": 0,
+          "unknown": 0,
+          "review_complete": false,
+          "fg_percent": null
+        },
+        "code_sha256": "f03d4ef91665942378ef40f8a3abf57a3a69fcb24266f518cf17dff7c4a304fb",
+        "ball_frames": 14,
+        "hoop_frames": 48
+      },
+      {
+        "variant": "baseline1280",
+        "summary": {
+          "candidates": 0,
+          "makes": 0,
+          "misses": 0,
+          "unknown": 0,
+          "review_complete": false,
+          "fg_percent": null
+        },
+        "code_sha256": "f03d4ef91665942378ef40f8a3abf57a3a69fcb24266f518cf17dff7c4a304fb",
+        "ball_frames": 40,
+        "hoop_frames": 0
+      }
+    ]
+  },
+  "excluded_runs": [
+    {
+      "path": "data/auto-analysis/nsva-development-v1",
+      "reason": "HTTP200 video is VIDEO NOT AVAILABLE placeholder; never accuracy data"
+    },
+    {
+      "path": "data/auto-analysis/phone1280-development-v1",
+      "reason": "Interrupted when concurrent source changed; partial/no complete manifest; no accuracy claim"
+    },
+    {
+      "path": "data/auto-analysis/http-smoke-v1",
+      "reason": "Timeout across long host interruption; not passed; preserved"
+    },
+    {
+      "path": "docs/evidence/automatic-analysis-final-checks-2026-11-27.json",
+      "reason": "111 tests passed but timing spans host interruption and source precedes final freeze; not a latency or current119-test claim"
+    }
+  ],
+  "backup": {
+    "path": "data\\auto-analysis\\staging-backup-auto-analysis-final",
+    "integrity_check": "ok",
+    "foreign_key_errors": 0,
+    "sessions": [
+      [
+        "fd7fc5e7-e983-4edf-b8db-a61f13afdff0",
+        0
+      ]
+    ],
+    "original_video_hashes_match": true,
+    "scope": "Quiescent local copy, not off-device backup"
+  },
+  "remaining": [
+    "Representative full-video independently annotated held-out game data",
+    "Measured detector/temporal-outcome improvement",
+    "Replay/camera/offscreen coverage and field-goal/free-throw semantics",
+    "New native-screen acceptance",
+    "Exact committed release candidate and required remote CI"
+  ],
+  "model_sha256": "dfe3534d51bb21024d1a400c37f0c1fbf0c8b96ea9a56a5f3cb5454813bfd641"
+}

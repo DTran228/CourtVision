@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-28",
+  "scope": "Inventory and evaluation changes, not an accuracy result",
+  "baseline_manifest_sha256": "2a17472bebd7266d9e45878fccae97937fa198ee2153f9e2863752be3fbcad3f",
+  "baseline_clips": [
+    {
+      "path": "data\\game-baseline-v2\\2p0_v108_000437_x264.mp4",
+      "sha256": "f7d5100c95c9f3a12271c7e9218265518273d2057c41133851b406cbe476a175",
+      "publisher_class": "2p0",
+      "group_hint": "v108",
+      "group_status": "provisional_filename_hint",
+      "role": "reused_development_only",
+      "timestamped_exhaustive_labels": false
+    },
+    {
+      "path": "data\\game-baseline-v2\\2p0_v111_000349_x264.mp4",
+      "sha256": "714f2e91b212b9691d14abec3430ffcea4368485b657b0ead6249d56af12b5f1",
+      "publisher_class": "2p0",
+      "group_hint": "v111",
+      "group_status": "provisional_filename_hint",
+      "role": "reused_development_only",
+      "timestamped_exhaustive_labels": false
+    },
+    {
+      "path": "data\\game-baseline-v2\\2p1_v108_000340_x264.mp4",
+      "sha256": "e88e706e9efe97e27747c8949520b166d0cf4ee308cfceb90ed5b29adcc7b542",
+      "publisher_class": "2p1",
+      "group_hint": "v108",
+      "group_status": "provisional_filename_hint",
+      "role": "reused_development_only",
+      "timestamped_exhaustive_labels": false
+    },
+    {
+      "path": "data\\game-baseline-v2\\2p1_v111_000459_x264.mp4",
+      "sha256": "773b8ed16c1174b53f93ad36cb7be86ca9cd13748fc2e9870a04c352b5981bb3",
+      "publisher_class": "2p1",
+      "group_hint": "v111",
+      "group_status": "provisional_filename_hint",
+      "role": "reused_development_only",
+      "timestamped_exhaustive_labels": false
+    },
+    {
+      "path": "data\\game-baseline-v2\\3p0_v108_000322_x264.mp4",
+      "sha256": "1c4654dab5cc7d4e202d012a32615ca6af4345157d59443e624880e8cbb1ef93",
+      "publisher_class": "3p0",
+      "group_hint": "v108",
+      "group_status": "provisional_filename_hint",
+      "role": "reused_development_only",
+      "timestamped_exhaustive_labels": false
+    },
+    {
+      "path": "data\\game-baseline-v2\\3p0_v111_000251_x264.mp4",
+      "sha256": "a73f2a4a44ebcf25bcfc5af37c41f13089f4c44b7afd2056fa91d071bee4cfe8",
+      "publisher_class": "3p0",
+      "group_hint": "v111",
+      "group_status": "provisional_filename_hint",
+      "role": "reused_development_only",
+      "timestamped_exhaustive_labels": false
+    },
+    {
+      "path": "data\\game-baseline-v2\\3p1_v108_001141_x264.mp4",
+      "sha256": "c34e40e6cc8a2f67a6e8cbb59c660aa98a930242faa91c29cd620a0bcce3b95a",
+      "publisher_class": "3p1",
+      "group_hint": "v108",
+      "group_status": "provisional_filename_hint",
+      "role": "reused_development_only",
+      "timestamped_exhaustive_labels": false
+    },
+    {
+      "path": "data\\game-baseline-v2\\3p1_v111_000323_x264.mp4",
+      "sha256": "15b5d83ca383b0cc8f5eee5f095806a6b4fd4dcea1556c9a729315fe9c76596c",
+      "publisher_class": "3p1",
+      "group_hint": "v111",
+      "group_status": "provisional_filename_hint",
+      "role": "reused_development_only",
+      "timestamped_exhaustive_labels": false
+    },
+    {
+      "path": "data\\game-baseline-v2\\ft0_v108_002649_x264.mp4",
+      "sha256": "7687f52d154299bf8c772ee060d307feb2026ea568555e18a30696532a70d0d7",
+      "publisher_class": "ft0",
+      "group_hint": "v108",
+      "group_status": "provisional_filename_hint",
+      "role": "reused_development_only",
+      "timestamped_exhaustive_labels": false
+    },
+    {
+      "path": "data\\game-baseline-v2\\ft0_v111_001758_x264.mp4",
+      "sha256": "2a3900b40b2cc8538070e493821bb4d76b32d46c244ef56a9c90e405e04793d4",
+      "publisher_class": "ft0",
+      "group_hint": "v111",
+      "group_status": "provisional_filename_hint",
+      "role": "reused_development_only",
+      "timestamped_exhaustive_labels": false
+    },
+    {
+      "path": "data\\game-baseline-v2\\ft1_v108_000302_x264.mp4",
+      "sha256": "eb7eab17f47d3d10e06334c095ef738f2a7a29a6472abbac394734ad275cc83b",
+      "publisher_class": "ft1",
+      "group_hint": "v108",
+      "group_status": "provisional_filename_hint",
+      "role": "reused_development_only",
+      "timestamped_exhaustive_labels": false
+    },
+    {
+      "path": "data\\game-baseline-v2\\ft1_v111_000411_x264.mp4",
+      "sha256": "4668a33b65f279052f8b8d6518c615def9842d871534f0f05bfca2993027d86d",
+      "publisher_class": "ft1",
+      "group_hint": "v111",
+      "group_status": "provisional_filename_hint",
+      "role": "reused_development_only",
+      "timestamped_exhaustive_labels": false
+    }
+  ],
+  "publisher_classes": {
+    "2p0": 2,
+    "2p1": 2,
+    "3p0": 2,
+    "3p1": 2,
+    "ft0": 2,
+    "ft1": 2
+  },
+  "top_level_contract_label_files": [],
+  "label_search_scope": "data/*.jsonl only; historical cv/experiments reviews are provisional and not converted",
+  "held_out_video_benchmark_ready": false,
+  "blocking_evidence_gap": "No confirmed-session, independently exhaustively annotated moving-game video benchmark identified in existing inventory",
+  "training_data": {
+    "manifest_sha256": "bf2b0a43fae7a0226c0ae58ce982241af12e650364221bc80d81d3abc3087fe4",
+    "source_images": 1800,
+    "eligible_images": 1799,
+    "split_images": {
+      "validation": 270,
+      "train": 1260,
+      "reserved_test": 270
+    },
+    "reserved_test_used": false,
+    "scope": "object boxes only, not video outcome labels"
+  },
+  "changed_evaluation_sources": {
+    "cv\\src\\dataset.py": "ede61288f384a490679bd25ef4eb34cd78ff815027429e1dfb8c597ff385ab94",
+    "cv\\tests\\test_dataset.py": "1a27522d3be0ca36a93981d346b4c9210169da716d0f59f927f9263de63ee6b2",
+    "docs\\DATASET.md": "3c1a652257f3326b1778a8b17fc5b6e9c8be07c3a149bd51923299a6897f1b25",
+    "docs\\AUTOMATIC_ANALYSIS.md": "747b5e71d17fa7321e84226c712e372919862df8e48024af2dcac0b02a027b1c"
+  },
+  "shipped_weights_sha256": "dfe3534d51bb21024d1a400c37f0c1fbf0c8b96ea9a56a5f3cb5454813bfd641",
+  "targeted_tests": {
+    "command": "python -m unittest cv.tests.test_dataset tests.test_game_baseline -v",
+    "passed": 16,
+    "scope": "engineering regressions, not basketball accuracy"
+  }
+}

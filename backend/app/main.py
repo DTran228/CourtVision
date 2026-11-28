@@ -40,7 +40,7 @@ def create_app(root=None):
 
     def authorize(authorization: str | None = Header(default=None)):
         token = os.environ.get("COURTVISION_ACCESS_TOKEN")
-        if token and not hmac.compare_digest(authorization or "", f"Bearer {token}"):
+        if token and not hmac.compare_digest((authorization or "").encode("utf-8"), f"Bearer {token}".encode("utf-8")):
             raise HTTPException(401, "Backend access token required")
 
     @app.exception_handler(KeyError)
@@ -148,7 +148,10 @@ def create_app(root=None):
         db = store()
         get_session(db, identifier(ident))
         video = db.video(db.get(ident)["video_id"])
-        return FileResponse(video_path(db.root, video["id"]), media_type=video["content_type"],
+        path = video_path(db.root, video["id"])
+        if not path.is_file():
+            raise HTTPException(404, "Original video is missing; restore it from backup or upload it again to create a new session")
+        return FileResponse(path, media_type=video["content_type"],
                             headers={"Cache-Control": "private, no-cache"})
 
     return app

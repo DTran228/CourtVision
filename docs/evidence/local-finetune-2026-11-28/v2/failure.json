@@ -1,0 +1,6 @@
+{
+  "error": "Command '['C:\\\\dev\\\\CourtVision\\\\data\\\\production-clean-venv-2026-11-27\\\\Scripts\\\\python.exe', 'C:\\\\dev\\\\CourtVision\\\\data\\\\local-finetune-2026-11-28\\\\experiment_v2.py', '_fit']' returned non-zero exit status 1.",
+  "elapsed_seconds": 30.899116399988998,
+  "training_cap_seconds": 300,
+  "automatic_retry": false
+}

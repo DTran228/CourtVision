@@ -1,0 +1,18 @@
+{
+  "packages": {
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "ultralytics": "8.4.164",
+    "numpy": "2.5.4",
+    "opencv-python": "4.14.0.94",
+    "PyYAML": "6.0.4"
+  },
+  "installed_source_hashes": {
+    "engine/model.py": "844f7d6be1221ab617533a6685674a9f5221d58eec4ee559c1d849f2cf8718a5",
+    "engine/trainer.py": "3d4460f851ee00814432483bae25ddfab9151bc7d9dacc7ecc896d089bc96ec9",
+    "models/yolo/detect/train.py": "a045142cebae53ff94af9144fa108cd413904c27f085d58dc4ade2e83343c93a",
+    "models/yolo/detect/val.py": "fae8c3ba4300b6a50ed67e97e7a661ae32ab1e309bfd449d5ddbb995906d255a",
+    "nn/tasks.py": "4f54fd2fd743d364e25124597dbfd74746e1edf62ab7bf85f27251c5334a4880",
+    "data/augment.py": "fd0911d3867a785c852b158cb7ee61b93384283bc9d87254d3e932573676a102"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "args": [
+    "install",
+    "expo@^58.0.0",
+    "--no-agent-skills"
+  ],
+  "exitCode": 0,
+  "stdout": "› Installing 1 other package using npm\n› Using ^58.0.0 instead of ~57.0.34 for expo because this version was explicitly provided. Packages excluded from dependency validation should be listed in expo.install.exclude in package.json. Learn more: https://docs.expo.dev/more/expo-cli/#configuring-dependency-validation\n> npm install\n\nadded 41 packages, removed 12 packages, changed 86 packages, and audited 508 packages in 40s\n\n44 packages are looking for funding\n  run `npm fund` for details\n\n3 moderate severity vulnerabilities\n\nTo address all issues (including breaking changes), run:\n  npm audit fix --force\n\nRun `npm audit` for details.\nInstall impact:\n  expo — native module: run \"npx @expo/agent-cli prebuild\", then build and install the app again (ships an ios/ directory, ships an android/ directory, ships an expo-module.config.json, ships a podspec)\n\nSuggested next:\n  npx @expo/agent-cli dev --android  — expo ships native code that the app running now does not have: this plans and makes a new development build.\n  npx @expo/agent-cli typecheck      — A new package brings its own types with it: this is the gate that sees a call that does not match them, which neither the bundler nor the running app reports.\n",
+  "stderr": "(node:21848) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n"
+}

@@ -180,3 +180,58 @@ Do not describe these external gates as passed or turn old targets into results.
 - Documentation checks passed: 20 file/image/navigation references, all setup/demo/
   check command targets, balanced code fences and 3 expandable sections, plus
   git diff --check. No application tests were rerun for this documentation edit.
+
+## README visual guides (2026-11-01)
+
+- Replaced the three illustrative README tables (workflow, setup requirements,
+  video requirements) with AI-generated infographics using the built-in image_gen
+  tool, matching the existing CourtVision cover. The cover itself was unchanged.
+- Saved the workflow, setup and footage-guide PNGs in docs/assets and the exact
+  generation prompt set in courtvision-infographics.prompts.md. Reviewed visible
+  spelling, workflow order and input-limit units against the app/source contract.
+- Preserved the complete instructions as expandable text equivalents and added
+  descriptive alt text. The developer documentation links remain clickable text.
+- Checks passed: 23 README links/image/navigation targets, 6 balanced expandable
+  sections, code fences, text equivalents, and PNG format/integrity/dimensions.
+  Copies match the generated originals by SHA-256. git diff --check passed.
+- Application code, dependencies and measured test/benchmark evidence were unchanged.
+
+## Selective game analysis resumed (2026-11-28)
+
+- Adopted the narrower next milestone: offline analysis of wide sideline footage
+  with moderate pan/zoom, reliable resolved decisions, explicit unknown outcomes
+  and unavailable segments, with no required uploader corrections. This is a
+  target, not current qualified behavior.
+- Extended the existing dataset scorer, keeping its frozen matching rule. Added
+  verified precision over all resolved predictions (including confident false
+  alarms/duplicates), resolved-attempt coverage and annotation-time coverage.
+  Sixteen targeted dataset/baseline tests passed; synthetic tests do not measure
+  basketball accuracy. Independent Paperclip QA: COU-15.
+- Rehashed the 12 reused Basketball-51 development clips and recorded the existing
+  data gap in `evidence/selective-analysis-2026-11-28.json`. Their filename groups
+  remain unconfirmed and clip classes are not exhaustive timestamped annotations.
+  No fresh held-out moving-game benchmark is claimed.
+- Paperclip project/workspace points to C:/dev/CourtVision and agents were assigned
+  bounded work against HEAD fd61bf57626e67e6cac0daa9e8a96b577d150910 plus dirty-file
+  hashes. COU-14 owns a local two-class detector experiment; it must not change
+  deployed weights or use reserved-test images. See its dated evidence report for
+  measured results. Existing user changes are preserved; no new dependencies,
+  services, paid jobs, push or deployment are part of this increment.
+- COU-14 completed its single three-epoch CPU training run (176.94 s, 96 optimizer
+  updates). The candidate did not improve overall ball/hoop localization on the
+  fixed 32-image development comparison, so shipped weights remain unchanged.
+  Details and limits: `evidence/local-detector-2026-11-28/report.md`.
+- Fixed the QA-reported non-boolean `fully_reviewed` input defect. The final clean
+  CPU offline suite passed 141 tests, zero failures/errors/skips. The initial
+  restricted run stalled on an in-process API test; it was stopped and rerun
+  outside that restriction. See `evidence/selective-analysis-checks-final-2026-11-28.json`.
+- Original-resolution follow-up: preserved the existing fused four-class model
+  and completed 96 updates in 86.12 s (subprocess 94.38 s). Initial guard and
+  monitoring failures are preserved separately. Final object metrics were mixed;
+  independent COU-17 QA reproduced every per-class value to nine decimal places.
+  No detector promotion. See `evidence/local-finetune-2026-11-28/v3/report.md`.
+- Paired inference on the existing 23.47-second game file produced zero shot
+  candidates with both checkpoints. More predicted ball boxes are not better
+  ball accuracy. Complete outputs verify; the first partial timed-out candidate
+  is excluded. See `evidence/native-game-2026-11-28-report.md`. Product runtime
+  source still matches the 141-test check; remaining milestones are unqualified.

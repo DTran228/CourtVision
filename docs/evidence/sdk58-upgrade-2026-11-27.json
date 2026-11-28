@@ -1,0 +1,173 @@
+{
+  "issue": "COU-7",
+  "date": "2026-11-27",
+  "state": "implementation verified; independent typed QA and physical iPhone acceptance pending",
+  "root": "C:/dev/CourtVision",
+  "base": "ea82dbff80c3948ffcd0c0f46b615ad55c81b008",
+  "skillSource": {
+    "repository": "https://github.com/expo/skills",
+    "revision": "335359577cbb61cf4097c14ac88ee2609726c85f",
+    "hashes": {
+      "expo-overview": "73944809f23ede32f6ba9ab17c9fa6c67846ba74a6cc5522f997da9b2debcb5c",
+      "expo-upgrade": "32a77b18bba35cc155f047bdc24804dcd1890c847acf369358da2d28166ccfe0"
+    },
+    "readBeforeEdits": true,
+    "installationEvidence": "docs/evidence/expo-skills-installation-2026-11-27.json"
+  },
+  "tools": {
+    "node": "24.15.0",
+    "npm": "11.12.1",
+    "agentCli": "1.0.35",
+    "invocation": "C:/Program Files/nodejs/node.exe C:/Program Files/nodejs/node_modules/npm/bin/npx-cli.js --yes @expo/agent-cli@latest <args>; npm-cli.js used for npm commands",
+    "reason": "PowerShell npm/npx launcher failed Node crypto initialization; direct child execution via Node REPL succeeded"
+  },
+  "versions": {
+    "expo": {
+      "version": "58.1.0",
+      "engines": {
+        "node": "^22.13.0 || ^24.3.0 || ^26.0.0 || >=27.0.0"
+      }
+    },
+    "expo-dev-client": {
+      "version": "58.0.22"
+    },
+    "expo-image-picker": {
+      "version": "58.0.10"
+    },
+    "expo-status-bar": {
+      "version": "58.0.5"
+    },
+    "expo-video": {
+      "version": "58.0.14"
+    },
+    "react": {
+      "version": "19.3.0",
+      "engines": {
+        "node": ">=0.10.0"
+      }
+    },
+    "react-native": {
+      "version": "0.88.1",
+      "engines": {
+        "node": "^22.13.0 || ^24.3.0 || >= 26.0.0"
+      }
+    },
+    "react-native-safe-area-context": {
+      "version": "5.11.1"
+    },
+    "@types/react": {
+      "version": "19.3.3"
+    },
+    "typescript": {
+      "version": "6.0.3",
+      "engines": {
+        "node": ">=14.17"
+      }
+    },
+    "@expo/fingerprint": {
+      "version": "0.22.0"
+    },
+    "minimatch": {
+      "version": "10.2.6",
+      "engines": {
+        "node": "18 || 20 || >=22"
+      }
+    },
+    "babel-plugin-react-compiler": {
+      "version": "1.0.0"
+    }
+  },
+  "modifiedProductFiles": [
+    "mobile/package.json",
+    "mobile/package-lock.json",
+    "mobile/app.json",
+    "mobile/README.md"
+  ],
+  "preexistingDirtyTracked": [
+    "README.md",
+    "backend/app/main.py",
+    "backend/app/sessions.py",
+    "docs/PROGRESS.md",
+    "mobile/screens/ReviewScreen.tsx",
+    "tests/test_product.py"
+  ],
+  "preexistingUntracked": "See initial session git status and sdk58-baseline evidence; includes root CI/constraints, release evidence, artwork, phone/production guides and mobile/tests. No preexisting work was removed.",
+  "finalGitStatus": " M README.md\n M backend/app/main.py\n M backend/app/sessions.py\n M docs/PROGRESS.md\n M mobile/README.md\n M mobile/app.json\n M mobile/package-lock.json\n M mobile/package.json\n M mobile/screens/ReviewScreen.tsx\n M tests/test_product.py\n?? .github/\n?? constraints-local.txt\n?? docs/OPERATIONS.md\n?? docs/PHONE_ACCEPTANCE.md\n?? docs/PRODUCTION.md\n?? docs/assets/courtvision-footage-guide.png\n?? docs/assets/courtvision-infographics.prompts.md\n?? docs/assets/courtvision-setup.png\n?? docs/assets/courtvision-workflow.png\n?? docs/evidence/cou4-review-pending-2026-11-27.json\n?? docs/evidence/cou6-audit-candidate-2026-11-27.json\n?? docs/evidence/cou6-baseline-2026-11-27.json\n?? docs/evidence/cou6-ci-2026-11-27.log\n?? docs/evidence/cou6-fingerprint-versions-2026-11-27.json\n?? docs/evidence/cou6-install-2026-11-27.log\n?? docs/evidence/cou6-minimatch10-versions-2026-11-27.json\n?? docs/evidence/cou6-tree-candidate-2026-11-27.json\n?? docs/evidence/expo-skills-installation-2026-11-27.json\n?? docs/evidence/github-gates-2026-11-27.json\n?? docs/evidence/phone-staging-host-2026-11-27.json\n?? docs/evidence/production-candidate-checks-2026-11-27.json\n?? docs/evidence/production-checks-2026-11-26.json\n?? docs/evidence/production-clean-checks-2026-11-27.json\n?? docs/evidence/production-clean-http-2026-11-27.json\n?? docs/evidence/production-clean-python-packages-2026-11-27.json\n?? docs/evidence/production-final-backend-checks-2026-11-27.json\n?? docs/evidence/production-http-2026-11-26.json\n?? docs/evidence/production-npm-audit-2026-11-27.json\n?? docs/evidence/production-recovery-2026-11-27.json\n?? docs/evidence/qa-cou2-mobile-save-2026-11-27.cjs\n?? docs/evidence/qa-cou2-probes-2026-11-27.py\n?? docs/evidence/qa-cou2-results-2026-11-27.json\n?? docs/evidence/release-qualification-2026-11-27.json\n?? docs/evidence/sdk58-audit-2026-11-27.json\n?? docs/evidence/sdk58-baseline-2026-11-27.json\n?? docs/evidence/sdk58-ci-2026-11-27.json\n?? docs/evidence/sdk58-doctor-2026-11-27.json\n?? docs/evidence/sdk58-doctor-initial-2026-11-27.json\n?? docs/evidence/sdk58-export-android-2026-11-27.json\n?? docs/evidence/sdk58-export-ios-2026-11-27.json\n?? docs/evidence/sdk58-fix-2026-11-27.json\n?? docs/evidence/sdk58-install-2026-11-27.json\n?? docs/evidence/sdk58-install-check-2026-11-27.json\n?? docs/evidence/sdk58-review-regression-2026-11-27.json\n?? docs/evidence/sdk58-status-after-2026-11-27.json\n?? docs/evidence/sdk58-status-before-2026-11-27.json\n?? docs/evidence/sdk58-typecheck-2026-11-27.json\n?? docs/evidence/sdk58-typecheck-agent-2026-11-27.json\n?? docs/evidence/sdk58-versions-2026-11-27.json\n?? mobile/tests/\n?? tests/test_preflight.py\n?? tools/preflight.py\n",
+  "beforeHashes": {
+    "package.json": "794b94789739a09e06cffcdd12eda7fe0b4c59c89b5d1204ccc5198de58bf10c",
+    "package-lock.json": "b2607e3c18fdead0b94b9ae6d53a33c721eebaf968f94dd5c717fcc34d00d85a",
+    "app.json": "38d3e39e6f98dab81060c511c5f02f13fd65828e9b2720ac9d0a594ceb242a56",
+    "screens/ReviewScreen.tsx": "a89fe8e325f74cfa6bc5bb99fd849ff43362eb4a4eed3b9eed064edc5453af34",
+    "tests/review-screen.test.cjs": "2219a7b45d36a52684550f97c25529963e65657df49ffd47def42d181f07b5cc"
+  },
+  "finalHashes": {
+    "package.json": "53ded6d55ade3cdac8cc2309f0ca2a36e7326bb8caa079b3f3b482dfeb963d97",
+    "package-lock.json": "6f796d0753245c52322d04920e3b624231e4499e9c3fb47a52df97c914e63a43",
+    "app.json": "1de1c3babe52d1cda57a9eabdab7920abe2b775acc4f690a39869b55fcc91ebc",
+    "screens/ReviewScreen.tsx": "a89fe8e325f74cfa6bc5bb99fd849ff43362eb4a4eed3b9eed064edc5453af34",
+    "tests/review-screen.test.cjs": "2219a7b45d36a52684550f97c25529963e65657df49ffd47def42d181f07b5cc",
+    "README.md": "a88311c7d4d69d6a716696248569391398d01dc44b26e397b965bad53800459c",
+    "screens/PickVideoScreen.tsx": "f4fc874009840f8721816201bccadd7d564bdf83507dd1c0f61f213aacf6b727",
+    "api.ts": "8c76bada7b97bbce9b0fdf2d8f0d635a552be8d98189c6e64d8c8981952c0707"
+  },
+  "preservation": {
+    "reviewScreenUnchanged": true,
+    "reviewTestUnchanged": true,
+    "priorAuditRetained": true
+  },
+  "skillApplication": [
+    "Read overview and upgrade SKILL.md and compiler reference; verified hashes before edits. Reused coordinator installation of 16 official skills.",
+    "Read --help, help workflow, status/install/doctor/typecheck/export help before commands.",
+    "Ran status, install expo@^58.0.0, install --fix, doctor, npm ci, install --check, both typechecks, regression tests, audit and clear-cache sequential platform exports. See sdk58-*.json command receipts.",
+    "Used --no-agent-skills on install to avoid changing home/project skill links; existing official skills were already installed. Agent CLI remains ephemeral, absent from app dependencies.",
+    "CNG with no ios/android directories: skipped prebuild and bare cleanup; npm ci provided clean reinstall without recursive shell deletion.",
+    "Enabled recommended React Compiler via app.json; compiler already supplied by babel-preset-expo. install --fix added expo-status-bar config plugin.",
+    "No sdkVersion, redundant Babel/Metro config, patches, install exclusions, router, reanimated/worklets, deprecated media packages or postcss to migrate. No Hermes override."
+  ],
+  "apiReview": {
+    "picker": "SDK58 retains video media type, permission response, canceled/assets result and original-video passthrough permission requirement; current pre-request on iOS retained.",
+    "video": "useVideoPlayer(null), replaceAsync({uri,headers}), statusChange, currentTime/play and fullscreenOptions remain supported. No video/auth code edits required.",
+    "permissions": "Existing photo permission text and cameraPermission:false/microphonePermission:false retained; configuration changes only apply to a newly built native app, not Expo Go.",
+    "docs": [
+      "https://expo.dev/changelog/sdk-58",
+      "https://docs.expo.dev/versions/v58.0.0/sdk/imagepicker/",
+      "https://docs.expo.dev/versions/v58.0.0/sdk/video/"
+    ]
+  },
+  "checks": {
+    "npmCi": "passed; 484 packages installed",
+    "doctor": "20/20 passed after clean reinstall",
+    "installCheck": "Dependencies are up to date",
+    "reviewRegression": "5/5 passed",
+    "npmTypecheck": "passed",
+    "agentTypecheck": "passed",
+    "iosExport": "passed; clear cache; 624 modules; .hbc generated",
+    "androidExport": "passed; clear cache; 621 modules; .hbc generated",
+    "diffCheck": "passed for mobile",
+    "audit": "exit 1; 3 moderate; 0 high/critical"
+  },
+  "audit": {
+    "chain": "expo@58.1.0 -> @expo/fingerprint@0.22.0 -> minimatch@10.2.6",
+    "advisory": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+    "reachability": "Advisory requires attacker-controlled patterns and optimizationLevel >=2. Fingerprint build/Options.js and utils/Path.js use {dot:true}, default optimizationLevel 1, and explicitly document non-applicability. Project code never imports fingerprint/minimatch or passes media into them. Residual installed tooling dependency remains flagged; this is not a zero-vulnerability claim.",
+    "fix": "Patched minimatch 11.0.1 is outside fingerprint ^10.2.6; npm suggested breaking downgrade to Expo52. No forced downgrade or blind override applied.",
+    "priorEvidence": "docs/evidence/production-npm-audit-2026-11-27.json retained"
+  },
+  "supportingQA": {
+    "constraintsCount": 52,
+    "mismatches": [],
+    "inventory": "docs/evidence/production-clean-python-packages-2026-11-27.json",
+    "ci": "Read-only .github/workflows/checks.yml: Windows/Python3.12 exact CPU Torch+constraints; Ubuntu Node22 latest supported by Expo >=22.13; npm ci, typecheck, regression and both exports present. No actual CI run or repository rules verified.",
+    "backend": "Unchanged; did not repeat 99-test and separate-process model smoke qualification.",
+    "coordinatorNotes": [
+      "Root production/phone documentation should gain final SDK58 candidate versions/check evidence and actual installed Expo Go version after phone testing; protected files not edited.",
+      "Retain required checks/review and physical-device release gates. No root constraints or CI defect found."
+    ]
+  },
+  "limitations": [
+    "JS/Hermes exports are not native builds, device tests or release acceptance.",
+    "Agent CLI status reports Expo Go incompatible due to the preexisting dev-client dependency native packages; reason count now 5. No compatible installed phone runtime established; coordinator must verify SDK58-capable Expo Go or a separately authorized rebuilt dev client. Existing dev client must be rebuilt.",
+    "No service restart, native build, prebuild, paid Modal execution, EAS publication/deployment, git commit/push/reset/clean, feedback submission or staging credential access.",
+    "Typed QA approval is required before coordinator handoff; phone acceptance must be repeated afterward."
+  ]
+}

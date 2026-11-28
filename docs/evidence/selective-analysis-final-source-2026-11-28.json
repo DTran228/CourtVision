@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "sources": {
+    "cv/src/dataset.py": "7cd7e11dc4bef75fa7ca34f4d0e856e2e4a993b1dffa7111c98310de720a2a76",
+    "cv/tests/test_dataset.py": "b62acf3751c1820b5a1bc9e2b1372d6a33de8c3e281d98db28e5de062bdd9c52",
+    "docs/DATASET.md": "3c1a652257f3326b1778a8b17fc5b6e9c8be07c3a149bd51923299a6897f1b25",
+    "docs/AUTOMATIC_ANALYSIS.md": "ef92c4a9a6bedfee42fb84a7d9098be6970c03cfe0c0453f54e5605146bc3322",
+    "docs/PROGRESS.md": "57147658eb214d12ed028bdd0abcbd731aeda898ea9a27baa008968f04581cbe",
+    "tools/local_detector_pilot.py": "7dfdef243bc785ba22600f465c41a09f02e28605016bf685e13def03b8b806dc",
+    "tests/test_local_detector_pilot.py": "8c55ad1d9173f3c833da662d388c0a461ec2c8b3c1ecf55ce21e660d6105cb27"
+  },
+  "checks_report_sha256": "f59b48ff4a1bfa38eda94f55ee9b98111a5c9c1958b9a07e77370736629a6503",
+  "shipped_model_unchanged": true,
+  "scope": "Final source hashes after QA flag fix; earlier inventory retains original pre-fix hashes"
+}

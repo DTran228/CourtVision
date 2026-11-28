@@ -1,0 +1,49 @@
+{
+  "reviewer": "CourtVision engineer agent",
+  "scope": "Diagnostic sampled frames, not exhaustive annotations or human ground truth",
+  "legend": "green=raw basketball box, yellow=raw hoop box, title=frame and selected-track status",
+  "inspections": [
+    {
+      "clip_index": 0,
+      "note": "Inspected frames 40,50,60,70,80,90,100,110. Hoop boxes at 50/60/70/80 lie in crowd left of visible rim; no raw ball box at 70/80/90/100/110. Tracker cannot select an absent raw detection.",
+      "local_sheet": "data/game-baseline-v2/00-detections-inspection.jpg",
+      "sheet_sha256": "9d11453f299fe0f1650f337a2751e65c2402a8a6fc5d695da48151cad6f82594",
+      "logs": "docs\\evidence\\game-baseline-2026-11-27-inference\\00-2p0_v108_000437_x264\\detections.jsonl"
+    },
+    {
+      "clip_index": 1,
+      "note": "Same inspected indices. Hoop boxes at 40..110 lie in crowd right of actual basket. No raw ball box at these sampled shot frames; availability count is not correct localization.",
+      "local_sheet": "data/game-baseline-v2/01-detections-inspection.jpg",
+      "sheet_sha256": "80129054f97b5883870c7d0d5ab9a12a6d602686b10c39649bb7df93b587570e",
+      "logs": "docs\\evidence\\game-baseline-2026-11-27-inference\\01-2p0_v111_000349_x264\\detections.jsonl"
+    },
+    {
+      "clip_index": 2,
+      "note": "Same inspected indices. Ball tracked at 40/60 during advance; no raw ball or hoop at 70..100 as camera reaches layup/rim. Missing/lost track is downstream of detector absence on those frames.",
+      "local_sheet": "data/game-baseline-v2/02-detections-inspection.jpg",
+      "sheet_sha256": "9585829bb0bb088015a1805e3b71a1016c27554f9c51f1f90a42c67e534d4886",
+      "logs": "docs\\evidence\\game-baseline-2026-11-27-inference\\02-2p1_v108_000340_x264\\detections.jsonl"
+    },
+    {
+      "clip_index": 3,
+      "note": "Inspected frames 34..37. Raw ball box at 35 on ballhandler is not selected (status missing); reacquired at 37. This is a selection gap in addition to detector gaps, not evidence all errors are tracker-only.",
+      "local_sheet": "data/game-baseline-v2/03-detections-inspection.jpg",
+      "sheet_sha256": "999a8ce796306f4536c4d29779e8d9318a2dc215977c85cea1177bf850e6bd64",
+      "logs": "docs\\evidence\\game-baseline-2026-11-27-inference\\03-2p1_v111_000459_x264\\detections.jsonl"
+    },
+    {
+      "clip_index": 7,
+      "note": "Inspected frames 28..31 and 129..132. Ball boxes near receiving player at 29..31 are unselected; 130..132 green boxes overlap basket/crowd region and are visually suspect. Do not assume all unselected boxes are the true ball.",
+      "local_sheet": "data/game-baseline-v2/07-detections-inspection.jpg",
+      "sheet_sha256": "dbf0aba5db843292a4fbd4eaea79687ed19b8f7f3f0b3056c9e28c82be36e935",
+      "logs": "docs\\evidence\\game-baseline-2026-11-27-inference\\07-3p1_v111_000323_x264\\detections.jsonl"
+    },
+    {
+      "clip_index": 8,
+      "note": "Inspected frames 50,60,70,80,90,100,110,120. Yellow hoop boxes sit right of actual visible rim; ball observations gap around shot. Single unknown event evidence is frames74/75, reason missing ball/hoop beyond allowance. No resolved outcome and no temporal matching claim.",
+      "local_sheet": "data/game-baseline-v2/08-detections-inspection.jpg",
+      "sheet_sha256": "1b0c47cc64b2af569c343a1d5e6050cfa280f44273b3be400a358cdc4b4d6965",
+      "logs": "docs\\evidence\\game-baseline-2026-11-27-inference\\08-ft0_v108_002649_x264\\detections.jsonl"
+    }
+  ]
+}

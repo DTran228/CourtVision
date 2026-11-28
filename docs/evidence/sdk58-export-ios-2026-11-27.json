@@ -1,0 +1,15 @@
+{
+  "args": [
+    "export",
+    "--platform",
+    "ios",
+    "--clear",
+    "--output-dir",
+    "dist/sdk58-ios",
+    "--max-workers",
+    "2"
+  ],
+  "exitCode": 0,
+  "stdout": "React Compiler enabled\nStarting Metro Bundler\n\nwarning: Bundler cache is empty, rebuilding (this may take a minute)\niOS Bundled 18025ms index.ts (624 modules)\n\n› ios bundles (1):\n_expo/static/js/ios/index-8392ab1eb4574e6215227cdab62841b2.hbc (1.6MB)\n\n› Files (1):\nmetadata.json (142B)\n\nExported: dist/sdk58-ios\n",
+  "stderr": "(node:8576) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n"
+}

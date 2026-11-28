@@ -1,0 +1,255 @@
+{
+  "weights_sha256": "d3b7e9367b8c5f0f0dd9609f0300d93de94a9acbc8142f47cd12a769bc33816a",
+  "per_class": [
+    {
+      "Class": "basketball",
+      "Images": 25,
+      "Instances": 25,
+      "Box-P": 0.692791223,
+      "Box-R": 0.72,
+      "Box-F1": 0.706133606,
+      "mAP50": 0.710370394,
+      "mAP75": 0.435852993,
+      "mAP50-95": 0.412659578
+    },
+    {
+      "Class": "hoop",
+      "Images": 28,
+      "Instances": 28,
+      "Box-P": 0.974999573,
+      "Box-R": 0.964285714,
+      "Box-F1": 0.969613049,
+      "mAP50": 0.965,
+      "mAP75": 0.795,
+      "mAP50-95": 0.650395067
+    }
+  ],
+  "batches": [
+    {
+      "files": [
+        "bkn-vs-det-0022400861_000000.jpg",
+        "bkn-vs-det-0022400861_000002.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "8f9bedbf8f9260fafe28befbad841ff131395fc185481383eaafd7229a7d4148"
+    },
+    {
+      "files": [
+        "bkn-vs-det-0022400861_000013.jpg",
+        "bkn-vs-det-0022400861_000024.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "5ee7c469ae42006a8be4f05ee1dd5a9101be38a21daf4355e463d9cd10cad70a"
+    },
+    {
+      "files": [
+        "den-vs-por-0022400371_000903.jpg",
+        "den-vs-por-0022400371_000937.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "b4edf4852829475f7ebf049732baca9c906593083d682b8b770d99eb7ef197a1"
+    },
+    {
+      "files": [
+        "den-vs-por-0022400371_000939.jpg",
+        "den-vs-por-0022400371_000962.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "4c19f7f85284f1bcbf42663d8e76ee9e65a838bc13b4c75d97602b6a02a13f91"
+    },
+    {
+      "files": [
+        "mia-vs-det-0022401221_002425.jpg",
+        "mia-vs-det-0022401221_002451.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "f8091a1231555c273631c10de79ff47df2d64b8d2a11af4543cc4d0884ce63f5"
+    },
+    {
+      "files": [
+        "mia-vs-det-0022401221_002464.jpg",
+        "mil-vs-okc-0062400001_002900.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "d97d34f7c34dc50f1eb054c4778a41499d8cc7a760ac4fdba812607fd1e4c13b"
+    },
+    {
+      "files": [
+        "mil-vs-okc-0062400001_002901.jpg",
+        "mil-vs-okc-0062400001_002924.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "8453077a61218cc9b48ef7e5584abffd07f1f1cd34ff2b3052b43cf5f7430c58"
+    },
+    {
+      "files": [
+        "min-vs-den-0022400952_003004.jpg",
+        "min-vs-den-0022400952_003060.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "2395f1c75861a0c6f163d2baabcd84e74c30b70a367974dabdc6372552dffce4"
+    },
+    {
+      "files": [
+        "min-vs-den-0022400952_003083.jpg",
+        "min-vs-phx-0022400873_003128.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "c775b48f1b2852b57177827ccf5d901ad675e285bf97dcf308f9092a05f9ec02"
+    },
+    {
+      "files": [
+        "min-vs-phx-0022400873_003129.jpg",
+        "min-vs-phx-0022400873_003164.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "140e9a6aeb93f65460f2b26894516b01b3159528a7f2cf20db6f004d20c6fd80"
+    },
+    {
+      "files": [
+        "nyk-vs-mia-0022400869_003607.jpg",
+        "nyk-vs-mia-0022400869_003620.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "e89b01eeb839a38f1466e9c11594e78a119468757325061d99d41234d2738f90"
+    },
+    {
+      "files": [
+        "nyk-vs-mia-0022400869_003634.jpg",
+        "nyk-vs-mia-0022400869_003649.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "cfb0b6a3f24752fcf7e8a4aed1b6938f1c446b2c00f0fdfaa6ae75ee76a30a26"
+    },
+    {
+      "files": [
+        "phi-vs-uta-0022400433_004500.jpg",
+        "phi-vs-uta-0022400433_004502.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "03d8aebabb38129a8e78cfda7000a2be08a1f07498e05a62fa11e0ca3887ce87"
+    },
+    {
+      "files": [
+        "phi-vs-uta-0022400433_004505.jpg",
+        "phi-vs-uta-0022400433_004574.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "b9376eab0ca188053f5aba3b0616cec6ef8f00ff43877d8806f6c208a87131f6"
+    },
+    {
+      "files": [
+        "sac-vs-hou-0022400862_004900.jpg",
+        "sac-vs-hou-0022400862_004924.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "396fd5c6cc1faa30845df33a7e8c9af1e8b751143b847e89db8e209f1e62e2ff"
+    },
+    {
+      "files": [
+        "sac-vs-hou-0022400862_004975.jpg",
+        "sac-vs-hou-0022400862_004976.jpg"
+      ],
+      "shape": [
+        2,
+        3,
+        704,
+        704
+      ],
+      "dtype": "torch.float32",
+      "tensor_sha256": "c889dac0a6c05931450729089fa3fa0d8a42545fed6aea0794d4f79d759eeaf0"
+    }
+  ],
+  "identical_to_original_baseline_inputs": true,
+  "recipe_sha256": "f78e57c3a31f0e2502f93be3edf654ca4142cecd722855b648d9e8572e58dfd9"
+}

@@ -1,0 +1,8 @@
+{
+  "args": [
+    "typecheck"
+  ],
+  "exitCode": 0,
+  "stdout": "Typecheck    no type errors\nTook         5015ms\n\nSuggested next:\n  npx @expo/agent-cli smoke --android                 — The types are consistent, which is not the same as the project bundling and running: this builds the entry bundle, opens the app and reports where it stops.\n  npx @expo/agent-cli runtime:errors --fail-on-error  — Types and a bundle both being fine still says nothing about what the running app throws, which is the last of the three.\n",
+  "stderr": "(node:34120) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n"
+}

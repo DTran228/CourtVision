@@ -1,0 +1,9 @@
+{
+  "args": [
+    "C:/Program Files/nodejs/node_modules/npm/bin/npm-cli.js",
+    "ci"
+  ],
+  "exitCode": 0,
+  "stdout": "\nadded 484 packages, and audited 485 packages in 39s\n\n41 packages are looking for funding\n  run `npm fund` for details\n\n3 moderate severity vulnerabilities\n\nTo address all issues (including breaking changes), run:\n  npm audit fix --force\n\nRun `npm audit` for details.\n",
+  "stderr": ""
+}

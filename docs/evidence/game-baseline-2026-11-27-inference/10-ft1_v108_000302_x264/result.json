@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "run_id": "3d0acb9f-f7ea-43d3-b228-e55cf4f97725",
+  "video_sha256": "eb7eab17f47d3d10e06334c095ef738f2a7a29a6472abbac394734ad275cc83b",
+  "model_sha256": "dfe3534d51bb21024d1a400c37f0c1fbf0c8b96ea9a56a5f3cb5454813bfd641",
+  "code_sha256": "1b851ba92c3a823afcdb7e97148e4cb6c45fef24de7b605b4e2bddcc0e311a4e",
+  "config_sha256": "7d722584999fecaf3f81d8bd159a90321b6067e1bd1790a8870c46b14b6b43ed",
+  "settings": {
+    "confidence": 0.25,
+    "image_size": 704,
+    "tracker": "baseline",
+    "recovery": false
+  },
+  "device": "cpu",
+  "timebase": {
+    "fps": 23.976,
+    "width": 320,
+    "height": 240,
+    "frames": 146,
+    "duration_seconds": 6.089422756089423,
+    "source_start_seconds": 0.0,
+    "constant_frame_rate": true,
+    "zero_start": true,
+    "mapping": "decoded presentation timestamps; no transforms"
+  },
+  "events": [],
+  "summary": {
+    "candidates": 0,
+    "makes": 0,
+    "misses": 0,
+    "unknown": 0,
+    "review_complete": false,
+    "fg_percent": null
+  },
+  "timings": {
+    "media_validation_seconds": 0.1380069999722764,
+    "model_initialization_seconds": 0.05145199998514727,
+    "decode_seconds": 0.16405950020998716,
+    "inference_seconds": 12.778587999637239,
+    "tracking_classification_seconds": 0.08070700068492442,
+    "artifact_write_seconds": 0.01263309980276972,
+    "encode_seconds": null,
+    "pipeline_seconds": 13.27092600002652
+  },
+  "scene_analysis": {
+    "method": "thumbnail_color_change_v1",
+    "status": "experimental",
+    "scene_count": 1,
+    "boundaries": [],
+    "note": "Heuristic hard cuts only; not complete segmentation, camera stabilization or replay deduplication."
+  }
+}

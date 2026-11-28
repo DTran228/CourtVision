@@ -1,0 +1,180 @@
+{"frame": 0, "timestamp_seconds": 0.0, "detections": [{"class": "hoop", "confidence": 0.7731, "bbox": [233.19, 65.79, 248.43, 82.23]}]}
+{"frame": 1, "timestamp_seconds": 0.0333667000333667, "detections": [{"class": "hoop", "confidence": 0.7563, "bbox": [232.91, 65.6, 249.48, 82.57]}]}
+{"frame": 2, "timestamp_seconds": 0.0667334000667334, "detections": [{"class": "hoop", "confidence": 0.6958, "bbox": [232.97, 65.52, 250.04, 82.41]}]}
+{"frame": 3, "timestamp_seconds": 0.1001001001001001, "detections": [{"class": "hoop", "confidence": 0.7014, "bbox": [233.08, 65.21, 250.19, 82.5]}]}
+{"frame": 4, "timestamp_seconds": 0.1334668001334668, "detections": [{"class": "hoop", "confidence": 0.6882, "bbox": [233.22, 65.16, 250.26, 82.17]}]}
+{"frame": 5, "timestamp_seconds": 0.1668335001668335, "detections": [{"class": "hoop", "confidence": 0.6446, "bbox": [233.36, 64.9, 251.14, 82.91]}]}
+{"frame": 6, "timestamp_seconds": 0.2002002002002002, "detections": [{"class": "hoop", "confidence": 0.7193, "bbox": [233.7, 65.04, 251.49, 83.28]}]}
+{"frame": 7, "timestamp_seconds": 0.2335669002335669, "detections": [{"class": "hoop", "confidence": 0.6745, "bbox": [233.59, 64.83, 251.43, 83.51]}]}
+{"frame": 8, "timestamp_seconds": 0.2669336002669336, "detections": [{"class": "hoop", "confidence": 0.777, "bbox": [233.95, 64.92, 251.16, 83.38]}]}
+{"frame": 9, "timestamp_seconds": 0.3003003003003003, "detections": [{"class": "hoop", "confidence": 0.7596, "bbox": [234.1, 64.86, 251.21, 83.3]}]}
+{"frame": 10, "timestamp_seconds": 0.333667000333667, "detections": [{"class": "hoop", "confidence": 0.8151, "bbox": [234.27, 64.9, 251.23, 82.85]}]}
+{"frame": 11, "timestamp_seconds": 0.3670337003670337, "detections": [{"class": "hoop", "confidence": 0.8116, "bbox": [234.46, 64.89, 251.42, 83.87]}]}
+{"frame": 12, "timestamp_seconds": 0.4004004004004004, "detections": [{"class": "hoop", "confidence": 0.8156, "bbox": [235.05, 65.01, 251.41, 82.57]}]}
+{"frame": 13, "timestamp_seconds": 0.4337671004337671, "detections": [{"class": "hoop", "confidence": 0.8089, "bbox": [234.98, 64.8, 251.82, 83.68]}]}
+{"frame": 14, "timestamp_seconds": 0.4671338004671338, "detections": [{"class": "hoop", "confidence": 0.8329, "bbox": [235.47, 64.77, 251.89, 84.07]}]}
+{"frame": 15, "timestamp_seconds": 0.5005005005005005, "detections": [{"class": "hoop", "confidence": 0.7741, "bbox": [236.15, 64.94, 252.13, 82.88]}]}
+{"frame": 16, "timestamp_seconds": 0.5338672005338672, "detections": [{"class": "hoop", "confidence": 0.7887, "bbox": [236.15, 65.11, 251.76, 83.52]}]}
+{"frame": 17, "timestamp_seconds": 0.5672339005672339, "detections": [{"class": "hoop", "confidence": 0.7942, "bbox": [236.0, 64.75, 252.42, 83.67]}]}
+{"frame": 18, "timestamp_seconds": 0.6006006006006006, "detections": [{"class": "hoop", "confidence": 0.785, "bbox": [236.13, 65.04, 252.02, 83.94]}]}
+{"frame": 19, "timestamp_seconds": 0.6339673006339673, "detections": [{"class": "hoop", "confidence": 0.7852, "bbox": [236.12, 64.69, 252.35, 82.86]}]}
+{"frame": 20, "timestamp_seconds": 0.667334000667334, "detections": [{"class": "hoop", "confidence": 0.7869, "bbox": [236.08, 64.58, 252.51, 83.04]}]}
+{"frame": 21, "timestamp_seconds": 0.7007007007007007, "detections": [{"class": "hoop", "confidence": 0.7687, "bbox": [236.0, 64.53, 252.49, 83.4]}]}
+{"frame": 22, "timestamp_seconds": 0.7340674007340674, "detections": [{"class": "hoop", "confidence": 0.7761, "bbox": [236.3, 64.96, 252.11, 84.95]}, {"class": "basketball", "confidence": 0.3116, "bbox": [103.19, 145.24, 112.17, 154.25]}]}
+{"frame": 23, "timestamp_seconds": 0.7674341007674341, "detections": [{"class": "hoop", "confidence": 0.7504, "bbox": [236.21, 64.62, 252.62, 83.75]}, {"class": "basketball", "confidence": 0.5312, "bbox": [102.34, 144.83, 112.38, 153.89]}]}
+{"frame": 24, "timestamp_seconds": 0.8008008008008008, "detections": [{"class": "hoop", "confidence": 0.7463, "bbox": [236.83, 64.56, 252.93, 81.75]}, {"class": "basketball", "confidence": 0.5637, "bbox": [103.15, 145.2, 112.42, 153.4]}]}
+{"frame": 25, "timestamp_seconds": 0.8341675008341675, "detections": [{"class": "hoop", "confidence": 0.7076, "bbox": [237.1, 64.82, 253.65, 82.02]}, {"class": "basketball", "confidence": 0.3326, "bbox": [103.96, 145.32, 112.88, 153.19]}]}
+{"frame": 26, "timestamp_seconds": 0.8675342008675342, "detections": [{"class": "hoop", "confidence": 0.7644, "bbox": [237.61, 64.58, 254.28, 81.69]}]}
+{"frame": 27, "timestamp_seconds": 0.9009009009009009, "detections": [{"class": "hoop", "confidence": 0.6865, "bbox": [238.49, 64.74, 255.6, 85.77]}]}
+{"frame": 28, "timestamp_seconds": 0.9342676009342676, "detections": [{"class": "hoop", "confidence": 0.7385, "bbox": [239.62, 64.68, 256.5, 84.86]}]}
+{"frame": 29, "timestamp_seconds": 0.9676343009676343, "detections": [{"class": "hoop", "confidence": 0.6247, "bbox": [240.15, 64.34, 257.65, 82.97]}, {"class": "basketball", "confidence": 0.4399, "bbox": [24.79, 119.31, 33.47, 128.07]}]}
+{"frame": 30, "timestamp_seconds": 1.001001001001001, "detections": [{"class": "hoop", "confidence": 0.7492, "bbox": [241.3, 64.16, 258.63, 82.71]}, {"class": "basketball", "confidence": 0.6659, "bbox": [20.98, 124.52, 29.74, 133.3]}]}
+{"frame": 31, "timestamp_seconds": 1.0343677010343677, "detections": [{"class": "hoop", "confidence": 0.7909, "bbox": [242.18, 64.27, 259.39, 86.1]}, {"class": "basketball", "confidence": 0.5635, "bbox": [19.03, 127.04, 27.73, 136.05]}]}
+{"frame": 32, "timestamp_seconds": 1.0677344010677343, "detections": [{"class": "hoop", "confidence": 0.755, "bbox": [243.6, 63.94, 260.36, 82.18]}, {"class": "basketball", "confidence": 0.4214, "bbox": [19.0, 129.31, 27.82, 138.09]}]}
+{"frame": 33, "timestamp_seconds": 1.1011011011011012, "detections": [{"class": "hoop", "confidence": 0.7987, "bbox": [244.97, 63.52, 262.24, 82.12]}, {"class": "basketball", "confidence": 0.68, "bbox": [20.28, 130.71, 28.55, 139.05]}]}
+{"frame": 34, "timestamp_seconds": 1.1344678011344678, "detections": [{"class": "hoop", "confidence": 0.7708, "bbox": [246.62, 63.92, 264.1, 82.19]}, {"class": "basketball", "confidence": 0.6203, "bbox": [22.62, 131.68, 30.84, 139.8]}]}
+{"frame": 35, "timestamp_seconds": 1.1678345011678346, "detections": [{"class": "hoop", "confidence": 0.7507, "bbox": [248.69, 63.63, 265.14, 81.95]}, {"class": "basketball", "confidence": 0.5506, "bbox": [25.01, 132.55, 33.67, 140.73]}]}
+{"frame": 36, "timestamp_seconds": 1.2012012012012012, "detections": [{"class": "hoop", "confidence": 0.7751, "bbox": [250.38, 64.07, 266.2, 81.35]}, {"class": "basketball", "confidence": 0.502, "bbox": [28.1, 132.84, 36.35, 140.81]}]}
+{"frame": 37, "timestamp_seconds": 1.2345679012345678, "detections": [{"class": "hoop", "confidence": 0.7939, "bbox": [251.67, 63.45, 268.89, 82.75]}, {"class": "basketball", "confidence": 0.5043, "bbox": [31.15, 132.85, 39.07, 140.44]}]}
+{"frame": 38, "timestamp_seconds": 1.2679346012679347, "detections": [{"class": "hoop", "confidence": 0.7794, "bbox": [252.74, 63.32, 270.68, 84.34]}, {"class": "basketball", "confidence": 0.4538, "bbox": [34.43, 132.44, 42.64, 140.15]}]}
+{"frame": 39, "timestamp_seconds": 1.3013013013013013, "detections": [{"class": "hoop", "confidence": 0.7423, "bbox": [255.1, 63.12, 273.02, 82.75]}, {"class": "basketball", "confidence": 0.4882, "bbox": [37.67, 131.7, 45.97, 140.12]}]}
+{"frame": 40, "timestamp_seconds": 1.334668001334668, "detections": [{"class": "hoop", "confidence": 0.8076, "bbox": [256.04, 63.19, 273.38, 82.95]}]}
+{"frame": 41, "timestamp_seconds": 1.3680347013680347, "detections": [{"class": "hoop", "confidence": 0.795, "bbox": [257.57, 63.65, 274.12, 83.01]}]}
+{"frame": 42, "timestamp_seconds": 1.4014014014014013, "detections": [{"class": "hoop", "confidence": 0.7828, "bbox": [258.14, 63.68, 275.25, 83.63]}]}
+{"frame": 43, "timestamp_seconds": 1.4347681014347682, "detections": [{"class": "hoop", "confidence": 0.773, "bbox": [259.05, 63.27, 275.82, 82.58]}]}
+{"frame": 44, "timestamp_seconds": 1.4681348014681348, "detections": [{"class": "hoop", "confidence": 0.7992, "bbox": [259.11, 63.45, 275.58, 82.45]}]}
+{"frame": 45, "timestamp_seconds": 1.5015015015015014, "detections": [{"class": "hoop", "confidence": 0.7992, "bbox": [258.6, 63.27, 275.65, 83.03]}]}
+{"frame": 46, "timestamp_seconds": 1.5348682015348682, "detections": [{"class": "hoop", "confidence": 0.7889, "bbox": [258.14, 63.33, 275.15, 81.87]}, {"class": "hoop", "confidence": 0.3469, "bbox": [257.95, 65.01, 275.79, 87.14]}]}
+{"frame": 47, "timestamp_seconds": 1.5682349015682349, "detections": [{"class": "hoop", "confidence": 0.8368, "bbox": [257.43, 63.27, 275.02, 82.91]}, {"class": "basketball", "confidence": 0.4997, "bbox": [61.51, 133.17, 69.9, 141.31]}]}
+{"frame": 48, "timestamp_seconds": 1.6016016016016017, "detections": [{"class": "hoop", "confidence": 0.8329, "bbox": [256.91, 63.24, 273.4, 80.85]}, {"class": "basketball", "confidence": 0.4483, "bbox": [61.24, 132.99, 70.04, 141.8]}]}
+{"frame": 49, "timestamp_seconds": 1.6349683016349683, "detections": [{"class": "hoop", "confidence": 0.8077, "bbox": [256.13, 63.03, 273.47, 82.25]}, {"class": "basketball", "confidence": 0.3092, "bbox": [61.52, 133.35, 70.5, 142.49]}]}
+{"frame": 50, "timestamp_seconds": 1.668335001668335, "detections": [{"class": "hoop", "confidence": 0.7971, "bbox": [255.66, 63.03, 272.97, 82.48]}, {"class": "basketball", "confidence": 0.428, "bbox": [62.47, 134.24, 70.91, 142.3]}]}
+{"frame": 51, "timestamp_seconds": 1.7017017017017018, "detections": [{"class": "hoop", "confidence": 0.7423, "bbox": [254.46, 63.31, 272.67, 82.28]}, {"class": "basketball", "confidence": 0.5089, "bbox": [63.6, 134.09, 71.52, 141.82]}]}
+{"frame": 52, "timestamp_seconds": 1.7350684017350684, "detections": [{"class": "hoop", "confidence": 0.8053, "bbox": [253.94, 63.9, 271.3, 82.87]}]}
+{"frame": 53, "timestamp_seconds": 1.768435101768435, "detections": [{"class": "hoop", "confidence": 0.8576, "bbox": [252.41, 63.66, 270.95, 85.58]}, {"class": "basketball", "confidence": 0.3848, "bbox": [64.02, 128.57, 73.43, 137.2]}]}
+{"frame": 54, "timestamp_seconds": 1.8018018018018018, "detections": [{"class": "hoop", "confidence": 0.8495, "bbox": [252.08, 63.96, 269.76, 84.29]}, {"class": "basketball", "confidence": 0.2557, "bbox": [63.23, 123.7, 72.73, 132.05]}]}
+{"frame": 55, "timestamp_seconds": 1.8351685018351684, "detections": [{"class": "hoop", "confidence": 0.805, "bbox": [251.34, 63.85, 268.8, 82.82]}]}
+{"frame": 56, "timestamp_seconds": 1.8685352018685353, "detections": [{"class": "hoop", "confidence": 0.8277, "bbox": [250.58, 64.88, 267.47, 84.13]}]}
+{"frame": 57, "timestamp_seconds": 1.901901901901902, "detections": [{"class": "hoop", "confidence": 0.8245, "bbox": [248.78, 64.49, 266.76, 84.84]}]}
+{"frame": 58, "timestamp_seconds": 1.9352686019352685, "detections": [{"class": "hoop", "confidence": 0.7708, "bbox": [247.91, 64.73, 265.58, 83.44]}]}
+{"frame": 59, "timestamp_seconds": 1.9686353019686353, "detections": [{"class": "hoop", "confidence": 0.7478, "bbox": [247.38, 64.94, 265.32, 83.68]}]}
+{"frame": 60, "timestamp_seconds": 2.002002002002002, "detections": [{"class": "hoop", "confidence": 0.7601, "bbox": [246.74, 66.0, 263.68, 83.41]}]}
+{"frame": 61, "timestamp_seconds": 2.0353687020353686, "detections": [{"class": "hoop", "confidence": 0.7277, "bbox": [245.47, 66.34, 263.07, 86.12]}]}
+{"frame": 62, "timestamp_seconds": 2.0687354020687354, "detections": [{"class": "hoop", "confidence": 0.7833, "bbox": [244.93, 68.22, 262.28, 86.28]}]}
+{"frame": 63, "timestamp_seconds": 2.1021021021021022, "detections": [{"class": "hoop", "confidence": 0.7378, "bbox": [244.0, 68.89, 261.45, 87.38]}]}
+{"frame": 64, "timestamp_seconds": 2.1354688021354686, "detections": [{"class": "hoop", "confidence": 0.8315, "bbox": [243.44, 70.69, 258.74, 86.8]}]}
+{"frame": 65, "timestamp_seconds": 2.1688355021688355, "detections": [{"class": "hoop", "confidence": 0.6787, "bbox": [242.58, 72.12, 259.16, 91.61]}]}
+{"frame": 66, "timestamp_seconds": 2.2022022022022023, "detections": [{"class": "hoop", "confidence": 0.8356, "bbox": [241.34, 72.5, 258.57, 90.52]}]}
+{"frame": 67, "timestamp_seconds": 2.2355689022355687, "detections": [{"class": "hoop", "confidence": 0.7358, "bbox": [240.87, 73.1, 257.29, 90.2]}]}
+{"frame": 68, "timestamp_seconds": 2.2689356022689355, "detections": [{"class": "hoop", "confidence": 0.778, "bbox": [240.34, 74.9, 255.62, 91.34]}]}
+{"frame": 69, "timestamp_seconds": 2.3023023023023024, "detections": [{"class": "hoop", "confidence": 0.7612, "bbox": [238.99, 75.4, 255.55, 95.98]}]}
+{"frame": 70, "timestamp_seconds": 2.335669002335669, "detections": [{"class": "hoop", "confidence": 0.8137, "bbox": [237.83, 75.91, 255.06, 95.8]}]}
+{"frame": 71, "timestamp_seconds": 2.3690357023690356, "detections": [{"class": "hoop", "confidence": 0.806, "bbox": [237.34, 76.42, 254.4, 95.58]}]}
+{"frame": 72, "timestamp_seconds": 2.4024024024024024, "detections": [{"class": "hoop", "confidence": 0.8126, "bbox": [236.69, 77.29, 252.6, 94.98]}]}
+{"frame": 73, "timestamp_seconds": 2.4357691024357693, "detections": [{"class": "hoop", "confidence": 0.8059, "bbox": [235.82, 77.39, 251.66, 95.51]}]}
+{"frame": 74, "timestamp_seconds": 2.4691358024691357, "detections": [{"class": "hoop", "confidence": 0.8031, "bbox": [235.19, 77.73, 251.58, 96.39]}]}
+{"frame": 75, "timestamp_seconds": 2.5025025025025025, "detections": [{"class": "hoop", "confidence": 0.7406, "bbox": [235.0, 78.04, 250.78, 96.19]}]}
+{"frame": 76, "timestamp_seconds": 2.5358692025358693, "detections": [{"class": "hoop", "confidence": 0.6969, "bbox": [233.91, 78.15, 249.4, 95.23]}]}
+{"frame": 77, "timestamp_seconds": 2.5692359025692357, "detections": [{"class": "hoop", "confidence": 0.6211, "bbox": [232.71, 78.79, 248.64, 96.72]}]}
+{"frame": 78, "timestamp_seconds": 2.6026026026026026, "detections": [{"class": "hoop", "confidence": 0.7636, "bbox": [231.85, 79.28, 248.14, 100.08]}]}
+{"frame": 79, "timestamp_seconds": 2.6359693026359694, "detections": [{"class": "hoop", "confidence": 0.8216, "bbox": [230.9, 79.09, 247.94, 101.18]}]}
+{"frame": 80, "timestamp_seconds": 2.669336002669336, "detections": [{"class": "hoop", "confidence": 0.8396, "bbox": [230.35, 79.68, 246.94, 99.33]}]}
+{"frame": 81, "timestamp_seconds": 2.7027027027027026, "detections": [{"class": "hoop", "confidence": 0.8096, "bbox": [229.33, 79.53, 246.68, 101.35]}]}
+{"frame": 82, "timestamp_seconds": 2.7360694027360695, "detections": [{"class": "hoop", "confidence": 0.8207, "bbox": [229.01, 79.82, 246.17, 100.12]}]}
+{"frame": 83, "timestamp_seconds": 2.7694361027694363, "detections": [{"class": "hoop", "confidence": 0.8009, "bbox": [228.43, 79.82, 245.54, 99.63]}]}
+{"frame": 84, "timestamp_seconds": 2.8028028028028027, "detections": [{"class": "hoop", "confidence": 0.805, "bbox": [228.47, 80.0, 244.48, 97.83]}]}
+{"frame": 85, "timestamp_seconds": 2.8361695028361695, "detections": [{"class": "hoop", "confidence": 0.8217, "bbox": [227.5, 79.89, 244.49, 99.46]}]}
+{"frame": 86, "timestamp_seconds": 2.8695362028695364, "detections": [{"class": "hoop", "confidence": 0.784, "bbox": [227.22, 80.04, 244.32, 99.17]}]}
+{"frame": 87, "timestamp_seconds": 2.9029029029029028, "detections": [{"class": "hoop", "confidence": 0.7681, "bbox": [226.6, 80.65, 243.83, 99.31]}]}
+{"frame": 88, "timestamp_seconds": 2.9362696029362696, "detections": [{"class": "hoop", "confidence": 0.7299, "bbox": [226.63, 81.34, 243.05, 99.05]}]}
+{"frame": 89, "timestamp_seconds": 2.9696363029696364, "detections": [{"class": "hoop", "confidence": 0.5907, "bbox": [226.02, 81.79, 242.53, 100.07]}]}
+{"frame": 90, "timestamp_seconds": 3.003003003003003, "detections": [{"class": "hoop", "confidence": 0.6863, "bbox": [225.59, 82.47, 241.56, 101.51]}]}
+{"frame": 91, "timestamp_seconds": 3.0363697030363697, "detections": [{"class": "hoop", "confidence": 0.6762, "bbox": [225.0, 82.62, 241.57, 102.25]}]}
+{"frame": 92, "timestamp_seconds": 3.0697364030697365, "detections": [{"class": "hoop", "confidence": 0.6664, "bbox": [224.07, 82.49, 241.43, 103.18]}]}
+{"frame": 93, "timestamp_seconds": 3.103103103103103, "detections": [{"class": "hoop", "confidence": 0.7184, "bbox": [223.54, 82.51, 239.85, 103.65]}]}
+{"frame": 94, "timestamp_seconds": 3.1364698031364697, "detections": [{"class": "hoop", "confidence": 0.7473, "bbox": [223.08, 82.25, 239.56, 103.55]}]}
+{"frame": 95, "timestamp_seconds": 3.1698365031698366, "detections": [{"class": "hoop", "confidence": 0.7609, "bbox": [222.57, 82.0, 239.31, 102.86]}]}
+{"frame": 96, "timestamp_seconds": 3.2032032032032034, "detections": [{"class": "hoop", "confidence": 0.7278, "bbox": [222.48, 82.03, 238.51, 100.75]}]}
+{"frame": 97, "timestamp_seconds": 3.23656990323657, "detections": [{"class": "hoop", "confidence": 0.7204, "bbox": [221.83, 81.67, 239.23, 103.18]}]}
+{"frame": 98, "timestamp_seconds": 3.2699366032699366, "detections": [{"class": "hoop", "confidence": 0.7609, "bbox": [221.82, 81.91, 238.43, 101.95]}]}
+{"frame": 99, "timestamp_seconds": 3.3033033033033035, "detections": [{"class": "hoop", "confidence": 0.7842, "bbox": [221.53, 81.9, 237.36, 99.72]}]}
+{"frame": 100, "timestamp_seconds": 3.33667000333667, "detections": [{"class": "hoop", "confidence": 0.8041, "bbox": [220.91, 81.49, 237.29, 100.61]}]}
+{"frame": 101, "timestamp_seconds": 3.3700367033700367, "detections": [{"class": "hoop", "confidence": 0.7626, "bbox": [220.57, 80.99, 237.49, 102.2]}]}
+{"frame": 102, "timestamp_seconds": 3.4034034034034035, "detections": [{"class": "hoop", "confidence": 0.7633, "bbox": [220.34, 81.05, 236.99, 99.42]}]}
+{"frame": 103, "timestamp_seconds": 3.43677010343677, "detections": [{"class": "hoop", "confidence": 0.7344, "bbox": [219.94, 80.68, 236.81, 98.93]}]}
+{"frame": 104, "timestamp_seconds": 3.4701368034701368, "detections": [{"class": "hoop", "confidence": 0.7498, "bbox": [219.7, 81.29, 235.83, 98.98]}]}
+{"frame": 105, "timestamp_seconds": 3.5035035035035036, "detections": [{"class": "hoop", "confidence": 0.7225, "bbox": [219.25, 81.02, 235.93, 99.62]}]}
+{"frame": 106, "timestamp_seconds": 3.53687020353687, "detections": [{"class": "hoop", "confidence": 0.7101, "bbox": [219.5, 80.53, 236.63, 98.15]}]}
+{"frame": 107, "timestamp_seconds": 3.570236903570237, "detections": [{"class": "hoop", "confidence": 0.574, "bbox": [219.17, 81.13, 235.37, 96.99]}]}
+{"frame": 108, "timestamp_seconds": 3.6036036036036037, "detections": [{"class": "hoop", "confidence": 0.5585, "bbox": [219.09, 80.87, 233.85, 95.76]}]}
+{"frame": 109, "timestamp_seconds": 3.6369703036369705, "detections": [{"class": "hoop", "confidence": 0.3943, "bbox": [218.55, 80.86, 235.89, 97.44]}]}
+{"frame": 110, "timestamp_seconds": 3.670337003670337, "detections": [{"class": "hoop", "confidence": 0.3686, "bbox": [218.19, 81.24, 236.47, 102.72]}]}
+{"frame": 111, "timestamp_seconds": 3.7037037037037037, "detections": [{"class": "hoop", "confidence": 0.2658, "bbox": [218.11, 83.16, 234.9, 104.87]}]}
+{"frame": 112, "timestamp_seconds": 3.7370704037370706, "detections": [{"class": "hoop", "confidence": 0.3427, "bbox": [217.89, 81.08, 234.38, 102.3]}]}
+{"frame": 113, "timestamp_seconds": 3.770437103770437, "detections": [{"class": "hoop", "confidence": 0.3295, "bbox": [217.61, 80.42, 234.71, 98.27]}]}
+{"frame": 114, "timestamp_seconds": 3.803803803803804, "detections": [{"class": "hoop", "confidence": 0.4958, "bbox": [217.46, 79.74, 234.22, 95.52]}]}
+{"frame": 115, "timestamp_seconds": 3.8371705038371706, "detections": [{"class": "hoop", "confidence": 0.7342, "bbox": [216.35, 79.65, 233.18, 96.3]}]}
+{"frame": 116, "timestamp_seconds": 3.870537203870537, "detections": [{"class": "hoop", "confidence": 0.8132, "bbox": [216.4, 79.54, 233.28, 95.76]}]}
+{"frame": 117, "timestamp_seconds": 3.903903903903904, "detections": [{"class": "hoop", "confidence": 0.8351, "bbox": [215.97, 79.65, 233.11, 96.55]}]}
+{"frame": 118, "timestamp_seconds": 3.9372706039372707, "detections": [{"class": "hoop", "confidence": 0.8574, "bbox": [215.65, 79.54, 232.69, 98.36]}]}
+{"frame": 119, "timestamp_seconds": 3.9706373039706375, "detections": [{"class": "hoop", "confidence": 0.8648, "bbox": [215.37, 79.56, 232.59, 99.36]}]}
+{"frame": 120, "timestamp_seconds": 4.004004004004004, "detections": [{"class": "hoop", "confidence": 0.8624, "bbox": [215.37, 79.6, 231.98, 98.33]}]}
+{"frame": 121, "timestamp_seconds": 4.037370704037371, "detections": [{"class": "hoop", "confidence": 0.8421, "bbox": [215.1, 79.63, 231.87, 97.12]}]}
+{"frame": 122, "timestamp_seconds": 4.070737404070737, "detections": [{"class": "hoop", "confidence": 0.835, "bbox": [214.4, 79.53, 231.45, 97.81]}]}
+{"frame": 123, "timestamp_seconds": 4.104104104104104, "detections": [{"class": "hoop", "confidence": 0.8273, "bbox": [214.27, 78.98, 231.08, 96.4]}]}
+{"frame": 124, "timestamp_seconds": 4.137470804137471, "detections": [{"class": "hoop", "confidence": 0.8189, "bbox": [214.21, 79.0, 231.05, 95.99]}]}
+{"frame": 125, "timestamp_seconds": 4.170837504170837, "detections": [{"class": "hoop", "confidence": 0.814, "bbox": [213.64, 78.73, 231.15, 96.36]}, {"class": "basketball", "confidence": 0.5771, "bbox": [195.43, 116.05, 203.82, 124.92]}]}
+{"frame": 126, "timestamp_seconds": 4.2042042042042045, "detections": [{"class": "hoop", "confidence": 0.8106, "bbox": [213.83, 78.6, 231.35, 96.31]}, {"class": "basketball", "confidence": 0.3963, "bbox": [193.9, 113.2, 203.0, 122.94]}]}
+{"frame": 127, "timestamp_seconds": 4.237570904237571, "detections": [{"class": "hoop", "confidence": 0.8417, "bbox": [213.74, 78.37, 231.3, 96.11]}]}
+{"frame": 128, "timestamp_seconds": 4.270937604270937, "detections": [{"class": "hoop", "confidence": 0.786, "bbox": [213.69, 78.55, 230.93, 96.05]}]}
+{"frame": 129, "timestamp_seconds": 4.3043043043043046, "detections": [{"class": "hoop", "confidence": 0.7852, "bbox": [213.29, 78.62, 231.03, 95.58]}, {"class": "hoop", "confidence": 0.2682, "bbox": [213.5, 79.66, 230.4, 102.67]}]}
+{"frame": 130, "timestamp_seconds": 4.337671004337671, "detections": [{"class": "hoop", "confidence": 0.7747, "bbox": [212.86, 78.3, 230.9, 97.01]}, {"class": "basketball", "confidence": 0.3671, "bbox": [213.69, 89.47, 228.74, 104.28]}]}
+{"frame": 131, "timestamp_seconds": 4.371037704371037, "detections": [{"class": "hoop", "confidence": 0.7802, "bbox": [212.81, 78.25, 230.75, 96.26]}, {"class": "basketball", "confidence": 0.2979, "bbox": [213.22, 89.14, 228.98, 104.26]}]}
+{"frame": 132, "timestamp_seconds": 4.404404404404405, "detections": [{"class": "hoop", "confidence": 0.8137, "bbox": [212.91, 78.48, 230.27, 95.85]}, {"class": "basketball", "confidence": 0.3001, "bbox": [213.0, 89.26, 228.35, 104.26]}]}
+{"frame": 133, "timestamp_seconds": 4.437771104437771, "detections": [{"class": "hoop", "confidence": 0.7982, "bbox": [212.37, 77.88, 230.25, 96.2]}, {"class": "basketball", "confidence": 0.3608, "bbox": [212.68, 89.1, 228.38, 104.23]}]}
+{"frame": 134, "timestamp_seconds": 4.471137804471137, "detections": [{"class": "hoop", "confidence": 0.7555, "bbox": [212.36, 77.99, 229.52, 95.09]}, {"class": "basketball", "confidence": 0.3885, "bbox": [212.85, 89.26, 228.13, 104.32]}]}
+{"frame": 135, "timestamp_seconds": 4.504504504504505, "detections": [{"class": "hoop", "confidence": 0.7701, "bbox": [212.0, 77.8, 229.15, 95.25]}, {"class": "basketball", "confidence": 0.3784, "bbox": [212.42, 89.2, 227.14, 104.2]}, {"class": "hoop", "confidence": 0.3548, "bbox": [212.16, 86.18, 228.42, 103.49]}]}
+{"frame": 136, "timestamp_seconds": 4.537871204537871, "detections": [{"class": "hoop", "confidence": 0.8161, "bbox": [211.56, 77.94, 228.83, 95.51]}, {"class": "hoop", "confidence": 0.5673, "bbox": [211.51, 80.35, 228.6, 102.86]}]}
+{"frame": 137, "timestamp_seconds": 4.5712379045712375, "detections": [{"class": "hoop", "confidence": 0.8193, "bbox": [210.71, 77.91, 228.27, 96.5]}]}
+{"frame": 138, "timestamp_seconds": 4.604604604604605, "detections": [{"class": "hoop", "confidence": 0.8219, "bbox": [209.98, 77.43, 228.38, 96.31]}, {"class": "hoop", "confidence": 0.5342, "bbox": [210.24, 78.63, 227.75, 102.43]}, {"class": "basketball", "confidence": 0.3517, "bbox": [210.69, 88.57, 225.61, 103.93]}]}
+{"frame": 139, "timestamp_seconds": 4.637971304637971, "detections": [{"class": "hoop", "confidence": 0.8394, "bbox": [209.8, 77.53, 227.58, 96.86]}]}
+{"frame": 140, "timestamp_seconds": 4.671338004671338, "detections": [{"class": "hoop", "confidence": 0.8418, "bbox": [209.12, 77.55, 226.26, 96.2]}]}
+{"frame": 141, "timestamp_seconds": 4.704704704704705, "detections": [{"class": "hoop", "confidence": 0.8343, "bbox": [207.81, 77.34, 225.31, 97.36]}]}
+{"frame": 142, "timestamp_seconds": 4.738071404738071, "detections": [{"class": "hoop", "confidence": 0.8314, "bbox": [207.0, 77.2, 224.47, 96.08]}]}
+{"frame": 143, "timestamp_seconds": 4.7714381047714385, "detections": [{"class": "hoop", "confidence": 0.807, "bbox": [206.05, 77.09, 223.93, 98.61]}, {"class": "basketball", "confidence": 0.3114, "bbox": [206.45, 87.97, 221.92, 103.51]}]}
+{"frame": 144, "timestamp_seconds": 4.804804804804805, "detections": [{"class": "hoop", "confidence": 0.8347, "bbox": [205.25, 77.16, 222.66, 96.99]}]}
+{"frame": 145, "timestamp_seconds": 4.838171504838171, "detections": [{"class": "hoop", "confidence": 0.8052, "bbox": [204.45, 77.18, 221.65, 96.26]}]}
+{"frame": 146, "timestamp_seconds": 4.8715382048715385, "detections": [{"class": "hoop", "confidence": 0.8234, "bbox": [203.4, 77.22, 220.7, 97.68]}]}
+{"frame": 147, "timestamp_seconds": 4.904904904904905, "detections": [{"class": "hoop", "confidence": 0.7807, "bbox": [202.34, 76.79, 220.66, 96.17]}, {"class": "basketball", "confidence": 0.4876, "bbox": [203.62, 88.2, 216.94, 101.77]}, {"class": "basketball", "confidence": 0.3618, "bbox": [202.87, 84.2, 219.33, 101.24]}]}
+{"frame": 148, "timestamp_seconds": 4.938271604938271, "detections": [{"class": "hoop", "confidence": 0.802, "bbox": [201.4, 76.75, 219.5, 95.91]}, {"class": "basketball", "confidence": 0.4858, "bbox": [201.54, 83.02, 218.15, 100.65]}, {"class": "basketball", "confidence": 0.4393, "bbox": [203.04, 88.39, 215.67, 101.19]}]}
+{"frame": 149, "timestamp_seconds": 4.971638304971639, "detections": [{"class": "hoop", "confidence": 0.8338, "bbox": [200.87, 76.89, 218.32, 95.87]}]}
+{"frame": 150, "timestamp_seconds": 5.005005005005005, "detections": [{"class": "hoop", "confidence": 0.8245, "bbox": [200.39, 76.38, 218.32, 95.81]}]}
+{"frame": 151, "timestamp_seconds": 5.038371705038371, "detections": [{"class": "hoop", "confidence": 0.8171, "bbox": [199.82, 76.44, 217.07, 95.39]}]}
+{"frame": 152, "timestamp_seconds": 5.071738405071739, "detections": [{"class": "hoop", "confidence": 0.8478, "bbox": [199.62, 76.46, 217.0, 96.4]}]}
+{"frame": 153, "timestamp_seconds": 5.105105105105105, "detections": [{"class": "hoop", "confidence": 0.7466, "bbox": [199.5, 76.33, 217.17, 95.74]}]}
+{"frame": 154, "timestamp_seconds": 5.1384718051384715, "detections": [{"class": "hoop", "confidence": 0.7238, "bbox": [198.9, 76.24, 216.97, 97.3]}, {"class": "basketball", "confidence": 0.4338, "bbox": [200.1, 87.35, 214.28, 100.77]}, {"class": "basketball", "confidence": 0.4054, "bbox": [199.08, 84.78, 215.89, 99.82]}]}
+{"frame": 155, "timestamp_seconds": 5.171838505171839, "detections": [{"class": "hoop", "confidence": 0.7108, "bbox": [198.86, 76.27, 216.54, 95.87]}, {"class": "basketball", "confidence": 0.4969, "bbox": [200.03, 87.59, 212.43, 100.18]}]}
+{"frame": 156, "timestamp_seconds": 5.205205205205205, "detections": [{"class": "hoop", "confidence": 0.7318, "bbox": [198.51, 76.34, 215.88, 95.17]}, {"class": "basketball", "confidence": 0.4069, "bbox": [199.08, 87.67, 211.99, 99.57]}]}
+{"frame": 157, "timestamp_seconds": 5.2385719052385715, "detections": [{"class": "hoop", "confidence": 0.6498, "bbox": [197.94, 76.31, 216.06, 94.46]}, {"class": "basketball", "confidence": 0.3781, "bbox": [198.61, 87.48, 213.62, 100.14]}]}
+{"frame": 158, "timestamp_seconds": 5.271938605271939, "detections": [{"class": "hoop", "confidence": 0.6936, "bbox": [197.51, 75.71, 216.11, 96.63]}, {"class": "basketball", "confidence": 0.4393, "bbox": [198.15, 87.33, 214.14, 100.21]}]}
+{"frame": 159, "timestamp_seconds": 5.305305305305305, "detections": [{"class": "hoop", "confidence": 0.698, "bbox": [197.81, 76.16, 215.72, 94.61]}]}
+{"frame": 160, "timestamp_seconds": 5.338672005338672, "detections": [{"class": "hoop", "confidence": 0.646, "bbox": [197.11, 75.71, 215.32, 94.87]}]}
+{"frame": 161, "timestamp_seconds": 5.372038705372039, "detections": [{"class": "hoop", "confidence": 0.6559, "bbox": [197.1, 75.66, 215.11, 95.48]}]}
+{"frame": 162, "timestamp_seconds": 5.405405405405405, "detections": [{"class": "hoop", "confidence": 0.6591, "bbox": [196.75, 75.18, 215.31, 95.58]}]}
+{"frame": 163, "timestamp_seconds": 5.4387721054387725, "detections": [{"class": "hoop", "confidence": 0.7262, "bbox": [196.86, 74.97, 215.38, 95.98]}, {"class": "basketball", "confidence": 0.288, "bbox": [205.52, 109.08, 218.79, 121.49]}]}
+{"frame": 164, "timestamp_seconds": 5.472138805472139, "detections": [{"class": "hoop", "confidence": 0.7614, "bbox": [196.74, 74.87, 215.43, 95.47]}]}
+{"frame": 165, "timestamp_seconds": 5.505505505505505, "detections": [{"class": "hoop", "confidence": 0.7243, "bbox": [197.05, 74.97, 215.48, 94.8]}]}
+{"frame": 166, "timestamp_seconds": 5.538872205538873, "detections": [{"class": "hoop", "confidence": 0.7715, "bbox": [197.29, 75.11, 215.89, 94.95]}]}
+{"frame": 167, "timestamp_seconds": 5.572238905572239, "detections": [{"class": "hoop", "confidence": 0.7598, "bbox": [197.46, 74.77, 216.35, 95.06]}]}
+{"frame": 168, "timestamp_seconds": 5.605605605605605, "detections": [{"class": "hoop", "confidence": 0.7342, "bbox": [197.45, 75.13, 215.72, 94.23]}]}
+{"frame": 169, "timestamp_seconds": 5.638972305638973, "detections": [{"class": "hoop", "confidence": 0.7572, "bbox": [197.41, 74.84, 216.35, 95.26]}]}
+{"frame": 170, "timestamp_seconds": 5.672339005672339, "detections": [{"class": "hoop", "confidence": 0.8007, "bbox": [197.67, 75.09, 215.94, 95.48]}]}
+{"frame": 171, "timestamp_seconds": 5.7057057057057055, "detections": [{"class": "hoop", "confidence": 0.8569, "bbox": [197.77, 75.03, 216.43, 95.5]}]}
+{"frame": 172, "timestamp_seconds": 5.739072405739073, "detections": [{"class": "hoop", "confidence": 0.8642, "bbox": [197.88, 75.08, 216.58, 96.04]}]}
+{"frame": 173, "timestamp_seconds": 5.772439105772439, "detections": [{"class": "hoop", "confidence": 0.8404, "bbox": [198.13, 75.07, 216.68, 95.89]}]}
+{"frame": 174, "timestamp_seconds": 5.8058058058058055, "detections": [{"class": "hoop", "confidence": 0.8536, "bbox": [198.0, 74.78, 216.79, 95.64]}]}
+{"frame": 175, "timestamp_seconds": 5.839172505839173, "detections": [{"class": "hoop", "confidence": 0.7965, "bbox": [198.18, 75.21, 216.17, 95.75]}]}
+{"frame": 176, "timestamp_seconds": 5.872539205872539, "detections": []}
+{"frame": 177, "timestamp_seconds": 5.905905905905906, "detections": []}
+{"frame": 178, "timestamp_seconds": 5.939272605939273, "detections": []}
+{"frame": 179, "timestamp_seconds": 5.972639305972639, "detections": []}

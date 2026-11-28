@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-27T22:03:02.5134215Z",
+  "session_preserved": "fd7fc5e7-e983-4edf-b8db-a61f13afdff0",
+  "revision": 0,
+  "automatic_status": "not_qualified",
+  "requires_user_review": false,
+  "final_statistics": null,
+  "reason_codes": [
+    "moving_camera_game_accuracy_not_validated",
+    "whole_clip_attempt_coverage_not_validated",
+    "replay_deduplication_not_validated",
+    "field_goals_and_free_throws_not_distinguished",
+    "unresolved_outcomes"
+  ],
+  "scope": "Final staging host API after verified source restart; not new native UI/accuracy acceptance"
+}

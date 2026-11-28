@@ -1,0 +1,15 @@
+test_archive_path_escape_rejected_before_any_extraction (tests.test_local_detector_pilot.LocalDetectorPilotTests.test_archive_path_escape_rejected_before_any_extraction) ... ok
+test_existing_preparation_is_preserved (tests.test_local_detector_pilot.LocalDetectorPilotTests.test_existing_preparation_is_preserved) ... ok
+test_game_partition_is_deterministic_disjoint_and_groups_frames (tests.test_local_detector_pilot.LocalDetectorPilotTests.test_game_partition_is_deterministic_disjoint_and_groups_frames) ... ok
+test_invalid_box_or_class_cannot_silently_enter_training (tests.test_local_detector_pilot.LocalDetectorPilotTests.test_invalid_box_or_class_cannot_silently_enter_training) ... ok
+test_failed_serialization_does_not_leave_partial_evidence (tests.test_local_detector_pilot.MetricArtifactTests.test_failed_serialization_does_not_leave_partial_evidence) ... ok
+test_library_numpy_counts_and_scores_round_trip_as_json (tests.test_local_detector_pilot.MetricArtifactTests.test_library_numpy_counts_and_scores_round_trip_as_json) ... ok
+test_frozen_manifest_tamper_is_refused_before_data_read (tests.test_local_detector_pilot.TwoClassExperimentTests.test_frozen_manifest_tamper_is_refused_before_data_read) ... ok
+test_hashes_negatives_and_data_tampering (tests.test_local_detector_pilot.TwoClassExperimentTests.test_hashes_negatives_and_data_tampering) ... ok
+test_remapping_preserves_ball_hoop_coordinates_and_negative_frames (tests.test_local_detector_pilot.TwoClassExperimentTests.test_remapping_preserves_ball_hoop_coordinates_and_negative_frames) ... ok
+test_train_validation_and_reserved_game_injection_refused (tests.test_local_detector_pilot.TwoClassExperimentTests.test_train_validation_and_reserved_game_injection_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.632s
+
+OK

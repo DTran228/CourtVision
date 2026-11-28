@@ -1,0 +1,14 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "ultralytics": "8.4.164",
+    "numpy": "2.5.4",
+    "opencv-python": "4.14.0.94",
+    "PyYAML": "6.0.4"
+  },
+  "script_ast_valid": true,
+  "process_env_note": "SystemRoot/windir=C:/Windows; PYTHONDONTWRITEBYTECODE=1; no installs"
+}

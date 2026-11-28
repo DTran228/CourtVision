@@ -1,0 +1,10 @@
+{
+  "unauthenticated_status": 401,
+  "api_health": "ok",
+  "authenticated_status": 200,
+  "scope": "Host-side staging verification only; no physical-device pass claimed",
+  "metro_status": "packager-status:running",
+  "sessions_count": 0,
+  "ios_manifest_status": 200,
+  "sdk": "58.0.0"
+}

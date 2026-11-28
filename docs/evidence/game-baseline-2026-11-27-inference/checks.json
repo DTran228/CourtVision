@@ -1,0 +1,7 @@
+{
+  "command": ".venv/Scripts/python.exe -m unittest tests.test_game_baseline -v",
+  "tests_run": 6,
+  "passed": true,
+  "output": "test_exact_source_class_not_filename_guess (tests.test_game_baseline.GameBaselineTests.test_exact_source_class_not_filename_guess) ... ok\ntest_missing_detection_distinct_from_unselected_detection (tests.test_game_baseline.GameBaselineTests.test_missing_detection_distinct_from_unselected_detection) ... ok\ntest_multiple_outputs_never_pick_favorable_candidate (tests.test_game_baseline.GameBaselineTests.test_multiple_outputs_never_pick_favorable_candidate) ... ok\ntest_placeholder_pending_invalid_and_failed_remain_excluded (tests.test_game_baseline.GameBaselineTests.test_placeholder_pending_invalid_and_failed_remain_excluded) ... ok\ntest_refuse_overwrite (tests.test_game_baseline.GameBaselineTests.test_refuse_overwrite) ... ok\ntest_tampered_label_and_duplicate_not_eligible (tests.test_game_baseline.GameBaselineTests.test_tampered_label_and_duplicate_not_eligible) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.011s\n\nOK\n",
+  "verification": "All 12 input hashes, pipeline completion artifact hashes, model/settings/code hashes verified; utility source unchanged since inference."
+}

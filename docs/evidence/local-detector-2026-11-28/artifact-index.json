@@ -1,0 +1,914 @@
+{
+  "files": {
+    "cv/models/ebard-yolov8n.pt": {
+      "sha256": "dfe3534d51bb21024d1a400c37f0c1fbf0c8b96ea9a56a5f3cb5454813bfd641",
+      "bytes": 6151282
+    },
+    "cv/models/yolo11s.pt": {
+      "sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+      "bytes": 19313732
+    },
+    "data/local-training-2026-11-28/pilot-two/args.yaml": {
+      "sha256": "4a5d30c409077695a7575a1f5d676829459845147b0caf54bd3889b17874ab08",
+      "bytes": 1897
+    },
+    "data/local-training-2026-11-28/pilot-two/results.csv": {
+      "sha256": "e454ec308d9b148fbcfa803c0c38bdaba5306bb2ab84004c541c5879fd5c06db",
+      "bytes": 530
+    },
+    "data/local-training-2026-11-28/pilot-two/training-result.json": {
+      "sha256": "cbcc24f3cea0e6104bd35b49a98ea20f5b4aaf0dec38fd5df1a35f7b1388c247",
+      "bytes": 412
+    },
+    "data/local-training-2026-11-28/pilot-two/weights/best.pt": {
+      "sha256": "ca89d0fc323460300c2369ab7d81bd448c260f02a66dfac7891aa4b635779145",
+      "bytes": 19158938
+    },
+    "data/local-training-2026-11-28/pilot-two/weights/last.pt": {
+      "sha256": "38f1bc84fb679e2807786250a903e4e00ac2e56f98b265d4d0f61b18dcbb51c2",
+      "bytes": 19158938
+    },
+    "data/local-training-2026-11-28/runtime/Ultralytics/Arial.ttf": {
+      "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+      "bytes": 773236
+    },
+    "data/local-training-2026-11-28/runtime/Ultralytics/settings.json": {
+      "sha256": "0665713d28ecacf0dc32068d004c3d6d26ad819cfe2fbb294dd8c5f9e25fd0cd",
+      "bytes": 501
+    },
+    "data/local-training-2026-11-28/two-class/manifest.json": {
+      "sha256": "76bcccac6f99f6ebdcb749a3d910bfab2694d18206f1e632d290b540cb6f3cad",
+      "bytes": 79032
+    },
+    "data/local-training-2026-11-28/two-class/train/images/bos-vs-was-0022401217_000121.jpg": {
+      "sha256": "3a110bdff45a592b928910803337c10b2cdb1d2ca33205d4a43940be54a639bf",
+      "bytes": 53815
+    },
+    "data/local-training-2026-11-28/two-class/train/images/chi-vs-bos-0022400363_000201.jpg": {
+      "sha256": "4cd93b79ae7470a8833420f05668e97aa68e25a739eb62fc8fd6e6c276505001",
+      "bytes": 52896
+    },
+    "data/local-training-2026-11-28/two-class/train/images/chi-vs-bos-0022400363_000205.jpg": {
+      "sha256": "dd396fdba8b10f413b8996f84c67143fa8b3c86fa48c5db45782d10d85441163",
+      "bytes": 51036
+    },
+    "data/local-training-2026-11-28/two-class/train/images/chi-vs-ind-0022400868_000303.jpg": {
+      "sha256": "1b2c4b901d4beffadfb28d4b409e0e39d9872ba014477b01495938d30bbc5d81",
+      "bytes": 51584
+    },
+    "data/local-training-2026-11-28/two-class/train/images/chi-vs-ind-0022400868_000306.jpg": {
+      "sha256": "dcfb98f5d082edc0dff12f5dfabe99bd0079c430e474dfbe839e8c75f633f022",
+      "bytes": 54145
+    },
+    "data/local-training-2026-11-28/two-class/train/images/cle-vs-bkn-0022401224_000525.jpg": {
+      "sha256": "b13428410de3eb86ff3922ca9f2aa0bd481d3360b77cb04230ad7669821d89c4",
+      "bytes": 48794
+    },
+    "data/local-training-2026-11-28/two-class/train/images/dal-vs-gsw-0022401228_000737.jpg": {
+      "sha256": "dc5d6efc074e3d32d5dd3918f90c3c3fba31fab948eb7d195821415debcfc8ec",
+      "bytes": 50913
+    },
+    "data/local-training-2026-11-28/two-class/train/images/den-vs-bos-0022400866_000807.jpg": {
+      "sha256": "18ccb4fddf74c033606d968a8db81b0d1c26856102b7d9e0d8e8dbf35340cc3a",
+      "bytes": 55417
+    },
+    "data/local-training-2026-11-28/two-class/train/images/den-vs-bos-0022400866_000850.jpg": {
+      "sha256": "73c2372c5eb8d3b2086e20cddd90120905ea566439a4f7413d2350c2c2cbda94",
+      "bytes": 32803
+    },
+    "data/local-training-2026-11-28/two-class/train/images/den-vs-sac-0022401225_001037.jpg": {
+      "sha256": "c5a8882a4f73cab68d3e9eb2c36f11a849feeb3c65b0c5ac4c8b010ebbe1576f",
+      "bytes": 47343
+    },
+    "data/local-training-2026-11-28/two-class/train/images/det-vs-gsw-0022400919_001110.jpg": {
+      "sha256": "e7f8434f086e0f4fad935f953d9603bccd9b9b363ed4b48ab654bea0fdfb916b",
+      "bytes": 53366
+    },
+    "data/local-training-2026-11-28/two-class/train/images/det-vs-por-0022400926_001304.jpg": {
+      "sha256": "416d1aa9aec5352e7d42c0af066a2fdc7bbe6b3a091f20695a394a0d220fef20",
+      "bytes": 49921
+    },
+    "data/local-training-2026-11-28/two-class/train/images/gsw-vs-bkn-0022400901_001420.jpg": {
+      "sha256": "ec8dca5839a17ab8a90bd6a02e7c6981d71795b37422b3cb3d68ca90cfe5149c",
+      "bytes": 46447
+    },
+    "data/local-training-2026-11-28/two-class/train/images/gsw-vs-nyk-0022400885_001669.jpg": {
+      "sha256": "94e656b085a9cba755b3bb38b75738ae90d2bf4908fc6b6d98e482c55abc176c",
+      "bytes": 49667
+    },
+    "data/local-training-2026-11-28/two-class/train/images/gsw-vs-phi-0022400864_001712.jpg": {
+      "sha256": "3ed8b54193c1013da849b1b4e12543d43e06cbbb54c375331dfd95a9e85a322c",
+      "bytes": 49116
+    },
+    "data/local-training-2026-11-28/two-class/train/images/gsw-vs-phi-0022400864_001797.jpg": {
+      "sha256": "2a9e56d49bef33e74a7af98cae647af0004ecd338e8c878b5b29a383c9214032",
+      "bytes": 48111
+    },
+    "data/local-training-2026-11-28/two-class/train/images/hou-vs-okc-0022400879_001804.jpg": {
+      "sha256": "721ab9a99074862614b22d7a18c15efcaf996ccf2117c3fe6c8f8d0f2e8891ed",
+      "bytes": 51583
+    },
+    "data/local-training-2026-11-28/two-class/train/images/hou-vs-okc-0022400879_001805.jpg": {
+      "sha256": "06924389019806af296ebcb8129b608230829452e1663cc1d4056a60c560415a",
+      "bytes": 52341
+    },
+    "data/local-training-2026-11-28/two-class/train/images/lac-vs-dal-0022400368_001901.jpg": {
+      "sha256": "41ab947070e4e5620d9fd457ddca7962e5fde6a1e23bbdb7c96b3297470d0471",
+      "bytes": 52307
+    },
+    "data/local-training-2026-11-28/two-class/train/images/lac-vs-dal-0022400368_001960.jpg": {
+      "sha256": "215e630865198eec5011dfd1deb60684b316825707185f5fd3ba00546b155394",
+      "bytes": 53420
+    },
+    "data/local-training-2026-11-28/two-class/train/images/lac-vs-lal-0022400874_002001.jpg": {
+      "sha256": "237bdff9c9c045903ffcd91106b53bc4a79262b531329b5056deda6c9826bda4",
+      "bytes": 42997
+    },
+    "data/local-training-2026-11-28/two-class/train/images/lac-vs-lal-0022400874_002003.jpg": {
+      "sha256": "56dc0043b598f5eb685cd69b51f5118fed914d229b55fb54fb7ba47364b578de",
+      "bytes": 46755
+    },
+    "data/local-training-2026-11-28/two-class/train/images/mem-vs-atl-0022400378_002155.jpg": {
+      "sha256": "d220d03b57bf35fa909a14c0db64780540763ab5b859914a33ae6cb4b8250e4b",
+      "bytes": 45770
+    },
+    "data/local-training-2026-11-28/two-class/train/images/mem-vs-atl-0022400378_002161.jpg": {
+      "sha256": "e830fde140a5e001190620c0d2f1159a0462a32afd99f11125bd6661f9869134",
+      "bytes": 50524
+    },
+    "data/local-training-2026-11-28/two-class/train/images/mem-vs-lal-0022401220_002216.jpg": {
+      "sha256": "0fc530b603582ca4bceade3fbdb39b5bf89533d8e86f0a478539e3af02340209",
+      "bytes": 47439
+    },
+    "data/local-training-2026-11-28/two-class/train/images/mem-vs-nop-0022400923_002306.jpg": {
+      "sha256": "502232d7503a303e5cbc50e679e2adea734ec2f69b676d56293f1086a4dd808b",
+      "bytes": 51220
+    },
+    "data/local-training-2026-11-28/two-class/train/images/mil-vs-atl-0022400884_002520.jpg": {
+      "sha256": "340372245f69851b4cb1d0f24902b1fcbc092b0b27a88f70e3b2b9a6f5136064",
+      "bytes": 47602
+    },
+    "data/local-training-2026-11-28/two-class/train/images/mil-vs-atl-0022400884_002578.jpg": {
+      "sha256": "6effd6c2dba44ab198c1eb5ef395006a48e448858576e480182180231bef2237",
+      "bytes": 44976
+    },
+    "data/local-training-2026-11-28/two-class/train/images/mil-vs-chi-0022400398_002601.jpg": {
+      "sha256": "12d51fd84b1b5759c4c2eddc24c35d0b4db907708c8ecb1d5ede05b80a821727",
+      "bytes": 49737
+    },
+    "data/local-training-2026-11-28/two-class/train/images/mil-vs-chi-0022400398_002608.jpg": {
+      "sha256": "ebd668c9a25f30efaa2eef8c9a8463ebe20c77ddb032148c111cc9b71dec59d4",
+      "bytes": 53652
+    },
+    "data/local-training-2026-11-28/two-class/train/images/mil-vs-cle-0022400374_002703.jpg": {
+      "sha256": "ba673014408af5d3f5e2d3f946acee2a06cbe4634151bec784c84096125253a6",
+      "bytes": 50966
+    },
+    "data/local-training-2026-11-28/two-class/train/images/mil-vs-cle-0022400374_002719.jpg": {
+      "sha256": "25fcea3f09f8ebeb411c961991f12e4b307bc96ca468c939c92880ec5c3eca7d",
+      "bytes": 50243
+    },
+    "data/local-training-2026-11-28/two-class/train/images/mil-vs-dal-0022400865_002861.jpg": {
+      "sha256": "1ffd5e0f12b4af6c8b58ab84e63776b1df43a01f0d2a0da04a579b229e265517",
+      "bytes": 54089
+    },
+    "data/local-training-2026-11-28/two-class/train/images/mil-vs-dal-0022400865_002876.jpg": {
+      "sha256": "618c39ff92ebcb5331103616b9679f5c8a449253b6c6a455fc1d6c2273182b07",
+      "bytes": 55088
+    },
+    "data/local-training-2026-11-28/two-class/train/images/min-vs-sas-0022401218_003200.jpg": {
+      "sha256": "4ef874f5ff4c37a351605718c935cb8b74ef9c28e4c59777705db01bd3b0f6d8",
+      "bytes": 47373
+    },
+    "data/local-training-2026-11-28/two-class/train/images/nop-vs-hou-0022400365_003300.jpg": {
+      "sha256": "02cf7f6965e58d2bd528ca6c4a04167182b92e3be809f481218f4ac9872e4c94",
+      "bytes": 47836
+    },
+    "data/local-training-2026-11-28/two-class/train/images/nop-vs-hou-0022400365_003357.jpg": {
+      "sha256": "532031e12532891e764a37695eaa76b8885f155b14636c35c28f6ea2becbe031",
+      "bytes": 46073
+    },
+    "data/local-training-2026-11-28/two-class/train/images/nop-vs-ind-0022401216_003414.jpg": {
+      "sha256": "62e59e4aa7aa671899687151c4af8cb645b3f6b7237d51b339853fb69ea31ea7",
+      "bytes": 52163
+    },
+    "data/local-training-2026-11-28/two-class/train/images/nop-vs-uta-0022400872_003500.jpg": {
+      "sha256": "3db84e1907a9c39ba5b3b7b19994a0cbc38c0033c33a90a036e439f33627d53c",
+      "bytes": 50297
+    },
+    "data/local-training-2026-11-28/two-class/train/images/nop-vs-uta-0022400872_003501.jpg": {
+      "sha256": "9c4086fa13390cd169572caf036352cc33bd3cee5132722013b13e2e1fe595a6",
+      "bytes": 50204
+    },
+    "data/local-training-2026-11-28/two-class/train/images/nyk-vs-min-0022400367_003725.jpg": {
+      "sha256": "a7aa5cc8c3d0134b2b8f1d442a872060293b45b3376a9a4c4b6928eb0f556f67",
+      "bytes": 50430
+    },
+    "data/local-training-2026-11-28/two-class/train/images/nyk-vs-min-0022400367_003756.jpg": {
+      "sha256": "4735560b454b03ff56a220d23c6fcac3059e3cc73364ea306850a5df0b5cb398",
+      "bytes": 52018
+    },
+    "data/local-training-2026-11-28/two-class/train/images/nyk-vs-orl-0022401227_003929.jpg": {
+      "sha256": "fb0773a5289de9836ac9bc146cb1e091931a4b5dc3b2200e1b90902d72d9b189",
+      "bytes": 49596
+    },
+    "data/local-training-2026-11-28/two-class/train/images/okc-vs-mia-0022400375_004029.jpg": {
+      "sha256": "6bc23535795c3c9f6100381523a331a554bcaf6e0ef65c20440c0654a926bb31",
+      "bytes": 48825
+    },
+    "data/local-training-2026-11-28/two-class/train/images/okc-vs-mia-0022400375_004034.jpg": {
+      "sha256": "73227b7ac25c39b44502704052e2b6b6145fad102477035264c59da298572076",
+      "bytes": 49332
+    },
+    "data/local-training-2026-11-28/two-class/train/images/okc-vs-sas-0022400871_004102.jpg": {
+      "sha256": "eb39138bae8b7e888cf086a7d7906f4b94e7007f3a045ac6c4cc8002cdfa7539",
+      "bytes": 49845
+    },
+    "data/local-training-2026-11-28/two-class/train/images/okc-vs-sas-0022400871_004119.jpg": {
+      "sha256": "bedfc1676c4f0bd726468ddd8330f9d949f84574623e899fc62254ca492bc0c1",
+      "bytes": 47436
+    },
+    "data/local-training-2026-11-28/two-class/train/images/orl-vs-mil-0022400917_004222.jpg": {
+      "sha256": "10aa74936ef0cbf4d2ebe29256f306c68aec0046779d44bc2b2ce0fa59c57337",
+      "bytes": 50872
+    },
+    "data/local-training-2026-11-28/two-class/train/images/phi-vs-min-0022400887_004407.jpg": {
+      "sha256": "1ace27312debc715a1edebe7485e3e27e815c4fd7107872fc19c32676f69ea3b",
+      "bytes": 50428
+    },
+    "data/local-training-2026-11-28/two-class/train/images/phx-vs-den-0022400402_004605.jpg": {
+      "sha256": "a17ff4072450e604e8e493ef8ed604166ac6a5e75886afad123db0d81177a745",
+      "bytes": 47765
+    },
+    "data/local-training-2026-11-28/two-class/train/images/phx-vs-den-0022400402_004628.jpg": {
+      "sha256": "2549ec8c85d98b5710d282472921af9e44929387f9f83610d4ea40f0490bbc7b",
+      "bytes": 55592
+    },
+    "data/local-training-2026-11-28/two-class/train/images/por-vs-cle-0022400867_004753.jpg": {
+      "sha256": "7c65d3b9fc51697005ace17a6e843748cb2e0d64cc4ee693c03516b6e146d26f",
+      "bytes": 51068
+    },
+    "data/local-training-2026-11-28/two-class/train/images/por-vs-cle-0022400867_004782.jpg": {
+      "sha256": "6b5fb36f79c611cec49df9f8f4616fbd79b8e9b7a24ce483df32912f3aa61c39",
+      "bytes": 49998
+    },
+    "data/local-training-2026-11-28/two-class/train/images/por-vs-phx-0022401219_004810.jpg": {
+      "sha256": "556c7a4582804f0bf29b350eb6db73699d8ce98478a81ccbd95f93d4f33e096e",
+      "bytes": 49098
+    },
+    "data/local-training-2026-11-28/two-class/train/images/sas-vs-phi-0022400394_005136.jpg": {
+      "sha256": "849e4f04c04c35a44daf8bfdff522653f8b8c678bdf875b481c839863aa2b315",
+      "bytes": 45107
+    },
+    "data/local-training-2026-11-28/two-class/train/images/sas-vs-phi-0022400394_005158.jpg": {
+      "sha256": "2a6ba1aa7afb9f15e4d75b0ff6854f86fced7a28eb6be3b23052a8c4c9f89c45",
+      "bytes": 48490
+    },
+    "data/local-training-2026-11-28/two-class/train/images/sas-vs-sac-0022400910_005206.jpg": {
+      "sha256": "65285a970110c2ba298ca5c092b8a0fd6cd9df85fd3e61d6bfed802baa1d95c2",
+      "bytes": 51002
+    },
+    "data/local-training-2026-11-28/two-class/train/images/tor-vs-nyk-0022400397_005300.jpg": {
+      "sha256": "d76bcf7d53bf396b9476eb20be23d3e77ee47d3c07c3094480b9bdbda9008627",
+      "bytes": 49807
+    },
+    "data/local-training-2026-11-28/two-class/train/images/tor-vs-nyk-0022400397_005301.jpg": {
+      "sha256": "02d5fff7a04e3bd572c24d563bc34d046e8eac97b0630350fedae00c8c45cad8",
+      "bytes": 41754
+    },
+    "data/local-training-2026-11-28/two-class/train/images/tor-vs-orl-0022400870_005402.jpg": {
+      "sha256": "9df47b63862931bfe101baf6f9ba5b0ce71654c50efa2e57113adce5e3b8a7ae",
+      "bytes": 49403
+    },
+    "data/local-training-2026-11-28/two-class/train/images/tor-vs-orl-0022400870_005459.jpg": {
+      "sha256": "22df29c8c2cf1f50525af44c5baea1043590455784e0d8a0aae9bedcca06235c",
+      "bytes": 45338
+    },
+    "data/local-training-2026-11-28/two-class/train/images/uta-vs-lac-0022401226_005500.jpg": {
+      "sha256": "8d153c94d14b9277ce51affac6ec1999b06f11bc41abe9c6774b23a251e77d6e",
+      "bytes": 50916
+    },
+    "data/local-training-2026-11-28/two-class/train/images/uta-vs-tor-0022400905_005608.jpg": {
+      "sha256": "ac50b552734940a7d1ba2c8fed2daa377cb6280eed716ba6de942be7c8fed37f",
+      "bytes": 54531
+    },
+    "data/local-training-2026-11-28/two-class/train/images/uta-vs-was-0022400894_005777.jpg": {
+      "sha256": "3c13a5e76b556959999573d3b0755d5e43b929fd88d6a1743d3ca3599cf09447",
+      "bytes": 51377
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/bos-vs-was-0022401217_000121.txt": {
+      "sha256": "a19304dacaf0f323bdeb7b75dd75fc25d16ad11c63afb71fd419869a1f1286d9",
+      "bytes": 107
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/chi-vs-bos-0022400363_000201.txt": {
+      "sha256": "80accf53bb7ebd6d2fd1d09e10309d7ab778b08d58909534e50728d02811952a",
+      "bytes": 100
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/chi-vs-bos-0022400363_000205.txt": {
+      "sha256": "502adb585ea325790e9a31a502c00305628353f7bb62f6ea5ad021adecc37b60",
+      "bytes": 46
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/chi-vs-ind-0022400868_000303.txt": {
+      "sha256": "a0575dbfff399b235d198bb498f504f2f5314e1c5bc7800427c8d1609f755b71",
+      "bytes": 107
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/chi-vs-ind-0022400868_000306.txt": {
+      "sha256": "19d4e450a7dbe3d6c97cbe54d306ec22b3b6391d14d6a2f88bcd7e53147b9c91",
+      "bytes": 99
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/cle-vs-bkn-0022401224_000525.txt": {
+      "sha256": "4181a065df8de505d4e9ed70176c28c346d21a77af67082d8a76a6ce81a945b3",
+      "bytes": 111
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/dal-vs-gsw-0022401228_000737.txt": {
+      "sha256": "e66c22faa7b76493fe4c24f25a4d9c8aa3e9a498e9becdbc85551a57c482670e",
+      "bytes": 53
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/den-vs-bos-0022400866_000807.txt": {
+      "sha256": "d4f83561f1fd3e442bfdafad89dc5cb0cf84e3e3ce1d7a96cefd0be3f2856cd1",
+      "bytes": 103
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/den-vs-bos-0022400866_000850.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/den-vs-sac-0022401225_001037.txt": {
+      "sha256": "d7e7748e139706f4fdd88437bc5071de9231ffda01dbf15ceef3cf8514c3be3b",
+      "bytes": 54
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/det-vs-gsw-0022400919_001110.txt": {
+      "sha256": "e3c10c6aa630bab16abc244573c2c49f7eb8c467fa0376a3c34f43f51fdde2c2",
+      "bytes": 99
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/det-vs-por-0022400926_001304.txt": {
+      "sha256": "53f87eece888f2b2cedf084a08306405c187f43a78a206b6dfeb6b9e37bc6c2c",
+      "bytes": 112
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/gsw-vs-bkn-0022400901_001420.txt": {
+      "sha256": "8bbe27dd434a28b1045d287e6ec133d62e4739fb3fdb9d0229931fed6dcb88fd",
+      "bytes": 108
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/gsw-vs-nyk-0022400885_001669.txt": {
+      "sha256": "b91d8eb40d574b937ffcc927431f9800288c7fc9ddaa831de1f93a5ff42d3f42",
+      "bytes": 106
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/gsw-vs-phi-0022400864_001712.txt": {
+      "sha256": "e15d5a22be39926bf74aa487c8c326a53953df08125c83794651cb66f4d1eb3c",
+      "bytes": 109
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/gsw-vs-phi-0022400864_001797.txt": {
+      "sha256": "491801eb9227e5101600ceaee8192b3dae8b54f4c04ba73b297f9e3770288cc0",
+      "bytes": 101
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/hou-vs-okc-0022400879_001804.txt": {
+      "sha256": "ac3497cc78c7ed687e4102c6ceeec253bc8ac3c93fe28d275d6cb7faeb20e80e",
+      "bytes": 106
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/hou-vs-okc-0022400879_001805.txt": {
+      "sha256": "6e7914ceafe1f24c289fdec9e12be16a4ca1f05cec80505e952b0450f80804fe",
+      "bytes": 100
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/lac-vs-dal-0022400368_001901.txt": {
+      "sha256": "18047161f0705b7b481b29fac99a41417f0eed7f156af12eb7ed4453a68f2cf2",
+      "bytes": 105
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/lac-vs-dal-0022400368_001960.txt": {
+      "sha256": "11afde60bcdff0cb6e124967a59497cdff5710fc51d0e599abaabd85d35979f9",
+      "bytes": 109
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/lac-vs-lal-0022400874_002001.txt": {
+      "sha256": "1356cbb49a60d13d718824d4bc6a9a3aaa6d1adbe667f4b1631e37d4fe61c5f8",
+      "bytes": 51
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/lac-vs-lal-0022400874_002003.txt": {
+      "sha256": "1a98a7c4e4b90c80b60e892e9ca7eca65a6f561f067072b06f342ca442e89366",
+      "bytes": 109
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/mem-vs-atl-0022400378_002155.txt": {
+      "sha256": "7d1ccd67b4e2946475f0ce9c1e296c34685a7582e9838d00ebcdac450a9effd8",
+      "bytes": 95
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/mem-vs-atl-0022400378_002161.txt": {
+      "sha256": "c1849eefe9a6f89650e146906debb996198d140892083f807aac18ad0bc851a9",
+      "bytes": 155
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/mem-vs-lal-0022401220_002216.txt": {
+      "sha256": "eea5c52a3997fe92ac8df73961b0e6ab8ada52e6960326580f1b4bd604373dce",
+      "bytes": 96
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/mem-vs-nop-0022400923_002306.txt": {
+      "sha256": "4efa1cee9ab6e504fe4a528fee4c72ecc73f1af9324a23b44ba95910df0057d8",
+      "bytes": 111
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/mil-vs-atl-0022400884_002520.txt": {
+      "sha256": "dff9fab6233575782ef2305dcff3ae17db9905c2e5526da1a6e687e941a7e260",
+      "bytes": 87
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/mil-vs-atl-0022400884_002578.txt": {
+      "sha256": "344072d281c5d43c648d4d45b65e10b5b4be08cd4e3510da0a968d50d925f11f",
+      "bytes": 109
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/mil-vs-chi-0022400398_002601.txt": {
+      "sha256": "f265adc4315cd4b9095a97bf696322d0bf78ad346a31daf8a5b50bdae0b04efd",
+      "bytes": 105
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/mil-vs-chi-0022400398_002608.txt": {
+      "sha256": "be3e8005903122b8ce44a8f72fa1a2bfa7be23fe3afab8b901cc05f78a1ef0d1",
+      "bytes": 110
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/mil-vs-cle-0022400374_002703.txt": {
+      "sha256": "d0b6f3f3dbb1a2c1628376946a97ab9b6320ac06de6b77f3e6232b048d2884ce",
+      "bytes": 152
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/mil-vs-cle-0022400374_002719.txt": {
+      "sha256": "3bcd4b078826e5caecad5d95d6467b5f49a4463b419d7bc29b5c6908b6a2469f",
+      "bytes": 111
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/mil-vs-dal-0022400865_002861.txt": {
+      "sha256": "7c3e76ad89622dbd66e2c47ab7319d8fc972c0cf646b69b8c5a02ea4ca793d07",
+      "bytes": 110
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/mil-vs-dal-0022400865_002876.txt": {
+      "sha256": "caaaa4f6e701dc21e782e51e13299cc0385cad5af5cd161541023af94be65379",
+      "bytes": 108
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/min-vs-sas-0022401218_003200.txt": {
+      "sha256": "1f03c36fab96b8ece7fd931358a53b31092fa601a3c7d409866d3e79816713f9",
+      "bytes": 112
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/nop-vs-hou-0022400365_003300.txt": {
+      "sha256": "3893bb9ee228f1cd80ea02874c76fc2a52eac9fa3507290d88b869687b4f2288",
+      "bytes": 104
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/nop-vs-hou-0022400365_003357.txt": {
+      "sha256": "5a489ae69df6343cf7fb6ab33262efbedbd8d3ebe3de8b1692aa059bec6c8afd",
+      "bytes": 97
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/nop-vs-ind-0022401216_003414.txt": {
+      "sha256": "8bb03ffbb87af4da68814cd99e6e9d7f7dd6dbb6fefb8642e9324d5e54d4a7c6",
+      "bytes": 56
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/nop-vs-uta-0022400872_003500.txt": {
+      "sha256": "ea7f099bb19e0278c8b9d8567adfb2921b4d853acec8b851b80cb5b8ba32d2cf",
+      "bytes": 114
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/nop-vs-uta-0022400872_003501.txt": {
+      "sha256": "732351fd77dbd156db024b2d69567062918352956e4aaec3eea9e3bba7f7e013",
+      "bytes": 85
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/nyk-vs-min-0022400367_003725.txt": {
+      "sha256": "cee1a04b4da69acc26715c6d222008b8209a8a2fc2eafd0e66adc5b87f205b01",
+      "bytes": 109
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/nyk-vs-min-0022400367_003756.txt": {
+      "sha256": "7d2f1011611808293b4d1d0a432cbacacd4e847b68a69e8df554fff337675331",
+      "bytes": 56
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/nyk-vs-orl-0022401227_003929.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/okc-vs-mia-0022400375_004029.txt": {
+      "sha256": "bee1e8d578007adf20834157d2ebb4be77afcbf4be313afd8a4fc8f5a488a553",
+      "bytes": 100
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/okc-vs-mia-0022400375_004034.txt": {
+      "sha256": "782dd78b26dfc0428c91ecc8894034785cef76e84861b0d2f7be15b9e0126b24",
+      "bytes": 109
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/okc-vs-sas-0022400871_004102.txt": {
+      "sha256": "4854133aa96686897f62a693f41c608afda1ad5de0b49b0fae867ac6d1c4b95e",
+      "bytes": 113
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/okc-vs-sas-0022400871_004119.txt": {
+      "sha256": "fca66f5b88e16013d366895ea06db841d1f366c55e46ac10995e5a4396cb7ab0",
+      "bytes": 52
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/orl-vs-mil-0022400917_004222.txt": {
+      "sha256": "7a37aa3604fc019385471ad31ff4c467270fce1760afbff270e8da5b3fb620d2",
+      "bytes": 105
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/phi-vs-min-0022400887_004407.txt": {
+      "sha256": "ed7f53e7d834544a6b441b24ef1df64cc7dd28cb7b229f78418e9b2892ecdce2",
+      "bytes": 163
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/phx-vs-den-0022400402_004605.txt": {
+      "sha256": "011716ef7e55fa8781ef87d460784e5ae89a95d4c711cbf466edc8e68ed88cea",
+      "bytes": 53
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/phx-vs-den-0022400402_004628.txt": {
+      "sha256": "1372dfa1ac5e637ca30b6eb9f69c98a70a922b243b19debb0161b3d29572c5cf",
+      "bytes": 99
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/por-vs-cle-0022400867_004753.txt": {
+      "sha256": "b1846b8b58956ea6fc398168a2c443d82bb870a3c3ffe6a478d76092c42ff2df",
+      "bytes": 107
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/por-vs-cle-0022400867_004782.txt": {
+      "sha256": "651e8c4156d13c1bcfc3627d52529bf749abf6855867cd52a6da1c9ea8fce63c",
+      "bytes": 93
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/por-vs-phx-0022401219_004810.txt": {
+      "sha256": "b02ef9d0aec03416994370da776d02ae7f0b5a60fa83e5c514e70c842a1a643d",
+      "bytes": 153
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/sas-vs-phi-0022400394_005136.txt": {
+      "sha256": "31089cb5936f92b52ea00053a4620311064cafeb8146dc4f5c6722248322e503",
+      "bytes": 53
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/sas-vs-phi-0022400394_005158.txt": {
+      "sha256": "9f16540bb568107da9b23fe3f82f0169876647173299bab6435abcf60e9e93e6",
+      "bytes": 110
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/sas-vs-sac-0022400910_005206.txt": {
+      "sha256": "7ee28b312bd28d38bca838ca3810ff62c56950d237a3f3def406b271c05e6c05",
+      "bytes": 108
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/tor-vs-nyk-0022400397_005300.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/tor-vs-nyk-0022400397_005301.txt": {
+      "sha256": "c1ac6ab7fab23bf37e1cf5e631b7e332c127569b80e3e98c6a1b88921899b75a",
+      "bytes": 53
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/tor-vs-orl-0022400870_005402.txt": {
+      "sha256": "d22e8cc86ab9a5d535b92df962046452577f8ccad6eedf283cd869e9f9eafa2f",
+      "bytes": 107
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/tor-vs-orl-0022400870_005459.txt": {
+      "sha256": "91fbaf7a463e5f94ff72e57b761fdf7add73775b020ae06e3ee1e74619057cfb",
+      "bytes": 56
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/uta-vs-lac-0022401226_005500.txt": {
+      "sha256": "46f788dafebb0f790212c367e13863403642d40c99f09aa4761f28660f845892",
+      "bytes": 100
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/uta-vs-tor-0022400905_005608.txt": {
+      "sha256": "71de3bf849887c023b4077bdf2993c03034ac96407deb786c6881ec1f961b8ba",
+      "bytes": 109
+    },
+    "data/local-training-2026-11-28/two-class/train/labels/uta-vs-was-0022400894_005777.txt": {
+      "sha256": "f643b9eff9a9e6ce10bf83e6e830a601bb0d30e78407faba41959c805a9c36ee",
+      "bytes": 106
+    },
+    "data/local-training-2026-11-28/two-class/train/labels.cache": {
+      "sha256": "efc08187506846cf5fd276fffcae8f33ba124040e57c1f97a66527c7799a0ec7",
+      "bytes": 15937
+    },
+    "data/local-training-2026-11-28/two-class/two.yaml": {
+      "sha256": "bf30aa645c6d7c39c1862e20d785a35fd9b5accae6cd8f5db291e35cef5eb227",
+      "bytes": 142
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/bkn-vs-det-0022400861_000000.jpg": {
+      "sha256": "bbc588c3b8ac5717eac516291e061c9cc2091e688177cc2c2b98ee35943b5138",
+      "bytes": 52695
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/bkn-vs-det-0022400861_000002.jpg": {
+      "sha256": "4311e4806c6bae6ea6365250634d961a75261b43523df115d4fa1a7dbfec2a8d",
+      "bytes": 53116
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/bkn-vs-det-0022400861_000013.jpg": {
+      "sha256": "be10361005a7028b0118b8a4070a2db6c74da4a4cdff5f3d98b5e1cf8ca5547c",
+      "bytes": 47116
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/bkn-vs-det-0022400861_000024.jpg": {
+      "sha256": "37f19ee42d6ec79191293542b74f2c44ecfbe6bd20ebad71442cefe7286aa03e",
+      "bytes": 45945
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/den-vs-por-0022400371_000903.jpg": {
+      "sha256": "2dd531490aa823797bbc2c996fa7c78fc1cbb5aae445ede7f0cbd68a91f28022",
+      "bytes": 48147
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/den-vs-por-0022400371_000937.jpg": {
+      "sha256": "8d83b3a4f9a329be18b3cecae0ddae66ecd1dd721c16b6ae597d2fbde4a4e463",
+      "bytes": 27665
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/den-vs-por-0022400371_000939.jpg": {
+      "sha256": "c5c3a62477451a293e68439fb81207ca537e8bf9159629e71374bf3aebc3936b",
+      "bytes": 47654
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/den-vs-por-0022400371_000962.jpg": {
+      "sha256": "b598b3a854b4a63c922ab709bc6109e9474d18d70ae4453ff98d080716ee4601",
+      "bytes": 45929
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/mia-vs-det-0022401221_002425.jpg": {
+      "sha256": "182272bf19116e8eb3775b0320ba9ac8dd54f64fbf2d2229a70721c36f164b83",
+      "bytes": 53037
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/mia-vs-det-0022401221_002451.jpg": {
+      "sha256": "b1ab8e502bcc0130b185efafbfa38477285f810452e8c8f29bd32c2b5fa4143e",
+      "bytes": 50580
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/mia-vs-det-0022401221_002464.jpg": {
+      "sha256": "e50f097ad8c94b5ecdaa49633c2a13bfd181e6bdc5ce18115f310b2d52e88064",
+      "bytes": 50940
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/mil-vs-okc-0062400001_002900.jpg": {
+      "sha256": "58ed713b963e4617d86ae9bb678097c3747eaef5bd3d49ec0f26df7414a17332",
+      "bytes": 49277
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/mil-vs-okc-0062400001_002901.jpg": {
+      "sha256": "7fd38ee3fa1df7af34d893b488babdfcf98396bb796e1165af87303933ef813b",
+      "bytes": 46034
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/mil-vs-okc-0062400001_002924.jpg": {
+      "sha256": "73c0b006d798501ef4334ca0553665acae4f46bfb90fa85a6993289808941460",
+      "bytes": 48306
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/min-vs-den-0022400952_003004.jpg": {
+      "sha256": "862806f0e82c57a1af8cabba488c3f5d9eb51795e02beb40203b1695ed07d50e",
+      "bytes": 53262
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/min-vs-den-0022400952_003060.jpg": {
+      "sha256": "4f0e41dab1b40a57077c9a6725a2ebd66046ba3594ce2fe16b9dfd0ebaa9f5a9",
+      "bytes": 54589
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/min-vs-den-0022400952_003083.jpg": {
+      "sha256": "72c0bcb352778cac409203fdeff42a6a94d40502558f588b8a1123a826636d98",
+      "bytes": 54609
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/min-vs-phx-0022400873_003128.jpg": {
+      "sha256": "accdd3ba38a5966510b2f283c9470346dd7757f7aae3995d3b3c7e5a31821e63",
+      "bytes": 53948
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/min-vs-phx-0022400873_003129.jpg": {
+      "sha256": "31b48732349d0d4268f68f5de963e7af2cb89e22cecd20f54b12634c073279f1",
+      "bytes": 50861
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/min-vs-phx-0022400873_003164.jpg": {
+      "sha256": "dd4aafbfdb86292467655f11d8ca598f1b62b61198b1b4648ebf36bed2d5251a",
+      "bytes": 49645
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/nyk-vs-mia-0022400869_003607.jpg": {
+      "sha256": "6035e55f1250dd4230984b9524fe70c0fd5d880dc1ea8b93d092bb5ab776b989",
+      "bytes": 48728
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/nyk-vs-mia-0022400869_003620.jpg": {
+      "sha256": "6938d01c14250bd1774caba69d342cd0a8a76e95796b6a4597276676a896da03",
+      "bytes": 46305
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/nyk-vs-mia-0022400869_003634.jpg": {
+      "sha256": "27bb28f8a6bf48aa599a761c3e8a0968792b75f8a046efe998cec0b645bc5e09",
+      "bytes": 45233
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/nyk-vs-mia-0022400869_003649.jpg": {
+      "sha256": "7db6034a8642b91626f308e0dda1d9d07fd53b755b82fcbfdf4f6523e24764e8",
+      "bytes": 47069
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/phi-vs-uta-0022400433_004500.jpg": {
+      "sha256": "40924acc5ea7893979d4df95bc198f372482c5013956f5c4230afa82b0152eff",
+      "bytes": 41568
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/phi-vs-uta-0022400433_004502.jpg": {
+      "sha256": "57693cb60619c31e62e24f816c1e3073d4a8b76d620e03430c6f0388f48094fd",
+      "bytes": 50761
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/phi-vs-uta-0022400433_004505.jpg": {
+      "sha256": "328689bac9522eb1cf0e9144c50ce06cab21ffb029a1d028f7b61beff988b5b2",
+      "bytes": 51938
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/phi-vs-uta-0022400433_004574.jpg": {
+      "sha256": "a7532392b75c2c23d3f38680fcaac8b55855accd11cacce71795e9f0f658df0b",
+      "bytes": 51631
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/sac-vs-hou-0022400862_004900.jpg": {
+      "sha256": "a622ea8e93ed0c14864c2168f8050f9a7d507fc58600c24377d49d6f14ae33d3",
+      "bytes": 50031
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/sac-vs-hou-0022400862_004924.jpg": {
+      "sha256": "1c2d0da33473d263c65ce5ccb51f769ac50efd7fd516dc40b215874f5368728c",
+      "bytes": 45893
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/sac-vs-hou-0022400862_004975.jpg": {
+      "sha256": "d0490f8894e162599370f0405cb994da968636646235f37a2bd64af5e3986a67",
+      "bytes": 52510
+    },
+    "data/local-training-2026-11-28/two-class/validation/images/sac-vs-hou-0022400862_004976.jpg": {
+      "sha256": "5bcc38beeac4f58d6466654a300ab9535fa0a3c6e660b0d79fa62adc1c1e66cb",
+      "bytes": 52319
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/bkn-vs-det-0022400861_000000.txt": {
+      "sha256": "c00b57c3f8b706c348c06727f6e464955ef1a1f598bd8bae29919593ac1e213d",
+      "bytes": 111
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/bkn-vs-det-0022400861_000002.txt": {
+      "sha256": "3dc9b7c39216b3e7d7c98e2dac304b61058cde1ed675beeb0be7e9a8efe60958",
+      "bytes": 105
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/bkn-vs-det-0022400861_000013.txt": {
+      "sha256": "89fbc0a2783c93268493229dfa806b77e65907197a058520bd17174f9f5ade81",
+      "bytes": 111
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/bkn-vs-det-0022400861_000024.txt": {
+      "sha256": "55390e5ac1abf64aa5ae16658aa26e2443610252ac80aa4232a7c3eeefc34b71",
+      "bytes": 46
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/den-vs-por-0022400371_000903.txt": {
+      "sha256": "c014a16f0ad96a809fdf6033cf19cec44669754186dfc00684d0865d315558cd",
+      "bytes": 112
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/den-vs-por-0022400371_000937.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/den-vs-por-0022400371_000939.txt": {
+      "sha256": "e4be95a50c93dcd123a860968fa8702fa9f0495c5d8757ebea582f70c3eb04ea",
+      "bytes": 110
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/den-vs-por-0022400371_000962.txt": {
+      "sha256": "730bbea1fe9b93f08b0bc951aa97b050c8a11fa21badcde1605588293c53cd64",
+      "bytes": 100
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/mia-vs-det-0022401221_002425.txt": {
+      "sha256": "20f5151b59768eb4a887ea6a0c24dc787c46894b89f7501ccfb33d9ef9d22096",
+      "bytes": 107
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/mia-vs-det-0022401221_002451.txt": {
+      "sha256": "c464d413aa09b42cd3b706bb4c96a3d79ee34d68c994a57048c455d098df9612",
+      "bytes": 105
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/mia-vs-det-0022401221_002464.txt": {
+      "sha256": "e0d2a52405e445021a3c79f9f8eea6ed93d992d63a2f6bf5c5b029ac4305a963",
+      "bytes": 90
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/mil-vs-okc-0062400001_002900.txt": {
+      "sha256": "8c8e2f40ec861f1188b4c1cec2dabeecfd1fc533f3245018a17d13bd53ed9fe9",
+      "bytes": 106
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/mil-vs-okc-0062400001_002901.txt": {
+      "sha256": "1b6837dec09470944404eb722b5d056348951da550baf78aa03f06e3fe0f66d0",
+      "bytes": 102
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/mil-vs-okc-0062400001_002924.txt": {
+      "sha256": "c7b6eb925498ea4678dcb566a2a4854af6d1495986675cf53689bf010f625f7b",
+      "bytes": 102
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/min-vs-den-0022400952_003004.txt": {
+      "sha256": "60c135c24c6d4e90c810d371ff587dc64e749f06c334ca9481b7324171249a6f",
+      "bytes": 111
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/min-vs-den-0022400952_003060.txt": {
+      "sha256": "21964622992014687a7efb2c852679b0c0a348fcf8279d724247177775c4f247",
+      "bytes": 56
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/min-vs-den-0022400952_003083.txt": {
+      "sha256": "f4c7dc0521e5f13c51279a3efc18cba55f55c8f38603f9f5db07e00420d1ea02",
+      "bytes": 52
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/min-vs-phx-0022400873_003128.txt": {
+      "sha256": "bf19a2d0806d08481101fc3581559f695a72086669f84eb2e3dd8358c36cd39d",
+      "bytes": 54
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/min-vs-phx-0022400873_003129.txt": {
+      "sha256": "e993fdf3e062d31eadac10ba234f259d6e7bd9220c631272ad480c9e4d5dfb40",
+      "bytes": 101
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/min-vs-phx-0022400873_003164.txt": {
+      "sha256": "199a918a45ced04740c03eacd566286f25ebc141c46b6c36e85cf183aa9db274",
+      "bytes": 111
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/nyk-vs-mia-0022400869_003607.txt": {
+      "sha256": "227eda7e9a01273e15bc5c26ff73bd7f881ccefeaeb19094a713d5c2f93734fd",
+      "bytes": 111
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/nyk-vs-mia-0022400869_003620.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/nyk-vs-mia-0022400869_003634.txt": {
+      "sha256": "b24c01300ddd07ac69c054e5f84b684f850cc1dac380a08017294c5010712623",
+      "bytes": 83
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/nyk-vs-mia-0022400869_003649.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/phi-vs-uta-0022400433_004500.txt": {
+      "sha256": "516c39ec25e3197443dcba691063a00de60edf89a3e904946ccaa4fcaa4fcbd6",
+      "bytes": 100
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/phi-vs-uta-0022400433_004502.txt": {
+      "sha256": "21a701d3987115821d8a7b14db7d28303f8a26cffae333ed1dc140351deca713",
+      "bytes": 106
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/phi-vs-uta-0022400433_004505.txt": {
+      "sha256": "f3558105cf76fa3e09ca6cff787996bc087c0f75c96fd10caf33db14c642df35",
+      "bytes": 110
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/phi-vs-uta-0022400433_004574.txt": {
+      "sha256": "df48b0e4fa8b7b524ea5650e6da7c413c3cb987e1ff88af4fa02a0d71107930a",
+      "bytes": 55
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/sac-vs-hou-0022400862_004900.txt": {
+      "sha256": "004fbc303343ef8d09de79d9cd87e8c7b8d56cc8823c7496f3f4e7932f89e15d",
+      "bytes": 93
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/sac-vs-hou-0022400862_004924.txt": {
+      "sha256": "1f9532dc1286664ae46e51ea012dbb8bfb918b2f9de57f66ad4c824bc17cde30",
+      "bytes": 113
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/sac-vs-hou-0022400862_004975.txt": {
+      "sha256": "3f5b0c33b0b68580fee3af44e41e7360acccc456dbd963060d77a7b98d664bde",
+      "bytes": 84
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels/sac-vs-hou-0022400862_004976.txt": {
+      "sha256": "873adc036862bd8b30144480ab6fd476271790e41f4f1d377a0e1142058120d1",
+      "bytes": 104
+    },
+    "data/local-training-2026-11-28/two-class/validation/labels.cache": {
+      "sha256": "f6c50f59ea03c60dcc0c2e7debce99c5a6b1a6a1a0bead887eedf1ac414281b3",
+      "bytes": 8297
+    },
+    "docs/evidence/local-detector-2026-11-28/before.json": {
+      "sha256": "df028d917078b3c3202bc98872139b257f7436a0ff0ebd666a826040b95c937e",
+      "bytes": 77432
+    },
+    "docs/evidence/local-detector-2026-11-28/checks.json": {
+      "sha256": "9b58c2158e13e804ad236f6bc15b1108f6d7d1f73836daa171931023b5000106",
+      "bytes": 810
+    },
+    "docs/evidence/local-detector-2026-11-28/comparison-console.log": {
+      "sha256": "0d18acc55c66207af1939a080613c800b9719f6a8a6451fadbfc35b44f90a2dd",
+      "bytes": 9476
+    },
+    "docs/evidence/local-detector-2026-11-28/comparison-failed-partial.json.txt": {
+      "sha256": "05e6978afe4dd391f147af52a69b05dd4f1ef093db9dc0af269c8680211effe1",
+      "bytes": 216
+    },
+    "docs/evidence/local-detector-2026-11-28/comparison-retry-console.log": {
+      "sha256": "c507ebdc1569c64ce49d073a93531ba2f5108f14274d255a7357e776a285fdba",
+      "bytes": 7240
+    },
+    "docs/evidence/local-detector-2026-11-28/comparison.json": {
+      "sha256": "847f079e6d1a8c7e5a76f924ddfcb16a548750f5297ecc537ef43396f23114ff",
+      "bytes": 13509
+    },
+    "docs/evidence/local-detector-2026-11-28/environment.json": {
+      "sha256": "0e44dfd94e60cd2e64f754c571f1b5dfbae9768bbca110157df175e6caf19ba3",
+      "bytes": 386
+    },
+    "docs/evidence/local-detector-2026-11-28/handoff-receipt.json": {
+      "sha256": "30ef6558d85befb0f04e9e062f67089adea6e5c90e9e731760ea8a9c34217060",
+      "bytes": 180
+    },
+    "docs/evidence/local-detector-2026-11-28/paperclip-document-readback.json": {
+      "sha256": "127d166189659df9574ffeb8c97240044b846b61e71d4e42efa70cb21deeecc5",
+      "bytes": 10678
+    },
+    "docs/evidence/local-detector-2026-11-28/paperclip-document-receipt.json": {
+      "sha256": "02b0df6b821e4787dbe1bd06cebcb87c7af5fdf67290f1a7e0a374ff6c73907c",
+      "bytes": 10656
+    },
+    "docs/evidence/local-detector-2026-11-28/preservation-check.json": {
+      "sha256": "bbf639c959999f9fe70ed4d0822e156da037de4b01f549ad9f713de98d5c8b11",
+      "bytes": 331
+    },
+    "docs/evidence/local-detector-2026-11-28/recipe.json": {
+      "sha256": "0401b116d14ebbafab44393ed067564ed2246c38b40436e2b6f1ec484a2fc289",
+      "bytes": 1752
+    },
+    "docs/evidence/local-detector-2026-11-28/report.md": {
+      "sha256": "bc2870ed73986258b4547c892e8f93a3e8676985e6da89a25caa98e991bc43d7",
+      "bytes": 9911
+    },
+    "docs/evidence/local-detector-2026-11-28/reporting-fix.diff": {
+      "sha256": "e484ba5b6bf7acec9c70f56917f226e30891cc9bcfbccf0e32d9f8d71b2a50a9",
+      "bytes": 4561
+    },
+    "docs/evidence/local-detector-2026-11-28/review-receipt.json": {
+      "sha256": "b5d97123e1350832d84a4683e0f1a5fd09e4ad60e415e5927c4c6f88f41241ab",
+      "bytes": 2312
+    },
+    "docs/evidence/local-detector-2026-11-28/tests.log": {
+      "sha256": "b3f50faf9f2955cce15f9f39c36c286a682f07dce9e88acb978abb78a02b3b68",
+      "bytes": 1860
+    },
+    "docs/evidence/local-detector-2026-11-28/training-console.log": {
+      "sha256": "0eb8658b8b1d7e3e22fe2b786aa5508676de1af9369a77dcbe9d5ca181492ca5",
+      "bytes": 32585
+    },
+    "docs/evidence/local-detector-2026-11-28/training-result.json": {
+      "sha256": "cbcc24f3cea0e6104bd35b49a98ea20f5b4aaf0dec38fd5df1a35f7b1388c247",
+      "bytes": 412
+    },
+    "docs/evidence/local-detector-2026-11-28/two-class-manifest.json": {
+      "sha256": "76bcccac6f99f6ebdcb749a3d910bfab2694d18206f1e632d290b540cb6f3cad",
+      "bytes": 79032
+    },
+    "docs/evidence/local-detector-2026-11-28/utility-at-training.py": {
+      "sha256": "fa328a75245f6cc30c94a8d70af84ca46ca5754461be934bc251290d37993ef4",
+      "bytes": 27260
+    },
+    "tests/test_local_detector_pilot.py": {
+      "sha256": "8c55ad1d9173f3c833da662d388c0a461ec2c8b3c1ecf55ce21e660d6105cb27",
+      "bytes": 8272
+    },
+    "tools/local_detector_pilot.py": {
+      "sha256": "7dfdef243bc785ba22600f465c41a09f02e28605016bf685e13def03b8b806dc",
+      "bytes": 28326
+    }
+  },
+  "excludes": "This index itself",
+  "private_images_or_models_uploaded": false
+}

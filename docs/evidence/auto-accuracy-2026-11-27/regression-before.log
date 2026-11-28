@@ -1,0 +1,15 @@
+test_saved_miss_preserves_observed_rim_crossing (cv.tests.test_acquisition_evidence.AcquisitionEvidenceTests.test_saved_miss_preserves_observed_rim_crossing) ... ERROR
+
+======================================================================
+ERROR: test_saved_miss_preserves_observed_rim_crossing (cv.tests.test_acquisition_evidence.AcquisitionEvidenceTests.test_saved_miss_preserves_observed_rim_crossing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\dev\CourtVision\cv\tests\test_acquisition_evidence.py", line 30, in test_saved_miss_preserves_observed_rim_crossing
+    self.assertEqual((event["outcome"], event["start_frame"], event["crossing_frame"], event["end_frame"]),
+                                                              ~~~~~^^^^^^^^^^^^^^^^^^
+KeyError: 'crossing_frame'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+FAILED (errors=1)

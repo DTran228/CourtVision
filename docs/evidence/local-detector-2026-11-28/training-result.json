@@ -1,0 +1,12 @@
+{
+  "optimizer_steps": 96,
+  "head_nc": 2,
+  "accumulate": 1,
+  "threads": 4,
+  "changed_trainable_tensors": 151,
+  "elapsed_seconds": 176.93755080003757,
+  "checkpoint_sha256": "ca89d0fc323460300c2369ab7d81bd448c260f02a66dfac7891aa4b635779145",
+  "recipe_sha256": "0401b116d14ebbafab44393ed067564ed2246c38b40436e2b6f1ec484a2fc289",
+  "reserved_test_used": false,
+  "production_model_changed": false
+}

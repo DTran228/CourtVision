@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-27T21:57:44.2278347Z",
+  "node": "v24.15.0",
+  "typecheck_exit_code": 0,
+  "component_tests_exit_code": 0,
+  "component_tests": 9,
+  "scope": "Real TSX source with simulated hooks/native/video/transport; not native phone acceptance or model accuracy"
+}

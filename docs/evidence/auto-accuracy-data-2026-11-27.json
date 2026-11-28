@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "issue": "COU-9",
+  "recorded_utc": "2026-11-27T21:37:41.051Z",
+  "scope": "Read-only product QA; moving-camera game footage; no release acceptance",
+  "source": {
+    "cwd": "C:/dev/CourtVision",
+    "head": "ea82dbff80c3948ffcd0c0f46b615ad55c81b008",
+    "dirty": true,
+    "hashes": {
+      "cv/src/candidate_tracker.py": "d6dc94aff038edf54242243ab7bcdbdcb4ef53d1a789777700c5a8e1fad8ebaa",
+      "cv/src/shots.py": "430557078cdf4f967a55a10d69e6a116d73e73be75c350f8d16817bbac7cd63e",
+      "cv/src/pipeline.py": "0515dc56c7cfae3cdffccaea0cefeec78700b65d68e68d681065ed1b380d94f6",
+      "cv/src/scenes.py": "3999082e869dc19b2800d276956a868f2a894b697c9c6bcbade11a876aedba6a",
+      "cv/src/dataset.py": "1611b54966725469f9d10a32fd616a9e7007bdfb670eb479365aba925efe4e50",
+      "tools/accuracy_replay.py": "f0d01f93ccdc675926240dceb96fa03ccf9e2a9240ac34088e5ff4fc2c7c4bad"
+    },
+    "stable_during_cv_tests": true
+  },
+  "execution": {
+    "cv_tests": {
+      "command": ".venv/Scripts/python.exe -m unittest discover -s cv/tests -v",
+      "exit_code": 0,
+      "tests": 75,
+      "evidence": "docs/evidence/auto-accuracy-data-2026-11-27-checks.json"
+    },
+    "paid_or_cloud_inference": false,
+    "product_edits": false,
+    "staging_restart": false,
+    "accuracy_evaluation_executed": false
+  },
+  "local_inventory": [
+    {
+      "path": "cv/sample_videos/20secplay.mp4",
+      "bytes": 14912312,
+      "sha256": "72da54ffb9ad57775c81c62da9d0be3898a712ba01f2a5648eba3bc3c8601aba",
+      "recording_session_id": null,
+      "recording_rights": "not recorded in inspected manifest",
+      "split": "development only; historically exposed",
+      "whole_video_human_review": false
+    },
+    {
+      "path": "cv/sample_videos/threemade.mp4",
+      "bytes": 599386,
+      "sha256": "cc96b2edd39a76f84c38ec2b4a4bbf6ed8d89cf9cd126126a1d5e2774bae493f",
+      "recording_session_id": null,
+      "recording_rights": "not recorded in inspected manifest",
+      "split": "development only; historically exposed",
+      "whole_video_human_review": false
+    },
+    {
+      "path": "cv/sample_videos/threemiss.mp4",
+      "bytes": 650164,
+      "sha256": "9468e5257956835489f11ed509d8ff9b9349eaf59fdc48bb02bf7db4e893321f",
+      "recording_session_id": null,
+      "recording_rights": "not recorded in inspected manifest",
+      "split": "development only; historically exposed",
+      "whole_video_human_review": false
+    },
+    {
+      "path": "cv/sample_videos/threepointshootout25.mkv",
+      "bytes": 38421214,
+      "sha256": "93c3d140ca3edd91f988855d5f0f90749eef5353c31302794e0968ba15a3a798",
+      "recording_session_id": null,
+      "recording_rights": "not recorded in inspected manifest",
+      "split": "development only; historically exposed",
+      "whole_video_human_review": false
+    }
+  ],
+  "local_labels": {
+    "human_reviewed_whole_videos_found": 0,
+    "confirmed_session_heldout_set_found": false,
+    "basis": [
+      "docs/DATASET.md",
+      "cv/experiments/shot-review.json",
+      "cv/experiments/threepointshootout25-review.json",
+      "cv/experiments/20secplay-review.json"
+    ],
+    "provisional_attempt_windows": 4,
+    "scope": "Two short-clip windows and two shootout windows; 20secplay is sparse detection review. No complete attempt inventory or independent human acceptance."
+  },
+  "reported_upload": {
+    "source": "owner/coordinator issue comment 81294b00-cc98-4e3b-890c-c411d0cf0663",
+    "duration_seconds": 64.67,
+    "size": "portrait 576x768",
+    "content": "NBA highlight montage, pans, different games/cuts, TikTok end card",
+    "baseline_candidates": 2,
+    "unknown_candidates": 2,
+    "ground_truth": false,
+    "independently_replayed_in_this_run": false
+  },
+  "upstream": {
+    "repository": "https://github.com/NathanielRecto/Basketball-Shot-Tracker",
+    "revision": "88ac29684a5843f4eccc4e067f23c5c5da69e38b",
+    "tree_truncated": false,
+    "committed_data_or_outputs": [],
+    "releases_observed": 0,
+    "available": "Documentation, aggregate metrics, source scripts, figures/cropped reports. Raw label CSVs, session manifest, debug detections and full videos absent from pinned tree.",
+    "hand_labels": "Author reports blind labels on 16 fixed-camera videos: 98 dev / 103 test shots. Author claim, not independently verified CourtVision truth.",
+    "license": "Repository AGPL-3.0; THIRD_PARTY says evaluation-video source has no license and does not redistribute videos. Training annotation CC BY claims do not grant underlying image rights. No code or weights imported.",
+    "test_leakage": "Public sets are repeatedly evaluated in later research; private first-gym test moved to dev. Reading published results cannot create a fresh CourtVision blind test.",
+    "compatibility": "Upstream debug frames contain t and balls as center-x,center-y,width,height,confidence plus one fixed hoop. CourtVision uses per-frame original-pixel xyxy dictionaries, different E-BARD weights/classes and timestamp validation. Upstream v1 basketball-hoop alias is not accepted by current wrapper; rim_only geometry also differs. Replay adapter alone would measure tracker conditional on another detector, not CourtVision end-to-end.",
+    "timestamp_mismatch": "Upstream labels allow roughly one-second timing and scorer defaults to +/-1.5s. CourtVision freezes 0.15s distance to a contact window. Do not silently convert approximate points to precise ground truth."
+  },
+  "moving_camera_leads": [
+    {
+      "name": "PL-NBA",
+      "url": "https://github.com/holhouse/PL-NBA-Dataset",
+      "revision": "0b3d5013b5828004062ed27b10c9eddfca313711",
+      "access": "Downloaded annotation ZIP only (4,461,082 bytes HTTP 200); no associated videos downloaded this continuation.",
+      "parsed": {
+        "json_files": 6408,
+        "distinct_video_ids": 32,
+        "event_labels": {
+          "Dribble": 10719,
+          "PassBall": 10062,
+          "Steal": 338,
+          "Layup": 2042,
+          "Hold": 1570,
+          "3ptShot": 2155,
+          "DefensiveRebound": 1580,
+          "2ptShot": 853,
+          "HandOff": 562,
+          "Block": 114,
+          "FreeThrow": 599,
+          "JumpBall": 13,
+          "OffensiveRebound": 414,
+          "InboundPass": 528,
+          "PutBack": 98,
+          "Dunk": 291,
+          "Putback": 22,
+          "nan": 4
+        },
+        "sha256": "391948eef9fd8b4cecfc58a6088edf1253b0ce4bc5531edd7147d15a8f94ee48"
+      },
+      "terms": "README states CC BY-NC 4.0 / scientific research only; underlying NBA footage rights separate. No contact or agreement sent.",
+      "limits": "README says 40 games / 7000+ clips; archive contains 32 video IDs / 6408 JSON records. Timestamp strings such as 02:00..03:20 need documented units and exact clip alignment. Possession intervals are not rim-contact windows; normalize PutBack/Putback and preserve fouled/outside/timeout/nan without forced made/missed conversion. Not an accepted evaluation set yet."
+    },
+    {
+      "name": "NSVA",
+      "url": "https://github.com/jackwu502/NSVA",
+      "revision": "cf93ad95b4f1be7e13c2db8802243acb4f73f37c",
+      "access": "Saved official metadata and one prior HTTP-200 media response. Coordinator visually identified that media as VIDEO NOT AVAILABLE placeholder.",
+      "terms": "Official README states CC BY-NC 4.0 for most code/data; NBA media rights separate.",
+      "limits": "Sample 0021800110-7 is excluded from ALL accuracy denominators, including zero-event runs. HTTP success and official captions do not verify usable matching video. No rim-contact timestamps in inspected captions.",
+      "sample_eligibility": "excluded_placeholder"
+    },
+    {
+      "name": "Basketball-51",
+      "url": "https://www.kaggle.com/datasets/sarbagyashakya/basketball-51-dataset",
+      "access": "Saved publisher metadata; prior continuation saved one 637758-byte development sample HTTP 200.",
+      "terms": "Kaggle publisher metadata states Apache 2.0; not verified as underlying NBA media authorization.",
+      "limits": "Six-second 320x240 outcome-class clips; no verified session grouping/contact labels/negative coverage. Do not infer attempts from filename. No broad download (metadata says ~6.47 GB).",
+      "coordinator_reported": {
+        "comment_id": "d1ea9422-c24d-4275-96ff-976c1eb5027b",
+        "media": "real moving-camera game footage; 320x240; 23.976fps; 146 frames",
+        "baseline704": {
+          "ball_frames": 14,
+          "hoop_frames": 48,
+          "candidates": 0
+        },
+        "comparison1280": {
+          "ball_frames": 40,
+          "hoop_frames": 0,
+          "candidates": 0
+        },
+        "scope": "Attributed coordinator execution; not independently rerun by QA, not contact-window human ground truth or confirmed session provenance. 2p0 remains author clip-level class; no attempt count inferred."
+      }
+    },
+    {
+      "name": "MultiSports",
+      "url": "https://github.com/MCG-NJU/MultiSports",
+      "access": "README verified; author links data/annotations on Hugging Face. No archive downloaded.",
+      "terms": "CC BY-NC 4.0 stated",
+      "limits": "Action tubes/person boxes; made/missed whole-clip coverage not established."
+    },
+    {
+      "name": "FineSports",
+      "url": "https://github.com/PKU-ICST-MIPL/FineSports_CVPR2024",
+      "access": "README requires signed release agreement and email; not acquired.",
+      "limits": "No external messaging authorized; no agreement signed. Curated overhead action clips filter some cuts/replays, so not sufficient montage qualification."
+    }
+  ],
+  "findings": [
+    {
+      "severity": "P1",
+      "basis": "inventory execution + source inference",
+      "finding": "No qualified independent moving-game whole-video labels with confirmed provenance/session split. Reliable automatic game statistics cannot be accepted.",
+      "reproduce": "Inspect listed local label JSON and docs/DATASET.md; historical partial AI windows remain provisional."
+    },
+    {
+      "severity": "P1",
+      "basis": "source inference + attributed owner report",
+      "finding": "Fixed-camera geometry and successful completion cannot establish moving-game totals. Offscreen action and replay duplication require coverage/identity handling, beyond scene resets.",
+      "reproduce": "Compare upstream assumptions with owner montage description; inspect cv/src/media.py 120-second/250-MiB limits; no full-match support."
+    },
+    {
+      "severity": "P2",
+      "basis": "executed download/archive inspection",
+      "finding": "Public documentation is not a ready offline evaluation package. PL-NBA has usable event metadata but unresolved media alignment, time units, taxonomy and provenance.",
+      "reproduce": "Read pl-nba-inspection.json and pinned upstream-tree.json. Count parsed JSON/event/video_id fields; do not use filenames as truth."
+    }
+  ],
+  "acceptance_plan": {
+    "status": "Proposed predeclared gates, not measured or owner-approved reliability",
+    "boundary": "First qualification target: short 15–120s CFR zero-start clips <=1080p/250 MiB of visible live game action from one recording/game. Pans/zoom must be represented. Full-match, montage/replays, cuts hiding contact, and unobservable action remain unqualified until corresponding strata pass. A cut detector is a diagnostic, not proof of coverage.",
+    "pilot": "30–50 independently developer-reviewed attempts across >=3 games for schema, timestamps and scorer debugging; development only.",
+    "frozen_test": ">=300 visible field-goal attempts across >=12 fully annotated clips from >=6 unseen games/recording sessions and >=3 venues/camera setups; >=100 makes and >=100 misses; >=30 attempts in each claimed pan/zoom/occlusion/shot-type stratum. Add >=20 minutes fully reviewed no-attempt game/dead-ball footage and >=10 negative clips. Clips from the same game, replays and near duplicates stay in one split. Expand if inadequate, no retuning on failed test.",
+    "ground_truth": "Independent QA/developer annotators inspect authorized footage blind to predictions; second reviewer checks all disputed/unknown cases plus random 20%. Record SHA256, original source/game/session, permissions, transforms, PTS mapping, reviewed [0,duration], contact windows, outcomes, visibility, replays/cuts and attempt taxonomy. Uploader never required to label.",
+    "matching": "Freeze current one-to-one nearest contact-window matcher within 0.15s before test. Duplicates are FP, missing attempts FN, unknown predicted outcome remains an end-to-end error. If source timing cannot support tolerance, refine labels blind or keep that dataset exploratory; do not widen after results.",
+    "gates": {
+      "attempt_precision_min": 0.95,
+      "attempt_recall_min": 0.95,
+      "known_outcome_end_to_end_accuracy_min": 0.95,
+      "make_end_to_end_precision_recall_min": 0.95,
+      "miss_end_to_end_precision_recall_min": 0.95,
+      "per_video_attempt_and_make_abs_error_max": 1,
+      "mean_abs_attempt_and_make_error_per_video_max": 0.5,
+      "per_video_end_to_end_min": 0.9,
+      "negative_false_positives_per_minute_max": 0.1,
+      "predicted_outcome_unknown_rate_max": 0.02,
+      "ground_truth_known_outcome_coverage_min": 0.98,
+      "processed_decodable_timeline_coverage": 1,
+      "eligible_live_action_time_coverage_min": 0.95,
+      "visible_attempt_temporal_recall_min": 0.95,
+      "fg_percentage_point_error_per_video_max": 5
+    },
+    "denominators": "Publish TP/FP/FN, per-class confusion including unknown, all-attempt and known-outcome end-to-end, matched-only outcome accuracy separately, per-video signed/absolute attempts/makes/misses errors, macro and pooled scores. Unknown truth is not scored as correct; remains in all-attempt and coverage reporting. Report rejected clips, excluded seconds and missed attempts on abstained intervals; do not cherry-pick easy clips.",
+    "unknown_and_clip_coverage": "Machine may abstain without requiring user correction; abstained clips/time count against eligibility coverage and unknown thresholds, never become zero shots or misses. Do not publish complete full-game totals when action is offscreen or only montage coverage exists. Replay duplicate attempts must count once; unsupported identity cases abstain.",
+    "statistics": "Publish Wilson 95% shot intervals and seeded 10000-resample whole-game bootstrap intervals; require lower bounds >=0.90 for primary precision/recall/end-to-end gates. At n=300 and observed 95%, Wilson lower bound is roughly 92%; clustering widens it. Six games is a modest pilot qualification, not proof across all games; expand held-out games if bootstrap fails or is unstable. No 99% reliability claim.",
+    "fg_semantics": "FG% is made field goals / field-goal attempts, excluding free throws. Include layups/dunks/putbacks as field goals; do not confuse shooting fouls without an official attempt with missed FGA. Report free throws separately or abstain where taxonomy cannot be determined. No per-player or 2/3-point statistics claimed.",
+    "small_steps": [
+      "Qualify rights/provenance and align 5 development possessions from PL-NBA metadata; verify timestamp units against authorized matching video before conversion.",
+      "Create versioned developer-reviewed dev JSONL using existing cv.src.dataset; keep original annotations and conversions separate, preserve unknowns.",
+      "Reserve whole unseen games and duplicate/replay groups before tuning; QA owns sealed test labels.",
+      "Freeze code/model/settings/scorer hashes; run local full-video detection once then reuse immutable detections only for development.",
+      "Score frozen full pipeline on blind games once, retain every failure, check gates and coverage; failed test becomes development and requires a new held-out game set.",
+      "Independently review engineer diff and exact before/after replay in a separate bounded review; do not promote candidate default on current partial AI windows."
+    ]
+  },
+  "pending": {
+    "engineer_review": "Completed and reused from separate bounded QA record; current six hashes verified equal",
+    "release_ready": false,
+    "accuracy_qualified": false
+  },
+  "research_metadata": [
+    {
+      "path": "data/auto-analysis-research/.gitignore",
+      "bytes": 161,
+      "sha256": "8e45f44f9967ba9bba789140c277663981e14180fe348e29c018be8d5a1c2606"
+    },
+    {
+      "path": "data/auto-analysis-research/basketball51-files-response.json",
+      "bytes": 8492,
+      "sha256": "28143e5ea0fd5351f09d4d43c6111c4ee162ae9ccb7af249cc87b12ab177916a"
+    },
+    {
+      "path": "data/auto-analysis-research/basketball51-metadata.json",
+      "bytes": 5914,
+      "sha256": "b502267b27969f554155b569bedbbd34f03aed068540ef3d63f54cd5adf3eebe"
+    },
+    {
+      "path": "data/auto-analysis-research/basketball51-sample-access.json",
+      "bytes": 302,
+      "sha256": "9c9e832992ceb1c9fe0b3abb9796f645561978e02e50edf9109db54aa3557b73"
+    },
+    {
+      "path": "data/auto-analysis-research/docs__labeling.md",
+      "bytes": 5765,
+      "sha256": "55331885995b1fe9e97bb6bc71282698488f71482564287b839b20520115db8f"
+    },
+    {
+      "path": "data/auto-analysis-research/docs__RESULTS.md",
+      "bytes": 40421,
+      "sha256": "865ec379208522f7a8b5b35e13b82b201a64128f1226fa2d426b302006e6a5dc"
+    },
+    {
+      "path": "data/auto-analysis-research/docs__results_metrics.json",
+      "bytes": 2931,
+      "sha256": "c875138d125aeefdad02b24dd5f9627a106bda8a08d633433a0314dcba7c94fa"
+    },
+    {
+      "path": "data/auto-analysis-research/holhouse__PL-NBA-Dataset__README.md",
+      "bytes": 5671,
+      "sha256": "22c7280b3ca5408169f3ca58acb1fdb12b54e27ac8e8ec04527909e7bc2b8c1d"
+    },
+    {
+      "path": "data/auto-analysis-research/jackwu502__NSVA__README.md",
+      "bytes": 7537,
+      "sha256": "3e22ca1a2d02e106efea7210d9ab06ced4dad63aeecbd488a87844044a367b83"
+    },
+    {
+      "path": "data/auto-analysis-research/LICENSE",
+      "bytes": 34523,
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+    },
+    {
+      "path": "data/auto-analysis-research/MCG-NJU__MultiSports__README.md",
+      "bytes": 4663,
+      "sha256": "dd8f65af484afb9a710656e6cc6a7d337e3559d4fc11c2ef4a218cb49bcf2bf6"
+    },
+    {
+      "path": "data/auto-analysis-research/original-dataset-README.md",
+      "bytes": 55764,
+      "sha256": "227c0e519d96c6e6ffef2035ce7b966ad734973ba4f0afbb1f2e6f0981c3c52b"
+    },
+    {
+      "path": "data/auto-analysis-research/PKU-ICST-MIPL__FineSports_CVPR2024__README.md",
+      "bytes": 3247,
+      "sha256": "792197f6b536a294e4e1e7c55aea6737468e1fde44c46f7824ab4cf6c062d645"
+    },
+    {
+      "path": "data/auto-analysis-research/pl-nba-inspection.json",
+      "bytes": 3799,
+      "sha256": "390707d56da432562bc5d745d00694aa14f158cf4596089813e57358d459d2b9"
+    },
+    {
+      "path": "data/auto-analysis-research/PL-NBA-JSON.zip",
+      "bytes": 4461082,
+      "sha256": "391948eef9fd8b4cecfc58a6088edf1253b0ce4bc5531edd7147d15a8f94ee48"
+    },
+    {
+      "path": "data/auto-analysis-research/pl-nba-tree.json",
+      "bytes": 2499,
+      "sha256": "0c2a5d29873242fbce9ac47fffab541af1262118763f4e2112c88329c0277d0a"
+    },
+    {
+      "path": "data/auto-analysis-research/README.md",
+      "bytes": 25109,
+      "sha256": "038ba0607193215a830d932e0cd7f200a95cfc365dad7a8bd020e87034342d2c"
+    },
+    {
+      "path": "data/auto-analysis-research/scripts__debug_video.py",
+      "bytes": 6732,
+      "sha256": "30b06739603d9426c392ebe4ab8a96d6e0ceb4d3a3c6d66e0f3a4b995bf41e19"
+    },
+    {
+      "path": "data/auto-analysis-research/scripts__evaluate.py",
+      "bytes": 7504,
+      "sha256": "031f7a89a6e16a522aee092098ccb2f2d0f03c4d9c4e293d1e25808774ee848a"
+    },
+    {
+      "path": "data/auto-analysis-research/scripts__replay_debug.py",
+      "bytes": 4349,
+      "sha256": "5a065ccf551e7c0324a0b33f76206396e2f4a6f36f504507ce284a67df9c2250"
+    },
+    {
+      "path": "data/auto-analysis-research/scripts__replay_eval.py",
+      "bytes": 3957,
+      "sha256": "d7d4e366cc228c0acb28d355fe32d3de65a1b076ee1ab9d5927d146ae0b916cc"
+    },
+    {
+      "path": "data/auto-analysis-research/scripts__run_eval_videos.py",
+      "bytes": 4976,
+      "sha256": "82dece9cc61b5a642bd386157708a2946f63cf8e550bd5038f236b461247d505"
+    },
+    {
+      "path": "data/auto-analysis-research/src__shottracker__detector.py",
+      "bytes": 1946,
+      "sha256": "4c1b2b6f217a55ad9604dfba3b3fee9041a6ccdd7c5258d0f8f5561cc37683ec"
+    },
+    {
+      "path": "data/auto-analysis-research/src__shottracker__evaluation.py",
+      "bytes": 9134,
+      "sha256": "631b27e5fa1ae399d3a2a1a56332184ee3920700143da98c53f0ec3d4c952530"
+    },
+    {
+      "path": "data/auto-analysis-research/THIRD_PARTY.md",
+      "bytes": 3616,
+      "sha256": "f7cdde68e9f7e32705cdaa953f85144f6aa47057371fa2200df562c4c47c6d0c"
+    },
+    {
+      "path": "data/auto-analysis-research/upstream-tree.json",
+      "bytes": 63111,
+      "sha256": "18fb1b8c16071fd7092b81e6ea462e74377de939c0aa5d3c8c6e9145aeed2ac0"
+    }
+  ],
+  "updated_utc": "2026-11-27T21:51:28.651Z",
+  "continuation_triage": {
+    "scope": "Dependency-blocked comment triage only; no engineer acceptance/replay execution",
+    "comments": [
+      "d1ea9422-c24d-4275-96ff-976c1eb5027b",
+      "bfdf0a8e-e213-4511-acf2-3069d6ecf2de"
+    ],
+    "interrupted_private1280": "Excluded partial run; source changed; not accuracy evidence.",
+    "evidence_reference": {
+      "severity": "P2",
+      "basis": "coordinator observation corroborated by source inspection only; runtime reproduction pending frozen handoff",
+      "finding": "Warm-up observations can precede selected observed track rows; pipeline currently assigns tracks.jsonl references to all evidence. A reference may point to a searching/missing selected-track row rather than the actual observed detection.",
+      "source_files": [
+        "cv/src/candidate_tracker.py",
+        "cv/src/shots.py",
+        "cv/src/pipeline.py"
+      ],
+      "source_sha256": {
+        "cv/src/candidate_tracker.py": "c8733eaa037afe6238ff3a5adfa4d50c1f1becaab5be09643c535eb9b2271c3d",
+        "cv/src/shots.py": "f06c32b15d41b5ed2bd1297d0f572b94e52b3ce227a0b59aa5f7aa07153c1730",
+        "cv/src/pipeline.py": "0515dc56c7cfae3cdffccaea0cefeec78700b65d68e68d681065ed1b380d94f6"
+      }
+    },
+    "required_handoff": [
+      "Frozen source/diff hashes, settings/model/input hashes and exact reproduction command.",
+      "Explicit provenance for acquisition evidence: detection-frame/identity reference when selected track row was not observed; preserve frame and PTS.",
+      "Assert every evidence reference resolves to the claimed observed object in saved artifacts, including warm-up, gaps and scene boundaries.",
+      "End-to-end source start/end guard behavior and interrupted-run exclusion demonstrated by coordinator; no simultaneous pipeline edits by QA.",
+      "Actual same-input before/after replay and regressions; no default or 1280 promotion without independent evidence."
+    ],
+    "coordinator_fix_report": {
+      "comment_id": "55fd8f92-ce88-4948-a02d-47014e171f88",
+      "reported_changes": [
+        "pipeline references detections.jsonl#frame",
+        "tests/test_evidence_links.py acquisition regression",
+        "worker startup and pipeline start/end source hash guards"
+      ],
+      "verification": "Coordinator reported; independent QA pending frozen combined handoff",
+      "p2_disposition": "fix reported, not independently closed",
+      "default": "baseline per coordinator",
+      "scope": "Blocked triage only; no acceptance execution"
+    }
+  },
+  "independent_review_completion": {
+    "source_issue": "COU-8",
+    "document": "/COU/issues/COU-8#document-independent-qa-review",
+    "head": "fd61bf57626e67e6cac0daa9e8a96b577d150910",
+    "evidence": "docs/evidence/qa-cou8-2026-11-27/verification.json",
+    "reused_completed_execution": true,
+    "new_execution_this_wake": "Read saved review and verification; all six current source file hashes match saved independent QA snapshot. No tests/replays repeated.",
+    "source_matches": {
+      "cv/src/candidate_tracker.py": true,
+      "cv/src/shots.py": true,
+      "cv/src/pipeline.py": true,
+      "backend/app/worker.py": true,
+      "cv/src/contract.py": true,
+      "cv/src/scenes.py": true
+    },
+    "recorded_results": {
+      "archive_members_verified": 95,
+      "exact_replay_run_matches": 6,
+      "cv_tests": 80,
+      "host_full_tests": 119,
+      "host_failures": 0,
+      "host_errors": 0,
+      "provenance": "detections.jsonl links resolve including warm-up frames 135/137; original VFR clip rejected; CFR derivative test used saved detections only"
+    },
+    "bounded_fix": "Approved in separate independent QA record; no new blocking patch defect found",
+    "p2_evidence_reference": "Closed for verified hashed snapshot by independent runtime integration, not an accuracy claim",
+    "remaining_findings": [
+      "P1 candidate promotion rejected: favorable recovered make still missed versus baseline; shootout make still missed.",
+      "P2 broad reviewed window still matches late frame367 crossing; no precise-contact accuracy claim.",
+      "P1 moving-game accuracy unqualified: no whole-game human-reviewed held-out denominator.",
+      "P2 original historical short clip rejected by current media admission; replay is diagnostic."
+    ]
+  }
+}

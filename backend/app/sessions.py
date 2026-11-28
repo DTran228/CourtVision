@@ -3,6 +3,7 @@ import json
 import math
 
 from backend.app.jobs import Conflict, now
+from backend.app.analysis import automatic_analysis
 from cv.src.contract import counts
 
 
@@ -26,7 +27,8 @@ def get_session(store, ident):
         if path.is_file():
             transport = json.loads(path.read_text())
     return {"id": ident, "automatic": automatic, "revision": row["revision"], "review": review,
-            "review_summary": counts(review["events"], review["complete"]), "transport_measurements": transport}
+            "review_summary": counts(review["events"], review["complete"]), "transport_measurements": transport,
+            "automatic_analysis": automatic_analysis(automatic)}
 
 
 def save_review(store, ident, expected_revision, events, complete):
@@ -47,8 +49,9 @@ def save_review(store, ident, expected_revision, events, complete):
         for event in events:
             ident_event, t, outcome = event["id"], event["contact_seconds"], event["outcome"]
             if (not isinstance(ident_event, str) or not 1 <= len(ident_event) <= 100 or ident_event in ids
-                    or type(t) not in {int, float} or not math.isfinite(t)
+                    or type(t) not in {int, float}
                     or not 0 <= t <= automatic["timebase"]["duration_seconds"]
+                    or not math.isfinite(t)
                     or outcome not in {"made", "missed", "unknown"}):
                 raise ValueError("Invalid/duplicate review attempt")
             ids.add(ident_event)
@@ -68,4 +71,5 @@ def list_sessions(store):
     with store.connect() as db:
         ids = [r[0] for r in db.execute("SELECT s.id FROM sessions s JOIN jobs j ON s.id=j.id ORDER BY j.created_at DESC LIMIT 50")]
     return [{"id": s["id"], "revision": s["revision"], "automatic_summary": s["automatic"]["summary"],
-             "review_summary": s["review_summary"]} for s in (get_session(store, ident) for ident in ids)]
+             "review_summary": s["review_summary"], "automatic_analysis": s["automatic_analysis"]}
+            for s in (get_session(store, ident) for ident in ids)]

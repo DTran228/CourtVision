@@ -2,9 +2,14 @@ export type Connection = { url: string; token: string };
 export type Outcome = 'made' | 'missed' | 'unknown';
 export type ReviewEvent = { id: string; contact_seconds: number; outcome: Outcome; provenance?: string };
 export type Summary = { candidates: number; makes: number; misses: number; unknown: number; review_complete: boolean; fg_percent: number | null };
+export type AutomaticAnalysis = {
+  status: 'not_qualified'; scope: 'uploaded_clip'; requires_user_review: false;
+  candidate_summary: Summary; final_statistics: null; reason_codes: string[];
+  duration_seconds: number; processing_seconds: number | null; message: string;
+};
 export type Job = { id: string; status: 'queued' | 'running' | 'succeeded' | 'failed'; stage: string; attempt: number; processed: number | null; total: number | null; error: { type: string; message: string } | null; session_id: string | null; dispatch_intent: number };
-export type Session = { id: string; revision: number; automatic: { events: (ReviewEvent & { reason: string })[]; summary: Summary; timebase: { duration_seconds: number } }; review: { events: ReviewEvent[]; complete: boolean }; review_summary: Summary };
-export type SessionRow = { id: string; automatic_summary: Summary; review_summary: Summary; revision: number };
+export type Session = { id: string; revision: number; automatic: { events: (ReviewEvent & { reason: string })[]; summary: Summary; timebase: { duration_seconds: number } }; review: { events: ReviewEvent[]; complete: boolean }; review_summary: Summary; automatic_analysis?: AutomaticAnalysis };
+export type SessionRow = { id: string; automatic_summary: Summary; review_summary: Summary; revision: number; automatic_analysis?: AutomaticAnalysis };
 
 export function base(connection: Connection) {
   const url = connection.url.trim().replace(/\/$/, '');

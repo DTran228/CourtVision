@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: automatic report uses original candidates, never reviewed FG or a required save
+ok 1 - automatic report uses original candidates, never reviewed FG or a required save
+  ---
+  duration_ms: 124.1694
+  type: 'test'
+  ...
+# Subtest: empty candidates explain missing coverage; initial failure can retry
+ok 2 - empty candidates explain missing coverage; initial failure can retry
+  ---
+  duration_ms: 29.1088
+  type: 'test'
+  ...
+# Subtest: changing session cancels stale responses and uses the new media/auth
+ok 3 - changing session cancels stale responses and uses the new media/auth
+  ---
+  duration_ms: 23.4171
+  type: 'test'
+  ...
+# Subtest: upload and history navigate to automatic analysis before optional corrections
+ok 4 - upload and history navigate to automatic analysis before optional corrections
+  ---
+  duration_ms: 15.4992
+  type: 'test'
+  ...
+# Subtest: delayed save locks all review mutations and unlocks after accepting the saved revision
+ok 5 - delayed save locks all review mutations and unlocks after accepting the saved revision
+  ---
+  duration_ms: 11.236
+  type: 'test'
+  ...
+# Subtest: delayed reload locks mutations until the loaded review is accepted
+ok 6 - delayed reload locks mutations until the loaded review is accepted
+  ---
+  duration_ms: 3.0894
+  type: 'test'
+  ...
+# Subtest: failed save preserves corrections and incomplete timestamp drafts for retry
+ok 7 - failed save preserves corrections and incomplete timestamp drafts for retry
+  ---
+  duration_ms: 5.4546
+  type: 'test'
+  ...
+# Subtest: failed reload preserves unsaved edits and enables add/remove controls again
+ok 8 - failed reload preserves unsaved edits and enables add/remove controls again
+  ---
+  duration_ms: 3.167
+  type: 'test'
+  ...
+# Subtest: failed initial load can be retried
+ok 9 - failed initial load can be retried
+  ---
+  duration_ms: 2.4273
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 734.7832

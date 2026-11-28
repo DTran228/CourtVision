@@ -1,0 +1,121 @@
+{
+  "utc": "2026-11-27T06:47:18.177Z",
+  "cwd": "C:/dev/CourtVision",
+  "revision": "ea82dbff80c3948ffcd0c0f46b615ad55c81b008",
+  "scope": "independent read-only release QA; existing dependencies; no production/cloud/GitHub calls",
+  "gate": {
+    "issue": "COU-1",
+    "status": "done",
+    "typed_review": "approved",
+    "decision": "9ce2cd3f-4e5b-46a7-a9b6-3850e558eda5"
+  },
+  "hashes": {
+    "docs/PRODUCTION.md": "959c5f6dbb081b0fb04e190cdbf5fd11cd90aa2b412a10d0ebc9b0b971a3d69c",
+    "docs/OPERATIONS.md": "e752b47fa901d8cbfe48f791e4350c2567e7dbfd96e86b0c439c006dc09b9924",
+    "tools/preflight.py": "ce174fd23e39f7057eb33e19d5202d1d328af6cffbf809a9b06412705df42394",
+    "tests/test_preflight.py": "49932bc685ef7d379fc388f3ff151497e13312e6ff93877ea3107a34f68c167f",
+    ".github/workflows/checks.yml": "ddd7ce52037bc3fe7ebce4b24e8c9ce5fea2bdca50c13f9e71ef2d7049a00585",
+    "backend/app/main.py": "57e60b7a1948675a43697c754fa1aed91cd9bf35a46d750a70072d58dd0a5007",
+    "backend/app/jobs.py": "bcfebe171e2923a4ef3f7ba6fba8228ae7b0e31b034ae8da0faee7de1ea8e28a",
+    "backend/app/sessions.py": "71bdcf13126f00e67de2e962a64c41619a1c54a5a6073bc09bbb36f29bd15f96",
+    "backend/app/storage.py": "eff339baef5e71decfe5ecf842d902c99d7531200f0f4ee872c38b3be10ba1fb",
+    "backend/app/worker.py": "17333d3631669a2d65b7f0f3c56f7717fd7a0f01dd218ed06421b1488473cea1",
+    "cv/src/media.py": "c60885a13c468eb2d0c37180e99d6017c3d3849b5fbce5b2fefff5edd9ae783f",
+    "tools/checks.py": "6a0bb4493bb000feee3175fcbb1d1cddb49056be0b0550a0d36b927be9b4588d",
+    "tools/http_smoke.py": "d6340715a881ba913d4351e222738b4bba09f1f93cee0b4cd4190966cc60ddb4",
+    "tests/test_product.py": "622e93401183d6837ede3e2d612f19e9b0e162da1be4636d6c0ab5eaa1d00c1d",
+    "mobile/api.ts": "8c76bada7b97bbce9b0fdf2d8f0d635a552be8d98189c6e64d8c8981952c0707",
+    "mobile/App.tsx": "b2bd4a10b285bfc4e64c3f0c518a1581017726071d67b2663595eb0bed62ee1e",
+    "mobile/screens/HomeScreen.tsx": "1eec1ace55d22b6fcdc3a91a239a1b2a5e4923be9fd1761c665862fb11d6b5c7",
+    "mobile/screens/PickVideoScreen.tsx": "f4fc874009840f8721816201bccadd7d564bdf83507dd1c0f61f213aacf6b727",
+    "mobile/screens/ReviewScreen.tsx": "020b35178146cfa228c91b52c1753551d5c76d6d27bf4f4d8e19c3c76af51083",
+    "mobile/package.json": "794b94789739a09e06cffcdd12eda7fe0b4c59c89b5d1204ccc5198de58bf10c",
+    "docs/evidence/production-checks-2026-11-26.json": "a4cfa2172258180cc0c6916a414354b56ed12c998750cb427a0af53b6da0952b",
+    "docs/evidence/production-http-2026-11-26.json": "8dae360a4436d75e899bf782d410c23a0f7f14b14ea02cf2a7c189d6f4d50562",
+    "docs/evidence/production-recovery-2026-11-27.json": "65248d06afe0035cf4ce0bb87d59ac74f77357d4dce501e7a8a75b4f0be22082",
+    "cv/src/contract.py": "b258adb8f566a5889d276ccc0637f572c75b5fbcf108259c69c6c9c85d4fbbe0",
+    "docs/evidence/qa-cou2-probes-2026-11-27.py": "521a9846cbc4008145c1f3f7e977a2b9dada0673e5f32084be3a303639bb33ab",
+    "docs/evidence/qa-cou2-mobile-save-2026-11-27.cjs": "40f20a769dec76d1d183b525de6280ff1b54dbd98d8097a0ec6511b4ef6c00ff"
+  },
+  "inspected_files_changed": [],
+  "offline_suite": {
+    "exit": 0,
+    "stdout": "",
+    "stderr": "C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\r\n  from starlette.testclient import TestClient as TestClient  # noqa\r\ntest_edited_center_is_rejected (test_analyze_shots.ShotCommandTests.test_edited_center_is_rejected) ... ok\r\ntest_existing_output_is_preserved (test_analyze_shots.ShotCommandTests.test_existing_output_is_preserved) ... ok\r\ntest_extra_log_record_is_rejected (test_analyze_shots.ShotCommandTests.test_extra_log_record_is_rejected) ... ok\r\ntest_misaligned_timestamp_is_rejected (test_analyze_shots.ShotCommandTests.test_misaligned_timestamp_is_rejected) ... ok\r\ntest_valid_logs_produce_event_states_and_review (test_analyze_shots.ShotCommandTests.test_valid_logs_produce_event_states_and_review) ... ok\r\ntest_ambiguous_crossing_breaks_identity (test_candidate_tracker.CandidateTests.test_ambiguous_crossing_breaks_identity) ... ok\r\ntest_camera_cut_resets_selection (test_candidate_tracker.CandidateTests.test_camera_cut_resets_selection) ... ok\r\ntest_locked_track_follows_rebound_without_switching_to_spare (test_candidate_tracker.CandidateTests.test_locked_track_follows_rebound_without_switching_to_spare) ... ok\r\ntest_moving_ball_beats_stationary_spare_at_30_and_60fps (test_candidate_tracker.CandidateTests.test_moving_ball_beats_stationary_spare_at_30_and_60fps) ... ok\r\ntest_non_increasing_time_rejected (test_candidate_tracker.CandidateTests.test_non_increasing_time_rejected) ... ok\r\ntest_predictions_do_not_become_shot_evidence_and_gap_expires (test_candidate_tracker.CandidateTests.test_predictions_do_not_become_shot_evidence_and_gap_expires) ... ok\r\ntest_time_aware_outcomes_and_cooldown_agree_at_30_and_60fps (test_candidate_tracker.CandidateTests.test_time_aware_outcomes_and_cooldown_agree_at_30_and_60fps) ... ok\r\ntest_duplicate_miss_unknown_and_false_positive_have_correct_denominators (test_dataset.DatasetTests.test_duplicate_miss_unknown_and_false_positive_have_correct_denominators) ... ok\r\ntest_frame_selection_includes_missing (test_dataset.DatasetTests.test_frame_selection_includes_missing) ... ok\r\ntest_negative_interval_and_fixed_tolerance (test_dataset.DatasetTests.test_negative_interval_and_fixed_tolerance) ... ok\r\ntest_partial_review_excludes_unreviewed_predictions (test_dataset.DatasetTests.test_partial_review_excludes_unreviewed_predictions) ... ok\r\ntest_session_split_leakage_rejected (test_dataset.DatasetTests.test_session_split_leakage_rejected) ... ok\r\ntest_changed_prediction_file_is_rejected (test_evaluate_review.ReviewTests.test_changed_prediction_file_is_rejected) ... ok\r\ntest_missing_candidate_judgment_is_rejected (test_evaluate_review.ReviewTests.test_missing_candidate_judgment_is_rejected) ... ok\r\ntest_only_selected_split_and_reviewed_frames_are_scored (test_evaluate_review.ReviewTests.test_only_selected_split_and_reviewed_frames_are_scored) ... ok\r\ntest_cutoff_includes_equal_score_and_counts_lost_correct_boxes (test_evaluate_review.ThresholdTests.test_cutoff_includes_equal_score_and_counts_lost_correct_boxes) ... ok\r\ntest_no_correct_candidates_has_undefined_retention (test_evaluate_review.ThresholdTests.test_no_correct_candidates_has_undefined_retention) ... ok\r\ntest_no_surviving_predictions_has_undefined_precision (test_evaluate_review.ThresholdTests.test_no_surviving_predictions_has_undefined_precision) ... ok\r\ntest_crossing_time_takes_precedence_over_start (test_evaluate_shots.ShotEvaluationTests.test_crossing_time_takes_precedence_over_start) ... ok\r\ntest_matching_outcome_and_duplicate_are_separate (test_evaluate_shots.ShotEvaluationTests.test_matching_outcome_and_duplicate_are_separate) ... ok\r\ntest_no_predictions_reports_missed_attempt (test_evaluate_shots.ShotEvaluationTests.test_no_predictions_reports_missed_attempt) ... ok\r\ntest_no_shot_review_window_can_record_a_false_alarm (test_evaluate_shots.ShotEvaluationTests.test_no_shot_review_window_can_record_a_false_alarm) ... ok\r\ntest_overlapping_review_windows_are_rejected (test_evaluate_shots.ShotEvaluationTests.test_overlapping_review_windows_are_rejected) ... ok\r\ntest_unknown_prediction_is_not_a_correct_make (test_evaluate_shots.ShotEvaluationTests.test_unknown_prediction_is_not_a_correct_make) ... ok\r\ntest_unknown_review_does_not_score_outcome (test_evaluate_shots.ShotEvaluationTests.test_unknown_review_does_not_score_outcome) ... ok\r\ntest_unreviewed_times_are_not_false_alarms (test_evaluate_shots.ShotEvaluationTests.test_unreviewed_times_are_not_false_alarms) ... ok\r\ntest_visibility_window_cannot_extend_past_attempt (test_evaluate_shots.ShotEvaluationTests.test_visibility_window_cannot_extend_past_attempt) ... ok\r\ntest_wrong_outcome_is_recorded (test_evaluate_shots.ShotEvaluationTests.test_wrong_outcome_is_recorded) ... ok\r\ntest_long_gap_clears_active_path (test_recovery.MotionRecoveryTests.test_long_gap_clears_active_path) ... ok\r\ntest_missing_frame_does_not_emit_prediction (test_recovery.MotionRecoveryTests.test_missing_frame_does_not_emit_prediction) ... ok\r\ntest_missing_hoop_clears_background (test_recovery.MotionRecoveryTests.test_missing_hoop_clears_background) ... ok\r\ntest_precontact_reversal_is_rejected (test_recovery.MotionRecoveryTests.test_precontact_reversal_is_rejected) ... ok\r\ntest_rebound_after_contact_can_be_followed (test_recovery.MotionRecoveryTests.test_rebound_after_contact_can_be_followed) ... ok\r\ntest_requires_three_descending_observations (test_recovery.MotionRecoveryTests.test_requires_three_descending_observations) ... ok\r\ntest_static_image_never_emits_ball (test_recovery.MotionRecoveryTests.test_static_image_never_emits_ball) ... ok\r\ntest_stationary_color_does_not_start_path (test_recovery.MotionRecoveryTests.test_stationary_color_does_not_start_path) ... ok\r\ntest_empty_has_no_fg_percentage (test_shot_results.ResultTests.test_empty_has_no_fg_percentage) ... ok\r\ntest_known_outcomes_produce_counts_and_crossing_timestamp (test_shot_results.ResultTests.test_known_outcomes_produce_counts_and_crossing_timestamp) ... ok\r\ntest_unknown_does_not_become_miss_or_disappear_from_denominator (test_shot_results.ResultTests.test_unknown_does_not_become_miss_or_disappear_from_denominator) ... ok\r\ntest_bounded_gap_keeps_candidate_without_fabricating_evidence (test_shots.GapAndReboundTests.test_bounded_gap_keeps_candidate_without_fabricating_evidence) ... ok\r\ntest_long_gap_is_unknown (test_shots.GapAndReboundTests.test_long_gap_is_unknown) ... ok\r\ntest_one_upward_jitter_is_not_a_rebound (test_shots.GapAndReboundTests.test_one_upward_jitter_is_not_a_rebound) ... ok\r\ntest_upward_rebound_is_possible_miss (test_shots.GapAndReboundTests.test_upward_rebound_is_possible_miss) ... ok\r\ntest_aligned_descent_is_only_a_possible_make (test_shots.ShotTests.test_aligned_descent_is_only_a_possible_make) ... ok\r\ntest_candidate_times_out (test_shots.ShotTests.test_candidate_times_out) ... ok\r\ntest_changed_track_cannot_complete_a_shot (test_shots.ShotTests.test_changed_track_cannot_complete_a_shot) ... ok\r\ntest_cooldown_prevents_duplicate_event (test_shots.ShotTests.test_cooldown_prevents_duplicate_event) ... ok\r\ntest_crossing_needs_a_later_below_hoop_observation (test_shots.ShotTests.test_crossing_needs_a_later_below_hoop_observation) ... ok\r\ntest_edge_crossing_is_unknown (test_shots.ShotTests.test_edge_crossing_is_unknown) ... ok\r\ntest_end_of_video_flushes_unfinished_candidate (test_shots.ShotTests.test_end_of_video_flushes_unfinished_candidate) ... ok\r\ntest_hoop_jump_interrupts_active_candidate (test_shots.ShotTests.test_hoop_jump_interrupts_active_candidate) ... ok\r\ntest_missing_ball_is_unknown_not_a_miss (test_shots.ShotTests.test_missing_ball_is_unknown_not_a_miss) ... ok\r\ntest_missing_hoop_is_unknown (test_shots.ShotTests.test_missing_hoop_is_unknown) ... ok\r\ntest_outside_descent_is_possible_miss (test_shots.ShotTests.test_outside_descent_is_possible_miss) ... ok\r\ntest_upward_motion_and_low_dribbling_do_not_start_candidates (test_shots.ShotTests.test_upward_motion_and_low_dribbling_do_not_start_candidates) ... ok\r\ntest_distance_boundary_is_inclusive_and_trail_is_bounded (test_tracker.TrackerTests.test_distance_boundary_is_inclusive_and_trail_is_bounded) ... ok\r\ntest_empty_start_does_not_invent_track (test_tracker.TrackerTests.test_empty_start_does_not_invent_track) ... ok\r\ntest_expiration_clears_trail_then_reacquires_with_new_id (test_tracker.TrackerTests.test_expiration_clears_trail_then_reacquires_with_new_id) ... ok\r\ntest_far_candidate_cannot_teleport_active_track (test_tracker.TrackerTests.test_far_candidate_cannot_teleport_active_track) ... ok\r\ntest_nearest_candidate_beats_a_distant_high_score (test_tracker.TrackerTests.test_nearest_candidate_beats_a_distant_high_score) ... ok\r\ntest_short_gap_keeps_identity_and_marks_gap_in_trail (test_tracker.TrackerTests.test_short_gap_keeps_identity_and_marks_gap_in_trail) ... ok\r\ntest_start_uses_confidence_and_ignores_hoops (test_tracker.TrackerTests.test_start_uses_confidence_and_ignores_hoops) ... ok\r\ntest_zero_gap_expires_on_first_missing_frame (test_tracker.TrackerTests.test_zero_gap_expires_on_first_missing_frame) ... ok\r\ntest_adjacent_observations_are_connected (test_tracker.TrailDrawingTests.test_adjacent_observations_are_connected) ... ok\r\ntest_missing_interval_is_not_connected (test_tracker.TrailDrawingTests.test_missing_interval_is_not_connected) ... ok\r\ntest_failure_before_runtime_still_counts_against_input (tests.test_benchmarks.BenchmarkTests.test_failure_before_runtime_still_counts_against_input) ... ok\r\ntest_failures_cold_warm_and_cache_are_separate (tests.test_benchmarks.BenchmarkTests.test_failures_cold_warm_and_cache_are_separate) ... ok\r\ntest_parity_flags_quality_and_config_differences (tests.test_benchmarks.BenchmarkTests.test_parity_flags_quality_and_config_differences) ... ok\r\ntest_small_samples_never_publish_p95 (tests.test_benchmarks.BenchmarkTests.test_small_samples_never_publish_p95) ... ok\r\ntest_tail_summary_shows_sample_count_and_interval (tests.test_benchmarks.BenchmarkTests.test_tail_summary_shows_sample_count_and_interval) ... ok\r\ntest_ambiguous_dispatch_cannot_blindly_retry (tests.test_cloud.CloudTests.test_ambiguous_dispatch_cannot_blindly_retry) ... ok\r\ntest_artifacts_download_hashes_and_cpu_schema_parity (tests.test_cloud.CloudTests.test_artifacts_download_hashes_and_cpu_schema_parity) ... ok\r\ntest_corrupt_or_traversing_cloud_artifacts_rejected (tests.test_cloud.CloudTests.test_corrupt_or_traversing_cloud_artifacts_rejected) ... ok\r\ntest_known_call_resumes_after_store_and_runner_restart (tests.test_cloud.CloudTests.test_known_call_resumes_after_store_and_runner_restart) ... ok\r\ntest_data_path_is_file (tests.test_preflight.PreflightTests.test_data_path_is_file) ... ok\r\ntest_foreign_key_violation_preserved (tests.test_preflight.PreflightTests.test_foreign_key_violation_preserved) ... ok\r\ntest_invalid_database_preserved (tests.test_preflight.PreflightTests.test_invalid_database_preserved) ... ok\r\ntest_missing_and_corrupt_model (tests.test_preflight.PreflightTests.test_missing_and_corrupt_model) ... ok\r\ntest_success_fresh_directory_without_database_creation (tests.test_preflight.PreflightTests.test_success_fresh_directory_without_database_creation) ... ok\r\ntest_unwritable_directory_redacts_os_error (tests.test_preflight.PreflightTests.test_unwritable_directory_redacts_os_error) ... ok\r\ntest_wal_database_checked_without_changing_data (tests.test_preflight.PreflightTests.test_wal_database_checked_without_changing_data) ... ok\r\ntest_auth_paths_settings_and_review_validation (tests.test_product.ProductTests.test_auth_paths_settings_and_review_validation) ... ok\r\ntest_idempotency_queue_bound_and_atomic_claim (tests.test_product.ProductTests.test_idempotency_queue_bound_and_atomic_claim) ... ok\r\ntest_interrupted_upload_cleans_temporary_file (tests.test_product.ProductTests.test_interrupted_upload_cleans_temporary_file) ... ok\r\ntest_invalid_oversized_and_vfr_uploads_leave_no_files (tests.test_product.ProductTests.test_invalid_oversized_and_vfr_uploads_leave_no_files) ... ok\r\ntest_media_contract_full_decode_and_no_overwrite (tests.test_product.ProductTests.test_media_contract_full_decode_and_no_overwrite) ... ok\r\ntest_restart_interrupt_and_retry_uses_new_attempt_directory (tests.test_product.ProductTests.test_restart_interrupt_and_retry_uses_new_attempt_directory) ... ok\r\ntest_result_manifest_and_source_hash_changes_fail_closed (tests.test_product.ProductTests.test_result_manifest_and_source_hash_changes_fail_closed) ... ok\r\ntest_transient_retry_is_bounded_and_invalid_config_not_retried (tests.test_product.ProductTests.test_transient_retry_is_bounded_and_invalid_config_not_retried) ... ok\r\ntest_unknown_review_never_has_definitive_percentage (tests.test_product.ProductTests.test_unknown_review_never_has_definitive_percentage) ... ok\r\ntest_upload_job_worker_review_reload_and_range (tests.test_product.ProductTests.test_upload_job_worker_review_reload_and_range) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 96 tests in 10.672s\r\n\r\nOK\r\n"
+  },
+  "typecheck": {
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "api_recovery_probe": {
+    "exit": 0,
+    "stdout": "{\r\n  \"unauthenticated\": {\r\n    \"GET /jobs\": 401,\r\n    \"GET /jobs/413a7613-a202-4a05-ade2-d055bb44c7bd\": 401,\r\n    \"GET /sessions\": 401,\r\n    \"GET /sessions/413a7613-a202-4a05-ade2-d055bb44c7bd\": 401,\r\n    \"GET /sessions/413a7613-a202-4a05-ade2-d055bb44c7bd/media\": 401,\r\n    \"POST /videos\": 401,\r\n    \"POST /jobs\": 401,\r\n    \"POST /jobs/413a7613-a202-4a05-ade2-d055bb44c7bd/retry\": 401,\r\n    \"PATCH /sessions/413a7613-a202-4a05-ade2-d055bb44c7bd/review\": 401\r\n  },\r\n  \"authenticated_range\": 206,\r\n  \"modal_disabled\": 422,\r\n  \"non_ascii_authorization\": 500,\r\n  \"health_without_auth\": 200,\r\n  \"huge_timestamp\": 500,\r\n  \"invalid_outcome\": 422,\r\n  \"missing_media\": 500,\r\n  \"recovery\": {\r\n    \"fixture\": \"fresh synthetic scripted-detector completed session\",\r\n    \"full_copy_hashes_match\": true,\r\n    \"file_count\": 8,\r\n    \"original_revision\": 1,\r\n    \"restored_saved_reopened_revision\": 2,\r\n    \"media_range\": 206,\r\n    \"existing_backup_refused\": true,\r\n    \"integrity\": \"ok\",\r\n    \"foreign_keys\": \"ok\",\r\n    \"limitation\": \"quiescent local disposable copy, no native playback or off-device recovery\"\r\n  }\r\n}\r\n",
+    "stderr": "C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\r\n  from starlette.testclient import TestClient as TestClient  # noqa\r\n"
+  },
+  "mobile_save_probe": {
+    "exit": 0,
+    "stdout": "{\n  \"status\": \"reproduced\",\n  \"sent_outcome\": \"made\",\n  \"edit_while_save_pending\": \"missed\",\n  \"outcome_after_response\": \"made\",\n  \"dirty_after_response\": false,\n  \"scope\": \"actual transpiled ReviewScreen source, simulated React hooks and API; no native phone test\"\n}\n",
+    "stderr": ""
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "P2",
+      "title": "Review edits made while Save is pending are silently discarded",
+      "method": "Executed actual transpiled ReviewScreen with simulated React hooks/API; no native test",
+      "reproduction": "Change unknown to made; tap Save; delay PATCH response; change same event to missed; resolve successful PATCH with sent made value. Final event becomes made and dirty=false.",
+      "impact": "User correction is lost and screen claims saved/loaded. Mutating controls remain enabled while busy; accept(response) replaces draft and clears dirty.",
+      "files": [
+        "mobile/screens/ReviewScreen.tsx:19",
+        "mobile/screens/ReviewScreen.tsx:61",
+        "mobile/screens/ReviewScreen.tsx:92"
+      ]
+    },
+    {
+      "id": "F2",
+      "severity": "P3",
+      "title": "Malformed auth and extreme timestamp inputs return HTTP 500",
+      "method": "Executed FastAPI TestClient against disposable synthetic session",
+      "reproduction": "With access token configured GET /sessions with raw Authorization bytes Bearer \\xff ->500. PATCH session review with integer contact_seconds=10**400 ->500; revision remains 0.",
+      "impact": "Invalid client input becomes an internal server error instead of 401/422. No auth bypass or saved-data loss observed.",
+      "files": [
+        "backend/app/main.py:43",
+        "backend/app/sessions.py:50"
+      ]
+    },
+    {
+      "id": "F3",
+      "severity": "P3",
+      "title": "Missing original media yields an unhandled HTTP 500",
+      "method": "Executed TestClient after removing media from disposable fixture only",
+      "reproduction": "Complete fixture job, delete its original video in disposable data, GET /sessions/{id}/media ->500.",
+      "impact": "Incomplete restore or missing media has no actionable API error; review still exists. Full-directory recovery procedure is still necessary.",
+      "files": [
+        "backend/app/main.py:151"
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "id": "a6059393-5f26-44f6-8d76-4226d187b03c",
+      "identifier": "COU-4",
+      "title": "Preserve review edits during pending save",
+      "status": "backlog"
+    },
+    {
+      "id": "982f187f-269d-40f3-bf02-8b1bed4b456c",
+      "identifier": "COU-5",
+      "title": "Return controlled errors for malformed inputs and missing media",
+      "status": "backlog"
+    }
+  ],
+  "final_git_status": " M README.md\n M docs/PROGRESS.md\n?? .github/\n?? docs/OPERATIONS.md\n?? docs/PRODUCTION.md\n?? docs/assets/courtvision-footage-guide.png\n?? docs/assets/courtvision-infographics.prompts.md\n?? docs/assets/courtvision-setup.png\n?? docs/assets/courtvision-workflow.png\n?? docs/evidence/phone-staging-host-2026-11-27.json\n?? docs/evidence/production-candidate-checks-2026-11-27.json\n?? docs/evidence/production-checks-2026-11-26.json\n?? docs/evidence/production-http-2026-11-26.json\n?? docs/evidence/production-recovery-2026-11-27.json\n?? docs/evidence/qa-cou2-mobile-save-2026-11-27.cjs\n?? docs/evidence/qa-cou2-probes-2026-11-27.py\n?? tests/test_preflight.py\n?? tools/preflight.py\n",
+  "limitations": [
+    "Physical phone/native playback/upload unexecuted",
+    "Fresh install/staging unexecuted by this reviewer",
+    "GitHub enforcement/provider state not queried; workflow untracked/prepared locally",
+    "Exports and old real-model loopback are prior recorded evidence, not rerun here",
+    "Synthetic recovery is not live backup, off-device recovery or native seek testing"
+  ]
+}

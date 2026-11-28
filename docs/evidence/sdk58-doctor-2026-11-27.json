@@ -1,0 +1,8 @@
+{
+  "args": [
+    "doctor"
+  ],
+  "exitCode": 0,
+  "stdout": "Checks       20/20 passed\nFailed       0\nParse        full\n",
+  "stderr": "(node:14704) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n"
+}

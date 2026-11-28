@@ -1,0 +1,6 @@
+{
+  "worker_pid": 36312,
+  "staging_idle_before_restart": true,
+  "api_was_offline": true,
+  "phone_acceptance": false
+}

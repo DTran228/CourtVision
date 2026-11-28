@@ -1,0 +1,8 @@
+{
+  "models": {
+    "shipped": {
+      "weights_sha256": "dfe3534d51bb21024d1a400c37f0c1fbf0c8b96ea9a56a5f3cb5454813bfd641",
+      "per_class": [
+        {
+          "Class": "basketball",
+          "Images": 

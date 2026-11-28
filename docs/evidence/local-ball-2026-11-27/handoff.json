@@ -1,0 +1,59 @@
+{
+  "attachment": {
+    "id": "cbc278d7-a69e-4660-bfbd-f67145c669de",
+    "companyId": "cbc7c13b-9a9d-4047-8fc8-12654e55e2ec",
+    "issueId": "71eeca5a-ce2b-489e-b15b-582648462b06",
+    "issueCommentId": null,
+    "originatingRunId": "6c0582df-0ea5-42b4-8223-3c95c89e33d3",
+    "assetId": "8f884cde-6326-4f60-9ca4-3e2feff8e7ec",
+    "provider": "local_disk",
+    "objectKey": "cbc7c13b-9a9d-4047-8fc8-12654e55e2ec/issues/71eeca5a-ce2b-489e-b15b-582648462b06/2026/11/27/4a544c98-d154-4e8e-8c56-128ba31fcb9d-local-ball-qa-no-footage.zip",
+    "contentType": "application/zip",
+    "byteSize": 230097,
+    "sha256": "87f77d09f046528e78b3b21ca206816e425ec1dff3762490fcedbc4e3f99cddc",
+    "originalFilename": "local-ball-qa-no-footage.zip",
+    "createdByAgentId": "3f1d1294-8aee-4bc3-9a82-cb56c71904be",
+    "createdByUserId": null,
+    "createdAt": "2026-11-27T22:24:34.797Z",
+    "updatedAt": "2026-11-27T22:24:34.797Z",
+    "contentPath": "/api/attachments/cbc278d7-a69e-4660-bfbd-f67145c669de/content",
+    "openPath": "/api/attachments/cbc278d7-a69e-4660-bfbd-f67145c669de/content",
+    "downloadPath": "/api/attachments/cbc278d7-a69e-4660-bfbd-f67145c669de/content?download=1"
+  },
+  "workProduct": {
+    "id": "45168982-b56f-45e3-a2c1-ddb6fc62dfd1",
+    "companyId": "cbc7c13b-9a9d-4047-8fc8-12654e55e2ec",
+    "projectId": "a9b58a6c-262d-4304-8f60-da50a66e1991",
+    "issueId": "71eeca5a-ce2b-489e-b15b-582648462b06",
+    "executionWorkspaceId": null,
+    "runtimeServiceId": null,
+    "type": "artifact",
+    "provider": "paperclip",
+    "externalId": "cbc278d7-a69e-4660-bfbd-f67145c669de",
+    "title": "Four-case CPU ball ablation \u2014 no-footage QA evidence",
+    "url": null,
+    "status": "ready_for_review",
+    "reviewState": "needs_board_review",
+    "isPrimary": true,
+    "healthStatus": "unknown",
+    "summary": "618 genuine CPU frames; negative replacement result, exact baseline replay, both model hashes, frozen source, raw numerical logs and utility. No images/videos/weights.",
+    "metadata": {
+      "byteSize": 230097,
+      "openPath": "/api/attachments/cbc278d7-a69e-4660-bfbd-f67145c669de/content",
+      "contentPath": "/api/attachments/cbc278d7-a69e-4660-bfbd-f67145c669de/content",
+      "contentType": "application/zip",
+      "attachmentId": "cbc278d7-a69e-4660-bfbd-f67145c669de",
+      "downloadPath": "/api/attachments/cbc278d7-a69e-4660-bfbd-f67145c669de/content?download=1",
+      "originalFilename": "local-ball-qa-no-footage.zip"
+    },
+    "sourceTrust": null,
+    "createdByRunId": "6c0582df-0ea5-42b4-8223-3c95c89e33d3",
+    "createdAt": "2026-11-27T22:24:34.797Z",
+    "updatedAt": "2026-11-27T22:24:51.202Z"
+  },
+  "document": {
+    "key": "report",
+    "latestRevisionId": "f7c5455b-ec88-407b-b66a-b4442bb76121"
+  },
+  "readback_exact": true
+}

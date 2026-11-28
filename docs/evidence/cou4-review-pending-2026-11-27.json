@@ -1,0 +1,55 @@
+{
+  "issue": "COU-4",
+  "utc": "2026-11-27T07:01:58.177Z",
+  "base_commit": "ea82dbff80c3948ffcd0c0f46b615ad55c81b008",
+  "workspace": "shared dirty checkout; pre-existing owner/coordinator changes preserved",
+  "baseline": {
+    "source_sha256": "020b35178146cfa228c91b52c1753551d5c76d6d27bf4f4d8e19c3c76af51083",
+    "reproducer": "docs/evidence/qa-cou2-mobile-save-2026-11-27.cjs",
+    "reproducer_sha256": "40f20a769dec76d1d183b525de6280ff1b54dbd98d8097a0ec6511b4ef6c00ff",
+    "command": "node docs/evidence/qa-cou2-mobile-save-2026-11-27.cjs",
+    "exit_code": 0,
+    "result": {
+      "status": "reproduced",
+      "sent_outcome": "made",
+      "edit_while_save_pending": "missed",
+      "outcome_after_response": "made",
+      "dirty_after_response": false
+    }
+  },
+  "regression": {
+    "command": "node --test mobile/tests/review-screen.test.cjs",
+    "before": {
+      "exit_code": 1,
+      "passed": 1,
+      "failed": 4,
+      "output": "✖ delayed save locks all review mutations and unlocks after accepting the saved revision (9.3155ms)\n✖ delayed reload locks mutations until the loaded review is accepted (3.7937ms)\n✖ failed save preserves corrections and incomplete timestamp drafts for retry (2.1669ms)\n✖ failed reload preserves unsaved edits and enables add/remove controls again (1.7348ms)\n✔ failed initial load can be retried (1.9662ms)\nℹ tests 5\nℹ suites 0\nℹ pass 1\nℹ fail 4\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 430.4101\n\n✖ failing tests:\n\ntest at mobile\\tests\\review-screen.test.cjs:121:1\n✖ delayed save locks all review mutations and unlocks after accepting the saved revision (9.3155ms)\n  AssertionError [ERR_ASSERTION]: made enabled=false\n  \n  false !== true\n  \n      at Object.assertEditing (C:\\dev\\CourtVision\\mobile\\tests\\review-screen.test.cjs:93:14)\n      at TestContext.<anonymous> (C:\\dev\\CourtVision\\mobile\\tests\\review-screen.test.cjs:128:7)\n      at async Test.run (node:internal/test_runner/test:1208:7)\n      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: false,\n    expected: true,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n\ntest at mobile\\tests\\review-screen.test.cjs:138:1\n✖ delayed reload locks mutations until the loaded review is accepted (3.7937ms)\n  AssertionError [ERR_ASSERTION]: made enabled=false\n  \n  false !== true\n  \n      at Object.assertEditing (C:\\dev\\CourtVision\\mobile\\tests\\review-screen.test.cjs:93:14)\n      at TestContext.<anonymous> (C:\\dev\\CourtVision\\mobile\\tests\\review-screen.test.cjs:142:7)\n      at async Test.run (node:internal/test_runner/test:1208:7)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: false,\n    expected: true,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n\ntest at mobile\\tests\\review-screen.test.cjs:151:1\n✖ failed save preserves corrections and incomplete timestamp drafts for retry (2.1669ms)\n  AssertionError [ERR_ASSERTION]: made enabled=false\n  \n  false !== true\n  \n      at Object.assertEditing (C:\\dev\\CourtVision\\mobile\\tests\\review-screen.test.cjs:93:14)\n      at TestContext.<anonymous> (C:\\dev\\CourtVision\\mobile\\tests\\review-screen.test.cjs:155:7)\n      at async Test.run (node:internal/test_runner/test:1208:7)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: false,\n    expected: true,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n\ntest at mobile\\tests\\review-screen.test.cjs:177:1\n✖ failed reload preserves unsaved edits and enables add/remove controls again (1.7348ms)\n  AssertionError [ERR_ASSERTION]: made enabled=false\n  \n  false !== true\n  \n      at Object.assertEditing (C:\\dev\\CourtVision\\mobile\\tests\\review-screen.test.cjs:93:14)\n      at TestContext.<anonymous> (C:\\dev\\CourtVision\\mobile\\tests\\review-screen.test.cjs:181:7)\n      at async Test.run (node:internal/test_runner/test:1208:7)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: false,\n    expected: true,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n"
+    },
+    "after": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "output": "✔ delayed save locks all review mutations and unlocks after accepting the saved revision (36.8761ms)\n✔ delayed reload locks mutations until the loaded review is accepted (3.3034ms)\n✔ failed save preserves corrections and incomplete timestamp drafts for retry (3.2422ms)\n✔ failed reload preserves unsaved edits and enables add/remove controls again (2.1881ms)\n✔ failed initial load can be retried (1.3148ms)\nℹ tests 5\nℹ suites 0\nℹ pass 5\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 830.1971\n"
+    }
+  },
+  "typecheck": {
+    "command": "cd mobile && npm run typecheck",
+    "equivalent_executed": "node node_modules/typescript/bin/tsc --noEmit (cwd mobile)",
+    "exit_code": 0
+  },
+  "offline": {
+    "command": ".venv/Scripts/python.exe -m tools.checks",
+    "exit_code": 0,
+    "summary": "----------------------------------------------------------------------\r\nRan 96 tests in 9.427s\r\n\r\nOK\r\n"
+  },
+  "ci_command_for_coordinator": "node --test tests/review-screen.test.cjs (working-directory: mobile)",
+  "scope": "Transpiled actual ReviewScreen.tsx with simulated hooks, native view props, video and deferred API. No native rendering, phone test, deployment or paid cloud execution.",
+  "files": {
+    "mobile/screens/ReviewScreen.tsx": {
+      "sha256": "a89fe8e325f74cfa6bc5bb99fd849ff43362eb4a4eed3b9eed064edc5453af34"
+    },
+    "mobile/tests/review-screen.test.cjs": {
+      "sha256": "2219a7b45d36a52684550f97c25529963e65657df49ffd47def42d181f07b5cc"
+    }
+  }
+}

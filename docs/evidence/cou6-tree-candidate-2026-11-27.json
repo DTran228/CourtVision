@@ -1,0 +1,298 @@
+{
+  "version": "1.0.0",
+  "name": "courtvision-mobile",
+  "dependencies": {
+    "expo-dev-client": {
+      "version": "57.0.22",
+      "resolved": "https://registry.npmjs.org/expo-dev-client/-/expo-dev-client-57.0.22.tgz",
+      "overridden": false,
+      "dependencies": {
+        "expo-dev-launcher": {
+          "version": "57.0.23",
+          "resolved": "https://registry.npmjs.org/expo-dev-launcher/-/expo-dev-launcher-57.0.23.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@expo/schema-utils": {
+              "version": "57.0.3",
+              "resolved": "https://registry.npmjs.org/@expo/schema-utils/-/schema-utils-57.0.3.tgz",
+              "overridden": false
+            },
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "expo-dev-menu-interface": {
+          "version": "57.0.0",
+          "resolved": "https://registry.npmjs.org/expo-dev-menu-interface/-/expo-dev-menu-interface-57.0.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "expo-dev-menu": {
+          "version": "57.0.22",
+          "resolved": "https://registry.npmjs.org/expo-dev-menu/-/expo-dev-menu-57.0.22.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "expo-manifests": {
+          "version": "57.0.2",
+          "resolved": "https://registry.npmjs.org/expo-manifests/-/expo-manifests-57.0.2.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "expo-updates-interface": {
+          "version": "57.0.2",
+          "resolved": "https://registry.npmjs.org/expo-updates-interface/-/expo-updates-interface-57.0.2.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "expo": {
+          "version": "57.0.34"
+        }
+      }
+    },
+    "expo-image-picker": {
+      "version": "57.0.22",
+      "resolved": "https://registry.npmjs.org/expo-image-picker/-/expo-image-picker-57.0.22.tgz",
+      "overridden": false,
+      "dependencies": {
+        "expo-image-loader": {
+          "version": "57.0.1",
+          "resolved": "https://registry.npmjs.org/expo-image-loader/-/expo-image-loader-57.0.1.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "expo": {
+          "version": "57.0.34"
+        }
+      }
+    },
+    "expo-status-bar": {
+      "version": "57.0.1",
+      "resolved": "https://registry.npmjs.org/expo-status-bar/-/expo-status-bar-57.0.1.tgz",
+      "overridden": false,
+      "dependencies": {
+        "expo": {
+          "version": "57.0.34"
+        }
+      }
+    },
+    "expo-video": {
+      "version": "57.0.5",
+      "resolved": "https://registry.npmjs.org/expo-video/-/expo-video-57.0.5.tgz",
+      "overridden": false,
+      "dependencies": {
+        "expo": {
+          "version": "57.0.34"
+        }
+      }
+    },
+    "expo": {
+      "version": "57.0.34",
+      "resolved": "https://registry.npmjs.org/expo/-/expo-57.0.34.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@expo/cli": {
+          "version": "57.0.35",
+          "resolved": "https://registry.npmjs.org/@expo/cli/-/cli-57.0.35.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@expo/code-signing-certificates": {
+              "version": "0.0.6",
+              "resolved": "https://registry.npmjs.org/@expo/code-signing-certificates/-/code-signing-certificates-0.0.6.tgz",
+              "overridden": false,
+              "dependencies": {
+                "node-forge": {
+                  "version": "1.4.4"
+                }
+              }
+            },
+            "@expo/router-server": {
+              "version": "57.0.16",
+              "resolved": "https://registry.npmjs.org/@expo/router-server/-/router-server-57.0.16.tgz",
+              "overridden": false,
+              "dependencies": {
+                "expo": {
+                  "version": "57.0.34"
+                }
+              }
+            },
+            "@expo/schema-utils": {
+              "version": "57.0.3"
+            },
+            "expo": {
+              "version": "57.0.34"
+            },
+            "glob": {
+              "version": "14.0.6",
+              "resolved": "https://registry.npmjs.org/glob/-/glob-14.0.6.tgz",
+              "overridden": false,
+              "dependencies": {
+                "minimatch": {
+                  "version": "11.0.9",
+                  "resolved": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.9.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "node-forge": {
+              "version": "1.4.4",
+              "resolved": "https://registry.npmjs.org/node-forge/-/node-forge-1.4.4.tgz",
+              "overridden": false
+            }
+          }
+        },
+        "@expo/config-plugins": {
+          "version": "57.0.13",
+          "resolved": "https://registry.npmjs.org/@expo/config-plugins/-/config-plugins-57.0.13.tgz",
+          "overridden": false,
+          "dependencies": {
+            "glob": {
+              "version": "14.0.6"
+            },
+            "xcode": {
+              "version": "4.0.0",
+              "resolved": "https://registry.npmjs.org/xcode/-/xcode-4.0.0.tgz",
+              "overridden": false
+            }
+          }
+        },
+        "@expo/config": {
+          "version": "57.0.12",
+          "resolved": "https://registry.npmjs.org/@expo/config/-/config-57.0.12.tgz",
+          "overridden": false,
+          "dependencies": {
+            "glob": {
+              "version": "14.0.6"
+            }
+          }
+        },
+        "@expo/dom-webview": {
+          "version": "57.0.1",
+          "resolved": "https://registry.npmjs.org/@expo/dom-webview/-/dom-webview-57.0.1.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "@expo/fingerprint": {
+          "version": "0.20.17",
+          "resolved": "https://registry.npmjs.org/@expo/fingerprint/-/fingerprint-0.20.17.tgz",
+          "overridden": false,
+          "dependencies": {
+            "minimatch": {
+              "version": "10.2.6",
+              "resolved": "https://registry.npmjs.org/minimatch/-/minimatch-10.2.6.tgz",
+              "overridden": false
+            }
+          }
+        },
+        "@expo/log-box": {
+          "version": "57.0.5",
+          "resolved": "https://registry.npmjs.org/@expo/log-box/-/log-box-57.0.5.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "@expo/metro-config": {
+          "version": "57.0.14",
+          "resolved": "https://registry.npmjs.org/@expo/metro-config/-/metro-config-57.0.14.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            },
+            "glob": {
+              "version": "14.0.6"
+            }
+          }
+        },
+        "babel-preset-expo": {
+          "version": "57.0.17",
+          "resolved": "https://registry.npmjs.org/babel-preset-expo/-/babel-preset-expo-57.0.17.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "expo-asset": {
+          "version": "57.0.22",
+          "resolved": "https://registry.npmjs.org/expo-asset/-/expo-asset-57.0.22.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "expo-constants": {
+          "version": "57.0.25",
+          "resolved": "https://registry.npmjs.org/expo-constants/-/expo-constants-57.0.25.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "expo-file-system": {
+          "version": "57.0.7",
+          "resolved": "https://registry.npmjs.org/expo-file-system/-/expo-file-system-57.0.7.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "expo-font": {
+          "version": "57.0.4",
+          "resolved": "https://registry.npmjs.org/expo-font/-/expo-font-57.0.4.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        },
+        "expo-keep-awake": {
+          "version": "57.0.2",
+          "resolved": "https://registry.npmjs.org/expo-keep-awake/-/expo-keep-awake-57.0.2.tgz",
+          "overridden": false,
+          "dependencies": {
+            "expo": {
+              "version": "57.0.34"
+            }
+          }
+        }
+      }
+    }
+  }
+}

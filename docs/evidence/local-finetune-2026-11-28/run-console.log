@@ -1,0 +1,43 @@
+WARNING user config directory 'C:\dev\CourtVision\data\local-finetune-2026-11-28\runtime\Ultralytics' is not writable, using 'C:\dev\CourtVision\Ultralytics'. Set YOLO_CONFIG_DIR to override.
+Creating new Ultralytics Settings v0.0.8 file  
+View Ultralytics Settings with 'yolo settings' or at 'C:\dev\CourtVision\Ultralytics\settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+Ultralytics 8.4.164  Python-3.12.14 torch-2.15.0+cpu CPU (AMD Ryzen 5 5625U with Radeon Graphics)
+Matplotlib created a temporary cache directory at C:\Users\DUCTRA~1\AppData\Local\Temp\paperclip-run-cou-16-f37d9886-cf8-N0hSNd\matplotlib-bk8w_24m because there was an issue with resolving the home directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+[KDownloading https://ultralytics.com/assets/Arial.ttf to 'C:\dev\CourtVision\Ultralytics\Arial.ttf': 100% ━━━━━━━━━━━━ 755.1KB 8.2MB/s 0.1s
+[34m[1mval: [0mFast image access  (ping: 0.00.0 ms, read: 222.938.8 MB/s, size: 157.9 KB)
+
+[K[34m[1mval: [0mScanning C:\dev\CourtVision\data\local-finetune-2026-11-28\original\validation\labels... 32 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 32/32 1.0Kit/s 0.0s
+[34m[1mval: [0mNew cache created: C:\dev\CourtVision\data\local-finetune-2026-11-28\original\validation\labels.cache
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 6% ╸─────────── 1/16 1.5s/it 0.5s<23.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 12% ━─────────── 2/16 1.7it/s 0.7s<8.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 3/16 2.4it/s 1.0s<5.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 25% ━━━───────── 4/16 2.6it/s 1.3s<4.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 5/16 2.7it/s 1.6s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 37% ━━━━──────── 6/16 3.0it/s 1.9s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 43% ━━━━━─────── 7/16 3.0it/s 2.2s<3.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 8/16 3.1it/s 2.5s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 56% ━━━━━━╸───── 9/16 3.3it/s 2.8s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 62% ━━━━━━━───── 10/16 3.6it/s 3.0s<1.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 11/16 3.7it/s 3.3s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 12/16 4.0it/s 3.5s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 13/16 4.1it/s 3.7s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 87% ━━━━━━━━━━── 14/16 4.2it/s 3.9s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 93% ━━━━━━━━━━━─ 15/16 4.3it/s 4.2s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 16/16 3.6it/s 4.4s
+                   all         32         53      0.848      0.852      0.843      0.534
+            basketball         25         25      0.725       0.74      0.721      0.394
+                  hoop         28         28      0.971      0.964      0.965      0.675
+Speed: 13.4ms preprocess, 107.5ms inference, 0.0ms loss, 2.0ms postprocess per image
+Traceback (most recent call last):
+  File "C:\dev\CourtVision\data\local-finetune-2026-11-28\experiment.py", line 246, in <module>
+    {'prepare':prepare,'run':run,'_fit':fit}[sys.argv[1]]()
+  File "C:\dev\CourtVision\data\local-finetune-2026-11-28\experiment.py", line 235, in run
+    result = subprocess.run([sys.executable,str(Path(__file__).resolve()),'_fit'],
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Duc Tran\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\dev\\CourtVision\\data\\production-clean-venv-2026-11-27\\Scripts\\python.exe', 'C:\\dev\\CourtVision\\data\\local-finetune-2026-11-28\\experiment.py', '_fit']' returned non-zero exit status 1.

@@ -46,6 +46,7 @@ class Worker:
     def __init__(self, store, analyze=analyze_video, remote=None):
         self.store, self.analyze, self.remote = store, analyze, remote
         self.detector_cache = {}
+        self.loaded_code_sha256 = code_hash()
 
     def detector(self, weights, settings, device):
         key = (sha256(weights), settings.confidence, settings.image_size, device)
@@ -63,7 +64,9 @@ class Worker:
         output = attempt_path(self.store.root, ident, job["attempt"])
         source = video_path(self.store.root, job["video_id"])
         try:
-            if job["code_sha256"] != code_hash():
+            if code_hash() != self.loaded_code_sha256:
+                raise ValueError("Pipeline changed since this worker started; restart worker and submit a new job")
+            if job["code_sha256"] != self.loaded_code_sha256:
                 raise ValueError("Pipeline changed since submission; submit a new job")
             if sha256(source) != job["source_sha256"]:
                 raise ValueError("Video hash changed after upload")

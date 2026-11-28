@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "run_id": "2fee0b83-83a3-4873-998e-0ad841bce1cc",
+  "video_sha256": "fb0c1cf8205b30334d7b726e6e0776a373015ed7db8c438e22034de88d5d9f89",
+  "model_sha256": "dfe3534d51bb21024d1a400c37f0c1fbf0c8b96ea9a56a5f3cb5454813bfd641",
+  "code_sha256": "1b851ba92c3a823afcdb7e97148e4cb6c45fef24de7b605b4e2bddcc0e311a4e",
+  "config_sha256": "4c7820ed6e660f485749e72b558fcd69aaded59b09f88963e6bce685bfede86a",
+  "settings": {
+    "confidence": 0.25,
+    "image_size": 704,
+    "tracker": "candidate",
+    "recovery": false
+  },
+  "device": "cpu",
+  "timebase": {
+    "fps": 30.0,
+    "width": 1024,
+    "height": 576,
+    "frames": 178,
+    "duration_seconds": 5.933333333333334,
+    "source_start_seconds": 0.0,
+    "constant_frame_rate": true,
+    "zero_start": true,
+    "mapping": "decoded presentation timestamps; no transforms"
+  },
+  "events": [
+    {
+      "id": "1",
+      "scene_id": 0,
+      "start_seconds": 4.5,
+      "contact_seconds": 4.566666666666666,
+      "end_seconds": 4.666666666666667,
+      "outcome": "missed",
+      "automatic_estimate": true,
+      "reason": "Observed upward rebound after approaching the rim proxy.",
+      "uncertainty_reason": null,
+      "evidence": [
+        {
+          "frame": 135,
+          "timestamp_seconds": 4.5,
+          "track_id": 7,
+          "ball_center": [
+            758.905,
+            99.18
+          ],
+          "hoop_bbox": [
+            729.14,
+            121.66,
+            806.9,
+            210.03
+          ],
+          "source": "color_motion",
+          "x": -0.11721965020576144,
+          "y": -0.2890946502057612,
+          "status": "observed",
+          "reference": "detections.jsonl#135"
+        },
+        {
+          "frame": 137,
+          "timestamp_seconds": 4.566666666666666,
+          "track_id": 7,
+          "ball_center": [
+            785.505,
+            128.79500000000002
+          ],
+          "hoop_bbox": [
+            729.54,
+            117.11,
+            808.26,
+            208.53
+          ],
+          "source": "color_motion",
+          "x": 0.21093750000000017,
+          "y": 0.14843750000000017,
+          "status": "observed",
+          "reference": "detections.jsonl#137"
+        },
+        {
+          "frame": 135,
+          "timestamp_seconds": 4.5,
+          "track_id": 7,
+          "ball_center": [
+            758.905,
+            99.18
+          ],
+          "hoop_bbox": [
+            729.14,
+            121.66,
+            806.9,
+            210.03
+          ],
+          "source": "color_motion",
+          "x": -0.11721965020576144,
+          "y": -0.2890946502057612,
+          "status": "observed",
+          "reference": "detections.jsonl#135"
+        },
+        {
+          "frame": 137,
+          "timestamp_seconds": 4.566666666666666,
+          "track_id": 7,
+          "ball_center": [
+            785.505,
+            128.79500000000002
+          ],
+          "hoop_bbox": [
+            729.54,
+            117.11,
+            808.26,
+            208.53
+          ],
+          "source": "color_motion",
+          "x": 0.21093750000000017,
+          "y": 0.14843750000000017,
+          "status": "observed",
+          "reference": "detections.jsonl#137"
+        },
+        {
+          "frame": 140,
+          "timestamp_seconds": 4.666666666666667,
+          "track_id": 7,
+          "ball_center": [
+            762.435,
+            100.535
+          ],
+          "hoop_bbox": [
+            728.74,
+            118.27,
+            804.41,
+            205.99
+          ],
+          "source": "color_motion",
+          "x": -0.054711246200609256,
+          "y": -0.23437293511299073,
+          "status": "observed",
+          "reference": "detections.jsonl#140"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "candidates": 1,
+    "makes": 0,
+    "misses": 1,
+    "unknown": 0,
+    "review_complete": false,
+    "fg_percent": null
+  },
+  "timings": {
+    "media_validation_seconds": 0.1733407999854535,
+    "model_initialization_seconds": 0.01053869997849688,
+    "decode_seconds": 0.3184699995908886,
+    "inference_seconds": 0.0004971000016666949,
+    "tracking_classification_seconds": 0.17562429973622784,
+    "artifact_write_seconds": 0.011110400082543492,
+    "encode_seconds": null,
+    "pipeline_seconds": 0.6964524000068195
+  },
+  "scene_analysis": {
+    "method": "thumbnail_color_change_v1",
+    "status": "experimental",
+    "scene_count": 1,
+    "boundaries": [],
+    "note": "Heuristic hard cuts only; not complete segmentation, camera stabilization or replay deduplication."
+  }
+}

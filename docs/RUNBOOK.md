@@ -1,11 +1,12 @@
 # Run CourtVision locally
 
 All PowerShell commands below start at `C:\dev\CourtVision` unless noted.
-Use Python 3.12 and Node.js with the existing Expo SDK 57 project.
+Use Python 3.12 and Node.js 24.15 with the Expo SDK 58 project.
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r backend/requirements-dev.txt -r cv/requirements.txt
+.\.venv\Scripts\python.exe -m pip install torch==2.15.0+cpu torchvision==0.29.2+cpu --index-url https://download.pytorch.org/whl/cpu
+.\.venv\Scripts\python.exe -m pip install -c constraints-local.txt -r backend/requirements-dev.txt -r cv/requirements.txt
 .\.venv\Scripts\python.exe cv/src/download_model.py
 cd mobile
 npm ci
@@ -42,6 +43,11 @@ npm run typecheck
 npm start
 ```
 
+For Expo Go on iPhone, sign into the same Expo account in CLI and Expo Go.
+From mobile/, check with `npx expo whoami` and use `npx expo login` if needed;
+sign in through the Expo Go account icon, then scan the project QR. See the
+[iPhone walkthrough](PHONE_ACCEPTANCE.md).
+
 Connect iPhone/Expo Go to the same trusted LAN. Enter the computer's IPv4 URL,
 e.g. `http://192.168.1.10:8000`, on Home and tap Connect. `localhost` on the phone
 is the phone. Allow the backend port through your local firewall if needed.
@@ -56,16 +62,18 @@ and enter it in the app. Modal credentials never belong in the app.
 1. Home → Get started → choose a short video → Upload and analyze on computer.
 2. Watch queued/running stage and actual processed/total frames. Navigate Home
    and reopen recent jobs to resume after app/API restart.
-3. Review results → play original clip → tap a candidate to seek one second before
-   contact. Outcomes are automatic estimates. Watch the entire clip for misses.
-4. Correct made/missed/unknown, edit time, add an attempt at the player position
-   (or typed seconds), remove false positives. Save review. Reload checks persistence.
-5. Confirm All attempts reviewed only after inspecting the clip. FG% appears only
-   with completeness and no unknown outcomes. Home shows recent reviewed sessions
-   and compares their percentages/counts. Automatic output remains unchanged.
+3. View analysis → read the automatic report and optionally play detected moments.
+   No review/save is required to open results. The current model explicitly
+   withholds final game statistics; it is not accuracy-qualified for moving cameras.
+4. Optional corrections opens the previous editor. Save/reload remains available
+   for development and personal annotations; it does not validate the AI model.
+   Reviewed shot success is not official game FG% because shot types are not classified.
+5. See [AUTOMATIC_ANALYSIS.md](AUTOMATIC_ANALYSIS.md) for actual evidence and the
+   development dataset/model work required before reliable upload-only statistics.
 
-Source support: one visible hoop, mostly stationary camera, one active shot at a
-time, <=120 seconds, <=250 MiB, <=1080p, validated CFR and zero video start.
+Input limits: <=120 seconds, <=250 MiB, <=1080p, validated CFR and zero video start.
+The earlier algorithm targeted one visible hoop and a mostly stationary camera;
+moving-camera game accuracy, replay removal and full-match support remain unqualified.
 The original threemade/threemiss files are VFR and deliberately rejected by the
 product. Export a CFR copy before upload; preserve the original and treat any
 transformed file as a different hash requiring its own timestamp-aware labels.

@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from fastapi.testclient import TestClient
 
@@ -60,6 +60,8 @@ class ProductTests(unittest.TestCase):
         s = self.client.get(f"/sessions/{job['id']}").json()
         self.assertEqual(s["automatic"]["summary"]["makes"], 1)
         self.assertIsNone(s["review_summary"]["fg_percent"])
+        self.assertIsNone(s["automatic_analysis"]["final_statistics"])
+        self.assertFalse(s["automatic_analysis"]["requires_user_review"])
         events = [{"id": "manual-1", "contact_seconds": .5, "outcome": "missed"},
                   {**s["review"]["events"][0], "outcome": "missed"}]
         body = {"expected_revision": 0, "events": events, "complete": True}
@@ -67,6 +69,8 @@ class ProductTests(unittest.TestCase):
         self.assertEqual(saved.status_code, 200, saved.text)
         self.assertEqual(saved.json()["review_summary"]["fg_percent"], 0)
         self.assertEqual(saved.json()["review_summary"]["candidates"], 2)
+        self.assertIsNone(saved.json()["automatic_analysis"]["final_statistics"],
+                          "Manual completeness must not qualify automatic game statistics")
         self.assertEqual(self.client.patch(f"/sessions/{job['id']}/review", json=body).status_code, 409)
         fresh = Store(self.data)
         reloaded = get_session(fresh, job["id"])
@@ -79,6 +83,7 @@ class ProductTests(unittest.TestCase):
         self.assertEqual(media.status_code, 206)
         self.assertEqual(media.content, self.video.read_bytes()[:32])
         self.assertEqual(len(self.client.get("/sessions").json()), 1)
+        self.assertEqual(self.client.get("/sessions").json()[0]["automatic_analysis"]["status"], "not_qualified")
 
     def test_idempotency_queue_bound_and_atomic_claim(self):
         video = self.upload()
@@ -167,6 +172,59 @@ class ProductTests(unittest.TestCase):
         self.worker().tick()
         self.assertEqual(self.store.get(job["id"])["status"], "failed")
         self.assertEqual(self.client.get(f"/sessions/{job['id']}").status_code, 404)
+
+    def test_worker_rejects_new_source_job_until_restarted_before_inference(self):
+        worker = self.worker()
+        worker.analyze = Mock(side_effect=AssertionError("Stale worker must not run inference"))
+        edited_hash = "a"*64
+        with patch("backend.app.jobs.code_hash", return_value=edited_hash), patch("backend.app.worker.code_hash", return_value=edited_hash):
+            job = self.job()
+            worker.tick()
+        worker.analyze.assert_not_called()
+        failed = self.store.get(job["id"])
+        self.assertEqual(failed["status"], "failed")
+        self.assertIn("restart", failed["error"]["message"].lower())
+
+    def test_non_ascii_bearer_is_unauthorized(self):
+        with patch.dict(os.environ, {"COURTVISION_ACCESS_TOKEN": "test-token"}):
+            with TestClient(create_app(self.data), raise_server_exceptions=False) as client:
+                response = client.get("/sessions", headers={"Authorization": b"Bearer \xff"})
+                self.assertEqual(response.status_code, 401, response.text)
+                self.assertEqual(response.json()["detail"], "Backend access token required")
+                self.assertEqual(client.get("/sessions", headers={"Authorization": "Bearer test-token"}).status_code, 200)
+
+    def test_huge_review_timestamp_rejected_without_mutation(self):
+        job = self.job()
+        self.worker().tick()
+        url = f"/sessions/{job['id']}"
+        before = self.client.get(url).json()
+        with TestClient(create_app(self.data), raise_server_exceptions=False) as client:
+            response = client.patch(url + "/review", json={"expected_revision": 0, "events": [
+                {"id": "huge", "contact_seconds": 10**400, "outcome": "made"}], "complete": True})
+        self.assertEqual(self.client.get(url).json(), before)
+        with self.store.connect() as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM reviews").fetchone()[0], 0)
+        self.assertEqual(response.status_code, 422, response.text)
+
+    def test_missing_media_is_controlled_and_authenticated_range_still_works(self):
+        job = self.job()
+        self.worker().tick()
+        url = f"/sessions/{job['id']}"
+        before = self.client.get(url).json()
+        with patch.dict(os.environ, {"COURTVISION_ACCESS_TOKEN": "test-token"}):
+            with TestClient(create_app(self.data), raise_server_exceptions=False) as client:
+                headers = {"Authorization": "Bearer test-token", "Range": "bytes=0-31"}
+                response = client.get(url + "/media", headers=headers)
+                self.assertEqual(response.status_code, 206)
+                self.assertEqual(response.content, self.video.read_bytes()[:32])
+                self.assertEqual(response.headers["content-range"], f"bytes 0-31/{self.video.stat().st_size}")
+                video_path(self.data, job["video_id"]).unlink()
+                self.assertEqual(client.get(url + "/media").status_code, 401)
+                response = client.get(url + "/media", headers=headers)
+        self.assertEqual(self.client.get(url).json(), before)
+        self.assertEqual(response.status_code, 404, response.text)
+        self.assertIn("Original video is missing", response.json()["detail"])
+        self.assertIn("upload", response.json()["detail"].lower())
 
     def test_unknown_review_never_has_definitive_percentage(self):
         job = self.job()

@@ -1,0 +1,115 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "data/local-finetune-2026-11-28/experiment_v2.py",
+      "bytes": 12503,
+      "sha256": "3719302c94e8a58885a9c60390e12315afed8fa79379b686eda18e1993b362e5"
+    },
+    {
+      "path": "data/local-finetune-2026-11-28/v2/init.pt",
+      "bytes": 12225502,
+      "sha256": "52d46efe42c9675071211a24ef7034f319ffad39e5538084919bb97ef5ddc508"
+    },
+    {
+      "path": "data/local-finetune-2026-11-28/v2/matplotlib/fontlist-v3.11.0.json",
+      "bytes": 140845,
+      "sha256": "b9b5f9a354140eb9d50e017dab89536c7471cef5177f8043b243732e4f4907cb"
+    },
+    {
+      "path": "data/local-finetune-2026-11-28/v2/runtime/Ultralytics/Arial.ttf",
+      "bytes": 773236,
+      "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9"
+    },
+    {
+      "path": "data/local-finetune-2026-11-28/v2/runtime/Ultralytics/settings.json",
+      "bytes": 606,
+      "sha256": "7d5e0ac4894c7a973327208ae212ed40382f47867f1706786e51723964c7b6f8"
+    },
+    {
+      "path": "data/local-finetune-2026-11-28/v2/training/args.yaml",
+      "bytes": 1908,
+      "sha256": "105a3ca13a613cc2080fb112331931c3c7153c86babb740ab5767c36a6c607c0"
+    },
+    {
+      "path": "data/local-finetune-2026-11-28/v2/verify_artifacts.py",
+      "bytes": 3986,
+      "sha256": "892fe0976c5043d8147df72bfeda00b9b8bde3091a0af9831953cc97d4b8cd4b"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/actual-trainer-initialization.json",
+      "bytes": 558,
+      "sha256": "88386dfc3a684a0d659e6b383a0978289a4c7ce5139fd7cc8b12ac30c298ae26"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/before.json",
+      "bytes": 129842,
+      "sha256": "d5efc6f90148f98f4760e4e6b9f33818a30825225ffcbe1a0c9aabb94015fc54"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/checks.json",
+      "bytes": 642,
+      "sha256": "211b810e95b38c3677f350f543eb4827b77923ad96a3cc27bc4e871af49a60ac"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/environment.json",
+      "bytes": 811,
+      "sha256": "c519a601faa1ead31d31b5417c7ee0152120e65581379c6bbb34ed96db968cb7"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/experiment_v2.py",
+      "bytes": 12503,
+      "sha256": "3719302c94e8a58885a9c60390e12315afed8fa79379b686eda18e1993b362e5"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/failure.json",
+      "bytes": 357,
+      "sha256": "60c805671c2dfc3ec75f4f3ff6c0d374c5e0c6bf7879e06b15eb3176ffba04b9"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/initialization.json",
+      "bytes": 1173,
+      "sha256": "38bf1f6394b4dbd9a4821ad1d0011aec949f14a3806f2ce0ac634b855aa9a10d"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/paperclip-document-receipt.json",
+      "bytes": 91,
+      "sha256": "82135e75bc7001b3780016ad30dffc92c719a8f4b81b7f20a12184f28b4d1a71"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/recipe.json",
+      "bytes": 2094,
+      "sha256": "4bbf27c28367bc9145f4b36a7b2b4fe5438fecb3390e54fe024ab1f11d368f3f"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/report.md",
+      "bytes": 9378,
+      "sha256": "5dee9aaf164a72ec1a2ac8742578278152269e3f3d743abff1171297fd75d2fe"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/result.json",
+      "bytes": 2101,
+      "sha256": "c69a885ba9267dc2e88057f28fc7cd22c806ade422baff7ecf0e98f9c0f12585"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/run-console.log",
+      "bytes": 4473,
+      "sha256": "897bbbbe7402d6450736efd65449e8e6433ea5d777b77d47538c5b3621ef3a8e"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/shipped.json",
+      "bytes": 6157,
+      "sha256": "9de47eee6562eb329013d25413253bdb181fbf04a6eb0dec9e915cd18a416003"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/training-console.log",
+      "bytes": 22268,
+      "sha256": "4f60c96bc36becb424d79a5b3a7e35a3194c4ca0c5f5ff966e8b3b6b62a4fc25"
+    },
+    {
+      "path": "docs/evidence/local-finetune-2026-11-28/v2/verify_artifacts.py",
+      "bytes": 3986,
+      "sha256": "892fe0976c5043d8147df72bfeda00b9b8bde3091a0af9831953cc97d4b8cd4b"
+    }
+  ]
+}

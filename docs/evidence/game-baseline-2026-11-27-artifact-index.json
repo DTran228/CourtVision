@@ -1,0 +1,478 @@
+{
+  "files": {
+    "docs/evidence/game-baseline-2026-11-27/00-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27/01-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27/02-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27/03-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27/04-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27/05-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27/06-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27/07-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27/08-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27/09-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27/10-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27/11-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27/progress.json": {
+      "bytes": 46908,
+      "sha256": "689ad0b44390c8b1ed64564e31e83bb2f137ad6b296da1cf5d40f7db850e2e45"
+    },
+    "docs/evidence/game-baseline-2026-11-27/report.json": {
+      "bytes": 47014,
+      "sha256": "22947416da107a98d330a302bb6b3354f5d1e4f73523b5399cea04eaacdb466f"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/00-2p0_v108_000437_x264/detections.jsonl": {
+      "bytes": 15755,
+      "sha256": "700e8c9f89ebbdc788e7c0415c2526537b502095663ef221dfd20ff6f1e1d4a4"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/00-2p0_v108_000437_x264/manifest.json": {
+      "bytes": 659,
+      "sha256": "030ea07dbafdc5082f341faca7c96b37b0ba0790679045bd596eade4ea449f6e"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/00-2p0_v108_000437_x264/media.json": {
+      "bytes": 3866,
+      "sha256": "7d863c56f9c9af18695b12d3ebe22e5c998a2dc14990c58bb0a487929be47b57"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/00-2p0_v108_000437_x264/result.json": {
+      "bytes": 1718,
+      "sha256": "cb260ccc06ed0dd7d69c035ce576dc0a13b414a2cadd1c1394ccbba272522b2a"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/00-2p0_v108_000437_x264/scenes.jsonl": {
+      "bytes": 24587,
+      "sha256": "125aa8478298d7e8105d81e4b759338d4cdb47f3d706fdee700282799b16ddbc"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/00-2p0_v108_000437_x264/states.jsonl": {
+      "bytes": 11056,
+      "sha256": "d0c10b0a3564c3daa1eec5c0bdd504fde34db766f8a0bb19c5e95ae510abe782"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/00-2p0_v108_000437_x264/tracks.jsonl": {
+      "bytes": 25285,
+      "sha256": "be7839147064ea8a2718db45cfb3b1ab21ab219baac81a57a70bf29c1f668f08"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/00-console.log": {
+      "bytes": 481,
+      "sha256": "ca421df030ffd169a74a1cd047f64aba5d140ff156e82d11b5790c76af4b8b2a"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/01-2p0_v111_000349_x264/detections.jsonl": {
+      "bytes": 28709,
+      "sha256": "5d71093bda1aa9d4594d66d9d1d96bf91289e881cd8ed5cf471f84d9fbfc6bac"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/01-2p0_v111_000349_x264/manifest.json": {
+      "bytes": 659,
+      "sha256": "86082afef32ca4a5a23299d701de8c303136c66d41d86fe5206c0b647bab06c0"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/01-2p0_v111_000349_x264/media.json": {
+      "bytes": 4700,
+      "sha256": "1ae8e85265463c2df8698c7537a62935124f024729e9b20195006727336bcedc"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/01-2p0_v111_000349_x264/result.json": {
+      "bytes": 1717,
+      "sha256": "1dfe823a832d7309d22ab0dd7befa21471839051e8cefc7a7b20f860c5bd4af7"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/01-2p0_v111_000349_x264/scenes.jsonl": {
+      "bytes": 30346,
+      "sha256": "480644dc04eb4a89835c28a694198325aad4bad8ff87ee2b72efc78d4c6f7197"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/01-2p0_v111_000349_x264/states.jsonl": {
+      "bytes": 13659,
+      "sha256": "1f29abe38fc33d3480fc87eecc195838a36a46f350427fb20fdb8e769fea18b6"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/01-2p0_v111_000349_x264/tracks.jsonl": {
+      "bytes": 31592,
+      "sha256": "6cac67cf17155d9ab63ee8e282b360d6ce69f00124185e7eeafb112d83b75e2a"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/01-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/02-2p1_v108_000340_x264/detections.jsonl": {
+      "bytes": 16340,
+      "sha256": "dc5f9ce62cfa132d956fe06964d000223571e91a554fd0ce3ac0f8b3d896710d"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/02-2p1_v108_000340_x264/manifest.json": {
+      "bytes": 659,
+      "sha256": "5e553b3bda7ab481a7b3380fd4ab2c054010d304a8d57ad3a4fb95e6857c94b3"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/02-2p1_v108_000340_x264/media.json": {
+      "bytes": 3866,
+      "sha256": "7d863c56f9c9af18695b12d3ebe22e5c998a2dc14990c58bb0a487929be47b57"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/02-2p1_v108_000340_x264/result.json": {
+      "bytes": 1718,
+      "sha256": "f54a354b19374675d85202f1cad5ad5c0fe3850dd346ab89b204f3a45271bf21"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/02-2p1_v108_000340_x264/scenes.jsonl": {
+      "bytes": 24595,
+      "sha256": "a28e839c0d7e9dadcdec3a2d2151185ed78dc4476e638c041a5c6b886ce934c4"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/02-2p1_v108_000340_x264/states.jsonl": {
+      "bytes": 11056,
+      "sha256": "d0c10b0a3564c3daa1eec5c0bdd504fde34db766f8a0bb19c5e95ae510abe782"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/02-2p1_v108_000340_x264/tracks.jsonl": {
+      "bytes": 25738,
+      "sha256": "d3044e9cd6816e2997d6ca48ebca4b10c2fd292542e265a6fab5a93eaa1e4e23"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/02-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/03-2p1_v111_000459_x264/detections.jsonl": {
+      "bytes": 34104,
+      "sha256": "c713b49e286b48c7a572788e4823f1a9c7c29033e09fd2613d8af4154bf464ac"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/03-2p1_v111_000459_x264/manifest.json": {
+      "bytes": 659,
+      "sha256": "acfb8c2ea7b38a4dc87e2ca198130a139e4790b0e938be05a93b866241275181"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/03-2p1_v111_000459_x264/media.json": {
+      "bytes": 4700,
+      "sha256": "1ae8e85265463c2df8698c7537a62935124f024729e9b20195006727336bcedc"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/03-2p1_v111_000459_x264/result.json": {
+      "bytes": 1716,
+      "sha256": "2cfc17e548a80bacce878a7d6f120416094bad8602b674d7cfb1d235243d45fb"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/03-2p1_v111_000459_x264/scenes.jsonl": {
+      "bytes": 30349,
+      "sha256": "2ed6e3cd3415af4dd89631b6375f2281622f2b5eb3cd1f13182bcee5e19a1cfc"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/03-2p1_v111_000459_x264/states.jsonl": {
+      "bytes": 13659,
+      "sha256": "1f29abe38fc33d3480fc87eecc195838a36a46f350427fb20fdb8e769fea18b6"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/03-2p1_v111_000459_x264/tracks.jsonl": {
+      "bytes": 33807,
+      "sha256": "94591e781609bb675c6d5322454e17011925d8a5f0c8a6c30527322497e6c4f5"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/03-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/04-3p0_v108_000322_x264/detections.jsonl": {
+      "bytes": 15580,
+      "sha256": "584afadf09ea4b5127b4f14dda27317c3ecd1de6d4164cf8d480e21e679e35d6"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/04-3p0_v108_000322_x264/manifest.json": {
+      "bytes": 659,
+      "sha256": "981eb88511e8b6e8c2e0d93cb9028b12649949612049fef3b33ab49b6de3eb9c"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/04-3p0_v108_000322_x264/media.json": {
+      "bytes": 3866,
+      "sha256": "7d863c56f9c9af18695b12d3ebe22e5c998a2dc14990c58bb0a487929be47b57"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/04-3p0_v108_000322_x264/result.json": {
+      "bytes": 1719,
+      "sha256": "f62203750a9580d0a1fd5a1a685623ee12dc68ea0c03aeb7d24682aaada5cbda"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/04-3p0_v108_000322_x264/scenes.jsonl": {
+      "bytes": 24581,
+      "sha256": "89ad8425a3448f0675b41b89f15617f3541bb95dad043b31cde27b23a934a34c"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/04-3p0_v108_000322_x264/states.jsonl": {
+      "bytes": 11056,
+      "sha256": "d0c10b0a3564c3daa1eec5c0bdd504fde34db766f8a0bb19c5e95ae510abe782"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/04-3p0_v108_000322_x264/tracks.jsonl": {
+      "bytes": 24590,
+      "sha256": "f7b693013dae83afe63c671c329f7af94b6eac8382c9ed3d9a7b59dca52e4a6e"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/04-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/05-3p0_v111_000251_x264/detections.jsonl": {
+      "bytes": 31336,
+      "sha256": "ea54f2a37704c800cd50b18529cde47ad68f46efea4afc1a892188fa943d4185"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/05-3p0_v111_000251_x264/manifest.json": {
+      "bytes": 659,
+      "sha256": "2ff3e843f7aeb8f3269ffb12abbc48b012a2f50be9178381499d34bc7615d96a"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/05-3p0_v111_000251_x264/media.json": {
+      "bytes": 4700,
+      "sha256": "1ae8e85265463c2df8698c7537a62935124f024729e9b20195006727336bcedc"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/05-3p0_v111_000251_x264/result.json": {
+      "bytes": 1718,
+      "sha256": "8e87d1aa0204bea7e6d66532f531bf1be91e670fe4329561bb3e8e41ef364506"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/05-3p0_v111_000251_x264/scenes.jsonl": {
+      "bytes": 30342,
+      "sha256": "16c72bc2f08980e472e9339f0d60b29c982d40e25b5fcf54e06f18ee0f4eacbf"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/05-3p0_v111_000251_x264/states.jsonl": {
+      "bytes": 13659,
+      "sha256": "1f29abe38fc33d3480fc87eecc195838a36a46f350427fb20fdb8e769fea18b6"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/05-3p0_v111_000251_x264/tracks.jsonl": {
+      "bytes": 32454,
+      "sha256": "dfa807a3dcbef4ececac0931f7d2588430c99a280a03594188b21bf464e3c270"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/05-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/06-3p1_v108_001141_x264/detections.jsonl": {
+      "bytes": 17759,
+      "sha256": "ae63c26c7ba8c1fc765989cc4dad37659272e1ee1f968735cda71de3a09eeae9"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/06-3p1_v108_001141_x264/manifest.json": {
+      "bytes": 659,
+      "sha256": "0803e9346e96a64c2a987f2f20eab9539f7cd357f567822f9e625dfaf289fa02"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/06-3p1_v108_001141_x264/media.json": {
+      "bytes": 3866,
+      "sha256": "7d863c56f9c9af18695b12d3ebe22e5c998a2dc14990c58bb0a487929be47b57"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/06-3p1_v108_001141_x264/result.json": {
+      "bytes": 1721,
+      "sha256": "e8e1f2802e3c0520c3dc2c230bf3743717503ff949bf0d2aad09b762a61cab1f"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/06-3p1_v108_001141_x264/scenes.jsonl": {
+      "bytes": 24597,
+      "sha256": "da7d8141f99b5435046c92a0c03fe5db3d2c5d38e305e4b865588441403720d5"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/06-3p1_v108_001141_x264/states.jsonl": {
+      "bytes": 11056,
+      "sha256": "d0c10b0a3564c3daa1eec5c0bdd504fde34db766f8a0bb19c5e95ae510abe782"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/06-3p1_v108_001141_x264/tracks.jsonl": {
+      "bytes": 25028,
+      "sha256": "b38e9916482e42ba0cb7f484eb276232d7246e4c7a0a41b0c16a6a7a549dea0a"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/06-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/07-3p1_v111_000323_x264/detections.jsonl": {
+      "bytes": 31269,
+      "sha256": "6b63bd9548e826204ab351bf669f0d9575546da4cda74c5c8b11cf61e80c496d"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/07-3p1_v111_000323_x264/manifest.json": {
+      "bytes": 659,
+      "sha256": "2ffc20161da5f2a6ea025520f8cb82f71dda1e1b4ff25bbb95535a6332077866"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/07-3p1_v111_000323_x264/media.json": {
+      "bytes": 4700,
+      "sha256": "1ae8e85265463c2df8698c7537a62935124f024729e9b20195006727336bcedc"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/07-3p1_v111_000323_x264/result.json": {
+      "bytes": 1719,
+      "sha256": "a10488de8a18c9a87e0e01f60ac933ae343319cf1e2fac6282560d250c8e8839"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/07-3p1_v111_000323_x264/scenes.jsonl": {
+      "bytes": 30346,
+      "sha256": "79b991688abef6608de1a90010a12856de21d8eda9f91114fab5d7b3b7b016c5"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/07-3p1_v111_000323_x264/states.jsonl": {
+      "bytes": 13659,
+      "sha256": "1f29abe38fc33d3480fc87eecc195838a36a46f350427fb20fdb8e769fea18b6"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/07-3p1_v111_000323_x264/tracks.jsonl": {
+      "bytes": 31965,
+      "sha256": "49366320276b542b7d56b4fc36023790b2eebaa2e0feb7deb968fb46b2d99e83"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/07-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/08-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/08-ft0_v108_002649_x264/detections.jsonl": {
+      "bytes": 28898,
+      "sha256": "ab06250a576dffb038354db67321bf28f7405b8da46895d3b207d89210e29ef2"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/08-ft0_v108_002649_x264/manifest.json": {
+      "bytes": 659,
+      "sha256": "2b9fa0a4d5f78f013b6566d95241dc1dd0f98e0ac988e080e7b7c00195728244"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/08-ft0_v108_002649_x264/media.json": {
+      "bytes": 3866,
+      "sha256": "7d863c56f9c9af18695b12d3ebe22e5c998a2dc14990c58bb0a487929be47b57"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/08-ft0_v108_002649_x264/result.json": {
+      "bytes": 3202,
+      "sha256": "89821759e869ab2a7f03937b2fdc56a38c9556f95bbd8a5ef8687d5a1ca4963f"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/08-ft0_v108_002649_x264/scenes.jsonl": {
+      "bytes": 24596,
+      "sha256": "468e7c78691957f1bce81dd164216ae9ca214450a77ef2ff45507f43cbbe0b09"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/08-ft0_v108_002649_x264/states.jsonl": {
+      "bytes": 11113,
+      "sha256": "76ce84c0f21e294a6fd240876d5fae68ef99952b97f82ca0364cfcecd5ef9816"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/08-ft0_v108_002649_x264/tracks.jsonl": {
+      "bytes": 29185,
+      "sha256": "5abdfa8ab2919f0e5bedd676092b3f7b2008fbb1b753c9b630e24768f255c9e6"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/09-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/09-ft0_v111_001758_x264/detections.jsonl": {
+      "bytes": 16498,
+      "sha256": "cbc8d2f8267f636767044701be044590bec4822aa6c2c6a5fc19ac882d06a6c9"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/09-ft0_v111_001758_x264/manifest.json": {
+      "bytes": 659,
+      "sha256": "035f5646e5ad263420782286250c5e5de18f0cdf72ce502585715563b8a0635c"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/09-ft0_v111_001758_x264/media.json": {
+      "bytes": 4700,
+      "sha256": "1ae8e85265463c2df8698c7537a62935124f024729e9b20195006727336bcedc"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/09-ft0_v111_001758_x264/result.json": {
+      "bytes": 1718,
+      "sha256": "5f2848ec73b3981a29e00dfddfd19e2da4081664b78e44eb1784771ea549ed5a"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/09-ft0_v111_001758_x264/scenes.jsonl": {
+      "bytes": 30353,
+      "sha256": "f177154556afff0b4e9124d142dd171c98a4e4ef76e8535957da946a1ecc6ed6"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/09-ft0_v111_001758_x264/states.jsonl": {
+      "bytes": 13659,
+      "sha256": "1f29abe38fc33d3480fc87eecc195838a36a46f350427fb20fdb8e769fea18b6"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/09-ft0_v111_001758_x264/tracks.jsonl": {
+      "bytes": 32253,
+      "sha256": "12819efd1010f25029dec0c063e0a79ced0458d979c80c6fa19fc03e18392cd9"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/10-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/10-ft1_v108_000302_x264/detections.jsonl": {
+      "bytes": 23938,
+      "sha256": "957b1f3a223c585b8504e936cd5fb5d4cb8c4c19f1a3bcbf8c711c6fd8c2c5b7"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/10-ft1_v108_000302_x264/manifest.json": {
+      "bytes": 659,
+      "sha256": "30dc7c95a8a79342d38d4f85044de8e0cb9f2c9b24bb39fa7d64f996520421c7"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/10-ft1_v108_000302_x264/media.json": {
+      "bytes": 3866,
+      "sha256": "7d863c56f9c9af18695b12d3ebe22e5c998a2dc14990c58bb0a487929be47b57"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/10-ft1_v108_000302_x264/result.json": {
+      "bytes": 1717,
+      "sha256": "00212055110f702c187c0845ba638d0cd8446d9a91f58094088c716409bfcb39"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/10-ft1_v108_000302_x264/scenes.jsonl": {
+      "bytes": 24590,
+      "sha256": "cb31f13fe29c3da23b35f5bd9e0a30e273298c8c373bd47f1d3318e442946f5f"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/10-ft1_v108_000302_x264/states.jsonl": {
+      "bytes": 11056,
+      "sha256": "d0c10b0a3564c3daa1eec5c0bdd504fde34db766f8a0bb19c5e95ae510abe782"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/10-ft1_v108_000302_x264/tracks.jsonl": {
+      "bytes": 25940,
+      "sha256": "574c4bbaa6cf8605adf6b2ad58950d0608f25b1e066518a54cc0651371d9a84e"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/11-console.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/11-ft1_v111_000411_x264/detections.jsonl": {
+      "bytes": 30768,
+      "sha256": "d1bd7b5ddcd658b40f9880bdfdd9e44f9fd11b7bb1edcbfddb21c8e3ebdab0fc"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/11-ft1_v111_000411_x264/manifest.json": {
+      "bytes": 659,
+      "sha256": "f04f231105d6ecd4260049930b4dea242715be462a7e03d7bef648c20f7dfa54"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/11-ft1_v111_000411_x264/media.json": {
+      "bytes": 4700,
+      "sha256": "1ae8e85265463c2df8698c7537a62935124f024729e9b20195006727336bcedc"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/11-ft1_v111_000411_x264/result.json": {
+      "bytes": 1719,
+      "sha256": "6ab1abf3940be375f42c78fb91fdd3d7840e14a334bfc3a05b03395f786ec402"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/11-ft1_v111_000411_x264/scenes.jsonl": {
+      "bytes": 30351,
+      "sha256": "933d429d69e9bff37b3edb7b7cb7eb915089f78b1d3bcbab05cf6640f2a600ca"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/11-ft1_v111_000411_x264/states.jsonl": {
+      "bytes": 13659,
+      "sha256": "1f29abe38fc33d3480fc87eecc195838a36a46f350427fb20fdb8e769fea18b6"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/11-ft1_v111_000411_x264/tracks.jsonl": {
+      "bytes": 33603,
+      "sha256": "0d1039ade6fea456e8c99ad3b846090294f6d46324d45d135ccf998a03b1fd65"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/checks.json": {
+      "bytes": 1286,
+      "sha256": "b32ac077cd2c0163b6b0a338df2283bd4659cc1251360ff88d5811f4a8c06108"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/frame-inspection.json": {
+      "bytes": 3537,
+      "sha256": "c3c6476355d6ee1cd93bb8521002ed7ffd9111d0c1ee0808d5ea5ae4866d2c4d"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/progress.json": {
+      "bytes": 41454,
+      "sha256": "1d389321dfbf8d0f3823f570880d9cc8ced4f1cef002915d0b8847ec07e8a3fb"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/provenance.json": {
+      "bytes": 4252,
+      "sha256": "ba8f860f42ed844ede78291d69e9fc1ba4d060bc5310189e1d2498be378696b5"
+    },
+    "docs/evidence/game-baseline-2026-11-27-inference/report.json": {
+      "bytes": 41560,
+      "sha256": "dd390f4df39fbeea0027abb028a66c9f101949325badf4b8a1421187ef9d3d90"
+    },
+    "docs/evidence/game-baseline-2026-11-27-report.md": {
+      "bytes": 10308,
+      "sha256": "eb8149d4591e1e8ba249da33592db0d7845e8c6adaeeefef5b5b4a826f70f91e"
+    },
+    "tests/test_game_baseline.py": {
+      "bytes": 3841,
+      "sha256": "13f095dd1c393dfc4a40ff6e2194ea7d570001ccbeb7bde017d541cf4fd6f938"
+    },
+    "tools/game_baseline.py": {
+      "bytes": 12106,
+      "sha256": "8cdbf3c8512833741f27997cd09c24a13faf48308a63f3617df11b1fe998fbfe"
+    }
+  },
+  "media_included": false,
+  "raw_metadata_included": false
+}

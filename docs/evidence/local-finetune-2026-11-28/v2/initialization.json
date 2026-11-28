@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "exact_full_state": true,
+    "state_sha256": "0c6de3fc05a0e7abd6835a6d4260f8186864f04c70f31155ef67cf365bc958cc",
+    "maximum_eval_error": 0.0,
+    "eval_tensor_count": 6,
+    "tolerance": {
+      "atol": 1e-06,
+      "rtol": 1e-06
+    }
+  },
+  "reloaded_identity": {
+    "exact_full_state": true,
+    "state_sha256": "0c6de3fc05a0e7abd6835a6d4260f8186864f04c70f31155ef67cf365bc958cc",
+    "maximum_eval_error": 0.0,
+    "eval_tensor_count": 6,
+    "tolerance": {
+      "atol": 1e-06,
+      "rtol": 1e-06
+    }
+  },
+  "sample_files": [
+    "validation/images/den-vs-por-0022400371_000937.jpg",
+    "validation/images/phi-vs-uta-0022400433_004505.jpg"
+  ],
+  "sample_shape": [
+    2,
+    3,
+    704,
+    704
+  ],
+  "sample_tensor_sha256": "996b3a9cce65eb0e1a909a54d45d9c5b27f3bd9fe4372a5a197660ce6f49a503",
+  "shipped_sha256": "dfe3534d51bb21024d1a400c37f0c1fbf0c8b96ea9a56a5f3cb5454813bfd641",
+  "init_checkpoint_sha256": "52d46efe42c9675071211a24ef7034f319ffad39e5538084919bb97ef5ddc508",
+  "optimizer_updates": 0,
+  "initialization": "deepcopy of fused shipped DetectionModel; no reconstruction or remapping"
+}

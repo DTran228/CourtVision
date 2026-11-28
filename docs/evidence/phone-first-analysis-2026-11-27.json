@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-27T08:39:50.8824868+00:00",
+  "job_id": "fd7fc5e7-e983-4edf-b8db-a61f13afdff0",
+  "status": "succeeded",
+  "attempt": 1,
+  "processed": 1940,
+  "total": 1940,
+  "runner": "local",
+  "analysis_elapsed_seconds": 142.219339,
+  "session_available": true,
+  "session_revision": 0,
+  "owner_reported": "CourtVision opened on iPhone and native upload/job submission reached running attempt 1 after token setup",
+  "executed_evidence": "Actual staging job completed and authenticated session GET succeeded",
+  "unverified": [
+    "native video playback and seeking",
+    "review edits/save/reopen",
+    "native disabled-control behavior",
+    "exact committed candidate GitHub CI"
+  ],
+  "scope": "One real device-submitted clip; not accuracy or general performance qualification"
+}

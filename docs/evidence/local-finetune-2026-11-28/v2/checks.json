@@ -1,0 +1,18 @@
+{
+  "head": "fd61bf57626e67e6cac0daa9e8a96b577d150910",
+  "preserved_source_files": 664,
+  "first_attempt_and_coordinator_files_unchanged": 221,
+  "changed_preexisting_files": [],
+  "added_outside_owned_evidence": [],
+  "verified_original_image_label_pairs": 96,
+  "reserved_media_opened": false,
+  "reconstructed_optimizer_steps": 32,
+  "durable_post_step_counter": null,
+  "actual_full_state_identity": true,
+  "actual_real_input_maximum_error": 0.0,
+  "finite_checkpoint": null,
+  "baseline_batches_match_first_attempt": 16,
+  "candidate_validation": null,
+  "archived_script_matches": true,
+  "script_ast_valid": true
+}

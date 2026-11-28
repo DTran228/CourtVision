@@ -1,0 +1,23 @@
+[
+  {
+    "variant": "before",
+    "tests": 1,
+    "failures": 0,
+    "errors": 1,
+    "successful": false
+  },
+  {
+    "variant": "tracker_only",
+    "tests": 1,
+    "failures": 0,
+    "errors": 1,
+    "successful": false
+  },
+  {
+    "variant": "after",
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "successful": true
+  }
+]

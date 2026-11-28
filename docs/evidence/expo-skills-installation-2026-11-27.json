@@ -1,0 +1,31 @@
+{
+  "repository": "https://github.com/expo/skills",
+  "revision": "335359577cbb61cf4097c14ac88ee2609726c85f",
+  "group": "Framework (open source)",
+  "installed_skills": [
+    "expo-overview",
+    "expo-project-structure",
+    "expo-router",
+    "expo-animation",
+    "expo-native-ui",
+    "expo-design-system",
+    "expo-ui",
+    "expo-data-fetching",
+    "expo-dom",
+    "expo-web-to-native",
+    "expo-module",
+    "expo-brownfield",
+    "expo-dev-client",
+    "expo-examples",
+    "expo-app-clip",
+    "expo-upgrade"
+  ],
+  "applied_skills": {
+    "expo-overview/SKILL.md": "73944809f23ede32f6ba9ab17c9fa6c67846ba74a6cc5522f997da9b2debcb5c",
+    "expo-upgrade/SKILL.md": "32a77b18bba35cc155f047bdc24804dcd1890c847acf369358da2d28166ccfe0"
+  },
+  "product": "CourtVision",
+  "target_sdk": 58,
+  "paperclip_issue": "COU-7",
+  "scope": "Skills installed in personal Codex skills directory; actual SDK upgrade and independent QA tracked separately."
+}

@@ -1,0 +1,15 @@
+{
+  "args": [
+    "export",
+    "--platform",
+    "android",
+    "--clear",
+    "--output-dir",
+    "dist/sdk58-android",
+    "--max-workers",
+    "2"
+  ],
+  "exitCode": 0,
+  "stdout": "React Compiler enabled\nStarting Metro Bundler\n\nwarning: Bundler cache is empty, rebuilding (this may take a minute)\nAndroid Bundled 17987ms index.ts (621 modules)\n\n› android bundles (1):\n_expo/static/js/android/index-ef18d7125d1aee596b4c7809e2620117.hbc (1.6MB)\n\n› Files (1):\nmetadata.json (150B)\n\nExported: dist/sdk58-android\n",
+  "stderr": "(node:33016) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n"
+}

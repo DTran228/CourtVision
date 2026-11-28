@@ -1,0 +1,187 @@
+{
+  "issue": "COU-6",
+  "utc": "2026-11-27T07:12:05.899Z",
+  "base_commit": "ea82dbff80c3948ffcd0c0f46b615ad55c81b008",
+  "workspace": "C:/dev/CourtVision",
+  "ownerHashes": {
+    "README.md": "aef4079763bd1b8864612857b6483156f2ac8a6a1ce7d3d35ea5dccdbef10e85",
+    "backend/app/main.py": "650b31b1949407488676a976b6265853fe7124fb8f41f099a0bbc995c3a17b37",
+    "backend/app/sessions.py": "9fab89122643d24c8b3b163cf3f5eceef90206e2ee429ecd29dfd673c5a66a2c",
+    "docs/PROGRESS.md": "fe02e29610544a00e073df2c669f207bea56153ea2bc8d49c3b7aec31fad4b77",
+    "mobile/screens/ReviewScreen.tsx": "a89fe8e325f74cfa6bc5bb99fd849ff43362eb4a4eed3b9eed064edc5453af34",
+    "tests/test_product.py": "33967cdb69ff59b8a79336f663adddfc6b81d80c1a7f5054eda9883d2f4bf237",
+    "mobile/tests/review-screen.test.cjs": "2219a7b45d36a52684550f97c25529963e65657df49ffd47def42d181f07b5cc"
+  },
+  "initialHashes": {
+    "mobile/package.json": "794b94789739a09e06cffcdd12eda7fe0b4c59c89b5d1204ccc5198de58bf10c",
+    "mobile/package-lock.json": "b2607e3c18fdead0b94b9ae6d53a33c721eebaf968f94dd5c717fcc34d00d85a"
+  },
+  "baselineAudit": {
+    "path": "docs/evidence/production-npm-audit-2026-11-27.json",
+    "sha256": "7308aa667153f264e0f365b1a0161b0d9dbe8aed5aad6b1c109de1cd252e781b",
+    "counts": {
+      "info": 0,
+      "low": 0,
+      "moderate": 9,
+      "high": 2,
+      "critical": 0,
+      "total": 11
+    }
+  },
+  "dependencyPaths": [
+    {
+      "path": "node_modules/@expo/config-plugins",
+      "version": "57.0.9",
+      "dependencies": {
+        "@expo/config-types": "^57.0.2",
+        "@expo/json-file": "~11.0.1",
+        "@expo/plist": "^0.8.1",
+        "@expo/require-utils": "^57.0.5",
+        "@expo/sdk-runtime-versions": "^1.0.0",
+        "chalk": "^4.1.2",
+        "debug": "^4.3.5",
+        "getenv": "^2.0.0",
+        "glob": "^13.0.0",
+        "semver": "^7.5.4",
+        "slugify": "^1.6.6",
+        "xcode": "^3.0.1",
+        "xml2js": "0.6.0"
+      }
+    },
+    {
+      "path": "node_modules/@expo/fingerprint",
+      "version": "0.20.13",
+      "dependencies": {
+        "@expo/env": "^2.4.3",
+        "@expo/spawn-async": "^1.8.0",
+        "arg": "^5.0.2",
+        "chalk": "^4.1.2",
+        "debug": "^4.3.4",
+        "getenv": "^2.0.0",
+        "glob": "^13.0.0",
+        "ignore": "^5.3.1",
+        "minimatch": "^10.2.2",
+        "resolve-from": "^5.0.0",
+        "semver": "^7.6.0"
+      }
+    },
+    {
+      "path": "node_modules/expo/node_modules/@expo/cli",
+      "version": "57.0.27",
+      "dependencies": {
+        "@expo/code-signing-certificates": "^0.0.6",
+        "@expo/config": "~57.0.9",
+        "@expo/config-plugins": "~57.0.9",
+        "@expo/devcert": "^1.2.1",
+        "@expo/env": "~2.4.3",
+        "@expo/image-utils": "^0.11.5",
+        "@expo/inline-modules": "^0.1.7",
+        "@expo/json-file": "^11.0.1",
+        "@expo/log-box": "^57.0.4",
+        "@expo/metro": "~56.0.2",
+        "@expo/metro-config": "~57.0.12",
+        "@expo/metro-file-map": "^57.0.3",
+        "@expo/osascript": "^2.7.1",
+        "@expo/package-manager": "^1.13.1",
+        "@expo/plist": "^0.8.1",
+        "@expo/prebuild-config": "^57.0.16",
+        "@expo/require-utils": "^57.0.5",
+        "@expo/router-server": "^57.0.11",
+        "@expo/schema-utils": "^57.0.2",
+        "@expo/spawn-async": "^1.8.0",
+        "@expo/ws-tunnel": "^2.0.0",
+        "@expo/xcpretty": "^4.4.4",
+        "@react-native/dev-middleware": "0.86.3",
+        "accepts": "^1.3.8",
+        "agent-cli-detector": "0.1.7",
+        "arg": "^5.0.2",
+        "bplist-creator": "0.1.0",
+        "bplist-parser": "^0.3.1",
+        "chalk": "^4.0.0",
+        "ci-info": "^3.3.0",
+        "compression": "^1.7.4",
+        "connect": "^3.7.0",
+        "debug": "^4.3.4",
+        "dnssd-advertise": "^1.1.4",
+        "expo-server": "^57.0.3",
+        "fetch-nodeshim": "^0.4.10",
+        "getenv": "^2.0.0",
+        "glob": "^13.0.0",
+        "lan-network": "^0.2.1",
+        "multitars": "^1.0.2",
+        "node-forge": "^1.3.3",
+        "npm-package-arg": "^11.0.0",
+        "ora": "^3.4.0",
+        "picomatch": "^4.0.4",
+        "pretty-format": "^29.7.0",
+        "progress": "^2.0.3",
+        "prompts": "^2.3.2",
+        "resolve-from": "^5.0.0",
+        "sandbox-cli-detector": "^0.2.0",
+        "semver": "^7.6.0",
+        "send": "^0.19.0",
+        "slugify": "^1.3.4",
+        "stacktrace-parser": "^0.1.10",
+        "structured-headers": "^0.4.1",
+        "terminal-link": "^2.1.1",
+        "toqr": "^0.1.1",
+        "wrap-ansi": "^7.0.0",
+        "ws": "^8.12.1",
+        "zod": "^3.25.76"
+      }
+    },
+    {
+      "path": "node_modules/glob",
+      "version": "13.0.6",
+      "dependencies": {
+        "minimatch": "^10.2.2",
+        "minipass": "^7.1.3",
+        "path-scurry": "^2.0.2"
+      }
+    },
+    {
+      "path": "node_modules/minimatch",
+      "version": "10.2.6",
+      "dependencies": {
+        "brace-expansion": "^5.0.8"
+      }
+    },
+    {
+      "path": "node_modules/node-forge",
+      "version": "1.4.2"
+    },
+    {
+      "path": "node_modules/uuid",
+      "version": "7.0.3"
+    },
+    {
+      "path": "node_modules/xcode",
+      "version": "3.0.1",
+      "dependencies": {
+        "simple-plist": "^1.1.0",
+        "uuid": "^7.0.3"
+      }
+    },
+    {
+      "path": "node_modules/zod",
+      "version": "3.25.76"
+    }
+  ],
+  "compatibilityBefore": {
+    "command": "npx expo install --check",
+    "exit_code": 1,
+    "recommendations": {
+      "expo": "~57.0.34",
+      "expo-dev-client": "~57.0.22",
+      "expo-image-picker": "~57.0.22"
+    }
+  },
+  "isolation": {
+    "path": "C:/dev/CourtVision/docs/evidence/.test-tmp/cou6/mobile",
+    "reason": "Preserve live node_modules and phone staging; no env/credentials copied"
+  },
+  "sources": [
+    "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+    "https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/"
+  ]
+}

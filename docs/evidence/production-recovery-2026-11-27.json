@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "scope": "Quiescent copy of the complete isolated smoke-test data directory; never normal user data",
+  "database_integrity": "ok",
+  "foreign_keys": "ok",
+  "restored_sessions": [
+    {
+      "session_id": "67090c49-5d7f-4cd8-84a7-c43dc7b2e1e7",
+      "revision": 1,
+      "media_sha256_verified": true,
+      "session_equal": true
+    }
+  ],
+  "source": "data\\production-http-2026-11-26\\app-data",
+  "restored": "data\\production-recovery-2026-11-27\\restored",
+  "limitation": "Not a live backup; API and worker must both be stopped before copying. Not an off-device disaster-recovery test."
+}

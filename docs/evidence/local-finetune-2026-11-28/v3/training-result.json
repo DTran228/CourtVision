@@ -1,0 +1,62 @@
+{
+  "optimizer_steps": 96,
+  "epoch_losses": [
+    [
+      0.6928555369377136,
+      0.3966785669326782,
+      0.9055808782577515
+    ],
+    [
+      0.6506996154785156,
+      0.3772411346435547,
+      0.8954811096191406
+    ],
+    [
+      0.6071093082427979,
+      0.3573612570762634,
+      0.8814302682876587
+    ]
+  ],
+  "learning_rates": [
+    [
+      0.0001,
+      0.0001,
+      0.0001
+    ],
+    [
+      0.0001,
+      0.0001,
+      0.0001
+    ],
+    [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  ],
+  "initialization": {
+    "exact_full_state": true,
+    "state_sha256": "0c6de3fc05a0e7abd6835a6d4260f8186864f04c70f31155ef67cf365bc958cc",
+    "maximum_eval_error": 0.0,
+    "eval_tensor_count": 6,
+    "tolerance": {
+      "atol": 1e-06,
+      "rtol": 1e-06
+    }
+  },
+  "threads": 4,
+  "head_nc": 4,
+  "accumulate": 1,
+  "changed_trainable_tensors": 72,
+  "elapsed_seconds": 86.12363980000373,
+  "checkpoint_sha256": "d3b7e9367b8c5f0f0dd9609f0300d93de94a9acbc8142f47cd12a769bc33816a",
+  "recipe_sha256": "f78e57c3a31f0e2502f93be3edf654ca4142cecd722855b648d9e8572e58dfd9",
+  "finite_checkpoint": true,
+  "metrics": {
+    "metrics/precision(B)": 0.8948057518240977,
+    "metrics/recall(B)": 0.9015808030926279,
+    "metrics/mAP50(B)": 0.9088349003676122,
+    "metrics/mAP50-95(B)": 0.673569964404086,
+    "fitness": 0.673569964404086
+  }
+}

@@ -1,0 +1,57 @@
+name: CourtVision checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            backend/requirements*.txt
+            cv/requirements.txt
+            constraints-local.txt
+      - name: Install CPU inference and test dependencies
+        run: |
+          python -m pip install torch==2.15.0+cpu torchvision==0.29.2+cpu --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -c constraints-local.txt -r backend/requirements-dev.txt -r cv/requirements.txt
+      - name: Run offline regressions
+        run: python -m tools.checks --report checks.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: backend-checks
+          path: checks.json
+          if-no-files-found: warn
+
+  mobile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.15.0'
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - name: Regress automatic results and optional review
+        run: node --test tests/automatic-analysis.test.cjs tests/review-screen.test.cjs
+      - name: Export native JavaScript bundles
+        run: |
+          npx expo export --platform ios --output-dir dist/ios
+          npx expo export --platform android --output-dir dist/android

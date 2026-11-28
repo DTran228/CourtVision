@@ -13,5 +13,6 @@ cv/output/
 cv/models/*
 !cv/models/README.md
 data/
+docs/evidence/**/*.mp4
 benchmarks/runs/
 .test-tmp/

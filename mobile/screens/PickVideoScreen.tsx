@@ -136,7 +136,7 @@ export default function PickVideoScreen({ onBack, connection, onSession, initial
         {job.processed != null && job.total != null && <Text>{job.processed}/{job.total} frames</Text>}
         {job.error && <Text>{job.error.type}: {job.error.message}</Text>}
         {job.status === 'failed' && !job.dispatch_intent && <Button title="Retry failed analysis" onPress={retry} disabled={busy} />}
-        {job.session_id && <Button title="Review results" onPress={() => onSession(job.session_id!)} />}
+        {job.session_id && <Button title="View analysis" onPress={() => onSession(job.session_id!)} />}
       </View>}
 
       {video && (
@@ -157,8 +157,8 @@ export default function PickVideoScreen({ onBack, connection, onSession, initial
       )}
 
       <Text style={styles.note}>
-        Analysis starts only when you tap Upload. Use one visible hoop, a stationary camera,
-        and CFR footage up to 120 seconds / 250 MiB / 1080p. Results are estimates to review.
+        Analysis starts only when you tap Upload. Upload CFR footage up to 120 seconds / 250 MiB / 1080p.
+        Current AI results are experimental. Reliable statistics for moving-camera games and full-match uploads are not yet supported.
         Submitted jobs remain available from Home after leaving this screen.
       </Text>
     </ScrollView>

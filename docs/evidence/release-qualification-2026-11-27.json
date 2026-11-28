@@ -1,0 +1,438 @@
+{
+  "utc": "2026-11-27T06:50:12.549510+00:00",
+  "cwd": "C:\\dev\\CourtVision",
+  "revision": "ea82dbff80c3948ffcd0c0f46b615ad55c81b008",
+  "release_ready": false,
+  "scope": "Release evidence reconciliation only; no tests or services started in this continuation",
+  "qa_inspected_files_changed": [],
+  "qa_inspected_files_checked": 26,
+  "qa_report_sha256": "3497eb2599391d843a6836f80116c1414e06e93bdb42ab1971aa7fdfe3949cae",
+  "retained_recovery": {
+    "backup_exists": true,
+    "restore_exists": true,
+    "backup_file_count": 9,
+    "restore_file_count": 11,
+    "all_files_equal_now": false,
+    "limitation": "Existence and hashes only; processes not stopped by this run, no live backup or rollback executed"
+  },
+  "unexecuted": [
+    "native authenticated playback and seeking on the current automatic-results candidate",
+    "native automatic-results flow acceptance and optional-corrections behavior on current candidate; corrections are not required for upload or results",
+    "remaining native failure/retry acceptance",
+    "exact candidate source/manifest reconciliation after concurrent changes",
+    "GitHub CI/review/enforcement at the exact release candidate SHA",
+    "exact-candidate retained backup and code/data rollback proof",
+    "independent accuracy acceptance for reliable automatic game statistics; current baseline has zero resolved outcomes"
+  ],
+  "updated_utc": "2026-11-27T22:16:47.766113+00:00",
+  "disposition": {
+    "status": "in_review",
+    "release_ready": false,
+    "source": "Authoritative resume delta and local-board comment dated 2026-11-27T22:16:26.088Z",
+    "dependencies": [],
+    "waiting_path": {
+      "kind": "existing GitHub connection human interaction",
+      "interaction_id": "2acbb67d-1841-4998-9dfa-658c749e1592",
+      "status": "pending human action per authoritative delta"
+    },
+    "next_step": "Retain existing human-input wait and production, exact-candidate CI, phone and held-out accuracy gates. Reconcile separately assigned local CPU experiment only when results arrive; no uploader manual-review requirement.",
+    "limitation": "Existing server posture retained; no status mutation or duplicate interaction created by this continuation"
+  },
+  "coordinator_evidence": {
+    "source_comment_id": "f72601cf-9ab0-4478-b848-74ebc121a6b1",
+    "source_author": "local-board",
+    "reported_at": "2026-11-27T06:58:20.245Z",
+    "attribution": "Owner-reported coordinator results; not independently rerun by this agent",
+    "fresh_python_cpu_venv": {
+      "tests_passed": 96
+    },
+    "fresh_mobile_install": {
+      "npm_ci": "passed",
+      "typecheck": "passed",
+      "ios_export": "passed"
+    },
+    "phone_staging": {
+      "status": "running per coordinator",
+      "data": "separate staging data",
+      "authentication": "ephemeral token; connection file and token not accessed",
+      "physical_device_acceptance": "Partial pass: owner reported native upload and running job after token setup; coordinator confirmed local attempt 1 succeeded, 1940/1940 frames, no error and authenticated session GET. Playback/seek, review save/reopen and disabled controls still pending."
+    },
+    "latest_update": {
+      "source_comment_id": "954da010-cf1a-4cec-a58a-2190befe311e",
+      "reported_at": "2026-11-27T08:19:13.157Z",
+      "production_audit": "Current production-audit task document saved by coordinator; not fetched here",
+      "backend": "99 clean CPU tests and real-model separate-process restart smoke passed",
+      "sdk58": "Doctor 20/20; five mobile regressions, typechecks and exports passed",
+      "host_staging": "API healthy; token rejection/acceptance 401/200; Metro and iOS SDK58 manifest verified",
+      "phone": "QR supplied in root chat; physical-device answer pending",
+      "publication": "No production deployment or GitHub publication occurred"
+    }
+  },
+  "ownership": {
+    "this_agent": [
+      "docs/evidence/release-qualification-2026-11-27.json"
+    ],
+    "coordinator": [
+      "docs/PRODUCTION.md",
+      "live phone walkthrough",
+      "fresh-install checks"
+    ],
+    "restrictions": [
+      "No duplicate phone/setup questions or interactions",
+      "No production deployment, commit or push authorized",
+      "Current machine only; zero fees",
+      "No cloud training, paid API use or private video transfer authorized",
+      "No duplicate budget questions"
+    ]
+  },
+  "historical_observations": {
+    "utc": "2026-11-27T06:50:12.549510+00:00",
+    "note": "qa_inspected_files_changed, qa_inspected_files_checked, qa_report_sha256 and retained_recovery describe the earlier observation only; not rechecked during concurrent fix work",
+    "control_plane": "Task context/interactions/status API unavailable; no disposition mutation or device interaction saved; GitHub setup card created via connections tool",
+    "prior_dependencies": [
+      {
+        "issue": "COU-4",
+        "title": "Preserve review edits during pending save",
+        "status": "in_progress"
+      },
+      {
+        "issue": "COU-5",
+        "title": "Return controlled errors for malformed inputs and missing media",
+        "status": "blocked"
+      },
+      {
+        "issue": "COU-6",
+        "title": "Qualify compatible SDK57 patches for current npm advisories",
+        "status": "blocked"
+      }
+    ],
+    "prior_dependencies_note": "Historical snapshot only. Current delta lists COU-7 as the unresolved blocker; this update makes no new verdict about COU-4 or COU-5.",
+    "adverse_findings": [
+      "COU-4: pending-save edit loss",
+      "COU-5: malformed input and missing-media HTTP 500"
+    ]
+  },
+  "control_plane": "Authoritative delta confirms in_review and existing pending GitHub connection human interaction. Preserve waiting path; no duplicate setup/device questions or interactions. Task API mutation not needed for this evidence update.",
+  "dependency_qualification": {
+    "issue": "COU-7",
+    "status": "independently_approved_per_coordinator",
+    "source_comment_id": "0aa09438-c35d-4fea-babe-932874bb5ef6",
+    "required_outcome": "Expo SDK58 upgrade using official Expo skills and independent QA before release readiness",
+    "prior_checks_limit": "Earlier SDK57 install/typecheck/export evidence does not establish SDK58 compatibility or qualify its lockfile; iPhone revalidation belongs to coordinator",
+    "checks": {
+      "npmCi": "passed; 484 packages installed",
+      "doctor": "20/20 passed after clean reinstall",
+      "installCheck": "Dependencies are up to date",
+      "reviewRegression": "5/5 passed",
+      "npmTypecheck": "passed",
+      "agentTypecheck": "passed",
+      "iosExport": "passed; clear cache; 624 modules; .hbc generated",
+      "androidExport": "passed; clear cache; 621 modules; .hbc generated",
+      "diffCheck": "passed for mobile",
+      "audit": "exit 1; 3 moderate; 0 high/critical"
+    },
+    "current_mobile_hashes_match_recorded_final_hashes": true,
+    "hash_mismatches": [],
+    "current_mobile_hashes": {
+      "package.json": "53ded6d55ade3cdac8cc2309f0ca2a36e7326bb8caa079b3f3b482dfeb963d97",
+      "package-lock.json": "6f796d0753245c52322d04920e3b624231e4499e9c3fb47a52df97c914e63a43",
+      "app.json": "1de1c3babe52d1cda57a9eabdab7920abe2b775acc4f690a39869b55fcc91ebc",
+      "screens/ReviewScreen.tsx": "a89fe8e325f74cfa6bc5bb99fd849ff43362eb4a4eed3b9eed064edc5453af34",
+      "tests/review-screen.test.cjs": "2219a7b45d36a52684550f97c25529963e65657df49ffd47def42d181f07b5cc",
+      "README.md": "a88311c7d4d69d6a716696248569391398d01dc44b26e397b965bad53800459c",
+      "screens/PickVideoScreen.tsx": "f4fc874009840f8721816201bccadd7d564bdf83507dd1c0f61f213aacf6b727",
+      "api.ts": "8c76bada7b97bbce9b0fdf2d8f0d635a552be8d98189c6e64d8c8981952c0707"
+    },
+    "independent_qa": {
+      "status": "approved",
+      "source_comment_id": "954da010-cf1a-4cec-a58a-2190befe311e",
+      "attribution": "Authoritative owner/coordinator report; no new QA verdict issued by this agent"
+    }
+  },
+  "superseded_dependency_qualification": {
+    "issue": "COU-6",
+    "status": "cancelled",
+    "source_comment_id": "5f386913-efe2-4db8-a727-7f81c9aa8a8e",
+    "sequence": "After the two QA fixes",
+    "required_outcome": "Compatible SDK57 patches and lockfile qualified before release readiness",
+    "prior_checks_limit": "Previously reported fresh npm ci/typecheck/iOS export passes do not qualify a subsequently changed lockfile",
+    "reason": "Owner requested SDK58 instead of SDK57 qualification"
+  },
+  "sdk58_evidence": {
+    "recorded_versions": {
+      "expo": {
+        "version": "58.1.0",
+        "engines": {
+          "node": "^22.13.0 || ^24.3.0 || ^26.0.0 || >=27.0.0"
+        }
+      },
+      "expo-dev-client": {
+        "version": "58.0.22"
+      },
+      "expo-image-picker": {
+        "version": "58.0.10"
+      },
+      "expo-status-bar": {
+        "version": "58.0.5"
+      },
+      "expo-video": {
+        "version": "58.0.14"
+      },
+      "react": {
+        "version": "19.3.0",
+        "engines": {
+          "node": ">=0.10.0"
+        }
+      },
+      "react-native": {
+        "version": "0.88.1",
+        "engines": {
+          "node": "^22.13.0 || ^24.3.0 || >= 26.0.0"
+        }
+      },
+      "react-native-safe-area-context": {
+        "version": "5.11.1"
+      },
+      "@types/react": {
+        "version": "19.3.3"
+      },
+      "typescript": {
+        "version": "6.0.3",
+        "engines": {
+          "node": ">=14.17"
+        }
+      },
+      "@expo/fingerprint": {
+        "version": "0.22.0"
+      },
+      "minimatch": {
+        "version": "10.2.6",
+        "engines": {
+          "node": "18 || 20 || >=22"
+        }
+      },
+      "babel-plugin-react-compiler": {
+        "version": "1.0.0"
+      }
+    },
+    "recorded_checks": {
+      "npmCi": "passed; 484 packages installed",
+      "doctor": "20/20 passed after clean reinstall",
+      "installCheck": "Dependencies are up to date",
+      "reviewRegression": "5/5 passed",
+      "npmTypecheck": "passed",
+      "agentTypecheck": "passed",
+      "iosExport": "passed; clear cache; 624 modules; .hbc generated",
+      "androidExport": "passed; clear cache; 621 modules; .hbc generated",
+      "diffCheck": "passed for mobile",
+      "audit": "exit 1; 3 moderate; 0 high/critical"
+    },
+    "audit": {
+      "chain": "expo@58.1.0 -> @expo/fingerprint@0.22.0 -> minimatch@10.2.6",
+      "advisory": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+      "reachability": "Advisory requires attacker-controlled patterns and optimizationLevel >=2. Fingerprint build/Options.js and utils/Path.js use {dot:true}, default optimizationLevel 1, and explicitly document non-applicability. Project code never imports fingerprint/minimatch or passes media into them. Residual installed tooling dependency remains flagged; this is not a zero-vulnerability claim.",
+      "fix": "Patched minimatch 11.0.1 is outside fingerprint ^10.2.6; npm suggested breaking downgrade to Expo52. No forced downgrade or blind override applied.",
+      "priorEvidence": "docs/evidence/production-npm-audit-2026-11-27.json retained"
+    },
+    "receipts": {
+      "docs/evidence/sdk58-upgrade-2026-11-27.json": {
+        "sha256": "f6955d2ead01dab0d907cc89a4f5d37846d8af922fab138df97bcc6da891c8e0"
+      },
+      "docs/evidence/sdk58-ci-2026-11-27.json": {
+        "sha256": "5e55c331c4921e9ecd91177027693876889ae3f826a08c23876ff132c73f8bed",
+        "recorded_exit_code": 0
+      },
+      "docs/evidence/sdk58-doctor-2026-11-27.json": {
+        "sha256": "299e7df4984b049d38f9696479e22f09860262dcab06f0a73422b091d1ba2c7b",
+        "recorded_exit_code": 0
+      },
+      "docs/evidence/sdk58-install-check-2026-11-27.json": {
+        "sha256": "16a68689cdd6e84a37ff068847b4a5ea52b3ed7219796e7d1098ff2c7ba6e51d",
+        "recorded_exit_code": 0
+      },
+      "docs/evidence/sdk58-typecheck-2026-11-27.json": {
+        "sha256": "37d3cab9fdd0aacab9d8d82b7043f0b548a4665cac3ec0f584a9b46ad19f28da",
+        "recorded_exit_code": 0
+      },
+      "docs/evidence/sdk58-typecheck-agent-2026-11-27.json": {
+        "sha256": "629b73b3222a2c6907b54466b0159988aff6da359c0e4ea5992fef158634c3e5",
+        "recorded_exit_code": 0
+      },
+      "docs/evidence/sdk58-review-regression-2026-11-27.json": {
+        "sha256": "da8c5cb8a0b6a799ff4f7d8463e7dedd1b13a1c897f67813357e30a54466ea93",
+        "recorded_exit_code": 0
+      },
+      "docs/evidence/sdk58-export-ios-2026-11-27.json": {
+        "sha256": "0e453fb11a00da51216193c93f609c85cd79ea54be17c9017bbeba5a2bae0d9d",
+        "recorded_exit_code": 0
+      },
+      "docs/evidence/sdk58-export-android-2026-11-27.json": {
+        "sha256": "8450193b7fee48834f3b65cd436d5881ce5fbcdf7da9b5a34b9f8724ecc90482",
+        "recorded_exit_code": 0
+      },
+      "docs/evidence/sdk58-audit-2026-11-27.json": {
+        "sha256": "afb19378d56f82a50d76b4ff0dd813f204a0703a14b3cbf31a604bea3d3c9f4a",
+        "recorded_exit_code": 1
+      },
+      "docs/evidence/production-final-backend-checks-2026-11-27.json": {
+        "sha256": "fab96ee24212f902d25300d6978f535bd64d96967e33a5ad029ffedde96a82b7"
+      },
+      "docs/evidence/production-clean-http-2026-11-27.json": {
+        "sha256": "8cbe676b4665e01996ba803123de8cdcaa46d3494b288a850322a7d9afbb16ce"
+      },
+      "docs/evidence/github-gates-2026-11-27.json": {
+        "sha256": "e341c48e51d320460ce355bbd8bc6b36715d855457c84e4eb3db17c6a7c6f009"
+      }
+    },
+    "attribution": "Saved command receipts read and hashed; checks not rerun in this continuation",
+    "phone_runtime_limit": "Agent CLI status reports Expo Go incompatible due to the preexisting dev-client dependency native packages; reason count now 5. No compatible installed phone runtime established; coordinator must verify SDK58-capable Expo Go or a separately authorized rebuilt dev client. Existing dev client must be rebuilt."
+  },
+  "backend_qualification": {
+    "recorded_offline_tests_passed": 99,
+    "source": "docs/evidence/production-final-backend-checks-2026-11-27.json",
+    "recorded_clean_cpu_smoke": "Separate API/worker, real model, API restart and saved revision 1 succeeded per production-clean-http record",
+    "limitation": "Synthetic loopback plumbing; no accuracy or physical-phone claim; not rerun here"
+  },
+  "reviewed_fixes": {
+    "status": "independently_approved_per_coordinator",
+    "issues": [
+      "COU-4",
+      "COU-5",
+      "COU-7"
+    ],
+    "source_comment_id": "954da010-cf1a-4cec-a58a-2190befe311e",
+    "action": "Keep completed fixes closed; no unchanged checks repeated"
+  },
+  "candidate_manifest": {
+    "path": "docs/evidence/candidate-source-2026-11-27.json",
+    "sha256": "ba31f5f1a2378502eeeb82c2f2a1a775724e6624be20576e955c54d8983fa412",
+    "recorded_utc": "2026-11-27T08:11:20.304267+00:00",
+    "base_revision": "ea82dbff80c3948ffcd0c0f46b615ad55c81b008",
+    "file_count": 70,
+    "candidate_state": "uncommitted shared working tree; no release commit or remote CI claimed",
+    "scope": "Runtime, tests, dependencies, CI and stable setup guides. Mutable qualification reports and ignored credentials/data excluded.",
+    "verification": "Manifest metadata read only; source checks not repeated. Reverify exact candidate after explicit device/connection results."
+  },
+  "device_evidence": [
+    {
+      "source_comment_id": "16f29cac-87d7-4e74-a9ce-94bbdc2da030",
+      "reported_at": "2026-11-27T08:33:42.445Z",
+      "attribution": "Owner device feedback and coordinator host verification relayed by local-board; no device test rerun by this agent",
+      "sdk58_opened_on_iphone": true,
+      "selection_and_upload": "Device reaches backend; upload returns 401, so successful upload is not accepted",
+      "device_unauthorized_routes": [
+        "GET /sessions",
+        "GET /jobs",
+        "POST /videos"
+      ],
+      "coordinator_host_auth_check": {
+        "saved_staging_token_status": 200,
+        "missing_token_status": 401,
+        "token_value": "Not accessed or recorded"
+      },
+      "credential_lifecycle": "Coordinator reports App connection credentials are held in memory; backend token must be entered at Home after Expo reload",
+      "cause_status": "Token re-entry walkthrough in progress; successful device authentication not yet confirmed",
+      "pending": [
+        "authenticated upload and job completion",
+        "authenticated playback and seeking",
+        "review edits, save and reopen",
+        "remaining failure/retry acceptance"
+      ],
+      "changes": "No code or authentication policy changes reported"
+    },
+    {
+      "source_comment_id": "c8e69385-d24e-47e1-a48a-e9aface40e4e",
+      "reported_at": "2026-11-27T08:39:50.970Z",
+      "attribution": "Owner-reported native submission plus coordinator-monitored staging completion; saved evidence read, no service or device check repeated",
+      "evidence_path": "docs/evidence/phone-first-analysis-2026-11-27.json",
+      "evidence_sha256": "2aefe6940ef38a6c76a96923fd2e6cfe35ce30cab862c913957c7a40819525b3",
+      "result": {
+        "utc": "2026-11-27T08:39:50.8824868+00:00",
+        "job_id": "fd7fc5e7-e983-4edf-b8db-a61f13afdff0",
+        "status": "succeeded",
+        "attempt": 1,
+        "processed": 1940,
+        "total": 1940,
+        "runner": "local",
+        "analysis_elapsed_seconds": 142.219339,
+        "session_available": true,
+        "session_revision": 0,
+        "owner_reported": "CourtVision opened on iPhone and native upload/job submission reached running attempt 1 after token setup",
+        "executed_evidence": "Actual staging job completed and authenticated session GET succeeded",
+        "unverified": [
+          "native video playback and seeking",
+          "review edits/save/reopen",
+          "native disabled-control behavior",
+          "exact committed candidate GitHub CI"
+        ],
+        "scope": "One real device-submitted clip; not accuracy or general performance qualification"
+      },
+      "supersedes": "Earlier 401 is historical; native upload/job submission now succeeds after token setup",
+      "acceptance_limit": "Playback/seek, edits/save/reopen and disabled-control behavior remain unverified; no accuracy or general performance claim"
+    }
+  ],
+  "current_candidate_observation": {
+    "head": "fd61bf57626e67e6cac0daa9e8a96b577d150910",
+    "state": "Shared working tree contains modified and untracked product files; HEAD alone does not identify the release candidate",
+    "verification": "HEAD and working-tree status read this continuation; no tests or source hash checks rerun",
+    "prior_manifest_limit": "Earlier 70-file manifest and phone evidence are historical; they do not establish acceptance of the changed automatic-results candidate"
+  },
+  "completed_child_reconciliation": {
+    "source": "Authoritative issue_children_completed wake direct child summaries; underlying full task documents not fetched",
+    "children": [
+      {
+        "issue": "COU-8",
+        "status": "done",
+        "outcome": "Tracking implementation and independent QA complete; summary reports snapshot hash identity and 119-test host evidence",
+        "limit": "No new execution by this agent; not automatic-statistics accuracy acceptance"
+      },
+      {
+        "issue": "COU-9",
+        "status": "done",
+        "outcome": "Data qualification and bounded independent review complete",
+        "limit": "Research/QA completion explicitly does not establish automatic-statistics release readiness"
+      },
+      {
+        "issue": "COU-10",
+        "status": "done",
+        "outcome": "Bounded automatic-results implementation approved; summary reports 125 offline tests, 9 mobile regressions, TypeScript and 69 frozen hashes",
+        "limit": "Automatic results remain unqualified; optional-corrections Back to history label is a reported P3 nonblocking issue"
+      },
+      {
+        "issue": "COU-11",
+        "status": "done",
+        "outcome": "Moving-game baseline approved; summary reports 6 focused tests, 118 indexed files verified, fresh CPU replay of 12 clips and preserved exclusion records",
+        "limit": "11 clips yielded no candidate, one unknown, zero resolved outcomes; this does not establish reliable game statistics"
+      }
+    ],
+    "new_checks_executed": false,
+    "release_approval": false
+  },
+  "resource_constraints": {
+    "source_comment_id": "aacdaee8-14fe-4980-af86-4a9c0974aba4",
+    "reported_at": "2026-11-27T22:16:26.088Z",
+    "authority": "Owner decision relayed by local-board",
+    "compute": "Current machine only",
+    "fees": 0,
+    "currency": "USD",
+    "not_authorized": [
+      "cloud training",
+      "paid API use",
+      "private video transfer"
+    ],
+    "followup": "Existing-model CPU experiment assigned separately; not executed by this release qualification continuation",
+    "questions": "No duplicate budget question"
+  },
+  "automatic_analysis_acceptance": {
+    "source_comment_id": "aacdaee8-14fe-4980-af86-4a9c0974aba4",
+    "bounded_qa_approvals": [
+      "COU-8 bounded fixes",
+      "COU-10 bounded implementation",
+      "COU-11 negative 12-clip baseline"
+    ],
+    "full_moving_game_analysis": "unqualified",
+    "held_out_accuracy_gate": "Retained; bounded implementation approval does not establish reliable automatic statistics",
+    "uploader_manual_review_required": false,
+    "optional_corrections": "Optional user flow; verifying its behavior does not make review a prerequisite for automatic results"
+  }
+}

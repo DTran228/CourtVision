@@ -1,5 +1,11 @@
 ![CourtVision — basketball practice video review](docs/assets/courtvision-cover.png)
 
+> **Current development scope:** upload-only automatic analysis of moving-camera
+> game footage. Upload/history now opens **View analysis**; corrections are
+> optional. The model is **not yet qualified to return reliable final game
+> statistics**. See [automatic analysis status and evidence](docs/AUTOMATIC_ANALYSIS.md).
+> The practice-review description and illustrations below document the earlier milestone.
+
 <h1 align="center">CourtVision</h1>
 
 <p align="center">
@@ -52,13 +58,23 @@ you can check the video yourself.
 
 **Pick a clip → Analyze → Review the shots → Save your session**
 
-| Step | What you do |
-| --- | --- |
-| **1. Pick your clip** | Open **Get started**, choose a video, and tap **Upload and analyze on computer**. |
-| **2. Follow the analysis** | Leave the analysis running while CourtVision prepares timestamped suggestions. You can reopen submitted jobs from Home. |
-| **3. Review your shots** | Tap **Review results**, then choose an attempt to play from just before its timestamp. Correct, add, or remove attempts as you watch. |
-| **4. Save your session** | Save your edits. When you have watched the full clip, confirm **All attempts reviewed** and save again. |
-| **5. Come back to your practice** | Open **Session history** on Home to revisit a session or compare completed reviews. |
+![CourtVision workflow: pick a practice video, analyze suggested attempts, review and correct, save, then revisit session history.](docs/assets/courtvision-workflow.png)
+
+<details>
+<summary><strong>Read the steps in text</strong></summary>
+
+1. **Pick your clip.** Open **Get started**, choose a video, and tap
+   **Upload and analyze on computer**.
+2. **Follow the analysis.** Leave the analysis running while CourtVision prepares
+   timestamped suggestions. You can reopen submitted jobs from Home.
+3. **Review your shots.** Tap **Review results**, then choose an attempt to play
+   from just before its timestamp. Correct, add, or remove attempts as you watch.
+4. **Save your session.** Save your edits. When you have watched the full clip,
+   confirm **All attempts reviewed** and save again.
+5. **Come back to your practice.** Open **Session history** on Home to revisit
+   a session or compare completed reviews.
+
+</details>
 
 Shooting percentage appears when the review is complete and every outcome is
 resolved. Watch the whole clip before confirming completeness so you can catch
@@ -73,14 +89,21 @@ analysis and your phone providing the review interface.
 
 ### What you'll need
 
-| On your computer | On your phone |
-| --- | --- |
-| Python **3.12** | Expo Go compatible with **Expo SDK 57**, or a compatible development build |
-| Node.js and npm | Access to your practice video |
-| A connection to your private Wi-Fi network | The same Wi-Fi network as your computer |
+![CourtVision setup: a computer with Python 3.12 and Node.js plus npm, and a phone with an Expo SDK 57 compatible app and a practice video, connected to the same private Wi-Fi.](docs/assets/courtvision-setup.png)
 
-These instructions use **Windows PowerShell**. For additional setup details,
-see the [full setup guide](docs/RUNBOOK.md).
+<details>
+<summary><strong>Read the setup checklist in text</strong></summary>
+
+- **On your computer:** Python **3.12**, Node.js **24.15**, and npm.
+- **On your phone:** Expo Go compatible with **Expo SDK 58**, or a compatible
+  development build, plus access to your practice video.
+- **For both devices:** a connection to the **same private Wi-Fi network**.
+
+</details>
+
+These instructions use **Windows PowerShell**. The setup illustration predates
+the SDK 58 upgrade; use the versions listed above. For additional setup details,
+see the [full setup guide](docs/RUNBOOK.md) and [iPhone walkthrough](docs/PHONE_ACCEPTANCE.md).
 
 ### 1. Download CourtVision
 
@@ -95,7 +118,8 @@ Already cloned the project? Start in your existing CourtVision folder.
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r backend/requirements-dev.txt -r cv/requirements.txt
+.\.venv\Scripts\python.exe -m pip install torch==2.15.0+cpu torchvision==0.29.2+cpu --index-url https://download.pytorch.org/whl/cpu
+.\.venv\Scripts\python.exe -m pip install -c constraints-local.txt -r backend/requirements-dev.txt -r cv/requirements.txt
 .\.venv\Scripts\python.exe cv/src/download_model.py
 ```
 
@@ -142,6 +166,10 @@ npm start
 
 Open the project in your compatible Expo Go app or development build.
 
+For Expo Go on iPhone, sign into the same Expo account on the computer and phone.
+From `mobile`, use `npx expo whoami` to check the account and `npx expo login`
+if needed; then sign in through Expo Go's account icon and scan the project QR.
+
 ### 5. Connect your phone
 
 1. Run `ipconfig` on your computer and find the **IPv4 Address** for your
@@ -178,14 +206,21 @@ change the connection address on the Home screen.
 Start with a short shooting drill where the camera stays mostly still and
 one target hoop remains visible.
 
-| Clip setting | Current support |
-| --- | --- |
-| **Length** | Up to **2 minutes** |
-| **Size** | Up to **250 MiB** |
-| **Resolution** | Up to **1080p**, landscape or portrait |
-| **Format** | MP4, MOV, or a decodable MKV |
-| **Frame rate** | Constant frame rate (CFR), **1–120 FPS** |
-| **Scene** | One visible hoop and one active shot at a time |
+![Video guide: up to 2 minutes, 250 MiB and 1080p; MP4, MOV or decodable MKV; CFR at 1–120 FPS; one visible hoop and one active shot at a time. Keep the camera steady and start the timeline at 0:00.](docs/assets/courtvision-footage-guide.png)
+
+<details>
+<summary><strong>Read the video requirements in text</strong></summary>
+
+- **Length:** up to **2 minutes**.
+- **Size:** up to **250 MiB**.
+- **Resolution:** up to **1080p**, landscape or portrait.
+- **Format:** MP4, MOV, or a decodable MKV.
+- **Frame rate:** constant frame rate (CFR), **1–120 FPS**.
+- **Scene:** one visible hoop and one active shot at a time.
+- **Recording:** keep the camera mostly still, with the video timeline starting
+  at **0:00**.
+
+</details>
 
 **A quick note about phone recordings:** some phones record at a variable frame
 rate (VFR). If CourtVision rejects the timing of your clip, export a
@@ -342,6 +377,7 @@ enter it in the app. Keep Modal credentials server-side.
 | [Benchmarks](docs/BENCHMARKS.md) | Timing protocol and reproducible evidence |
 | [Learning archive](docs/history/README-learning.md) | Original lessons and early development notes |
 
-The cover is AI-generated conceptual artwork, not a screenshot of the app.
+The cover and workflow/setup/video-guide images are AI-generated illustrations,
+not screenshots of the app.
 
 </details>

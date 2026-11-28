@@ -1,0 +1,23 @@
+{
+  "head": "fd61bf57626e67e6cac0daa9e8a96b577d150910",
+  "fingerprinted_files": 664,
+  "changed_preexisting_files": [],
+  "added_outside_owned_evidence": [],
+  "selected_original_pairs_reverified": 96,
+  "original_shapes": [
+    [
+      720,
+      1280,
+      3
+    ]
+  ],
+  "script_matches_archive": true,
+  "training_runs": 1,
+  "optimizer_steps": 0,
+  "candidate_exists": false,
+  "baseline_batches": 16,
+  "baseline_images": 32,
+  "matched_candidate_inputs": null,
+  "reserved_test_media_opened": false,
+  "transient_generated_files": "Library fell back to workspace Ultralytics because runtime parent did not yet exist; own generated settings.json and Arial.ttf relocated to owned data/runtime/Ultralytics; empty fallback directory removed. Frozen script unchanged."
+}

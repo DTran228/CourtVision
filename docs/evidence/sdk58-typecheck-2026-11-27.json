@@ -1,0 +1,10 @@
+{
+  "args": [
+    "C:/Program Files/nodejs/node_modules/npm/bin/npm-cli.js",
+    "run",
+    "typecheck"
+  ],
+  "exitCode": 0,
+  "stdout": "\n> courtvision-mobile@1.0.0 typecheck\n> tsc --noEmit\n\n",
+  "stderr": ""
+}

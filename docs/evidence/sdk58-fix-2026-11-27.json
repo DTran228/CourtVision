@@ -1,0 +1,10 @@
+{
+  "args": [
+    "install",
+    "--fix",
+    "--no-agent-skills"
+  ],
+  "exitCode": 0,
+  "stdout": "› Installing 8 SDK 58.0.0 compatible native modules using npm\n> npm install\n\nadded 9 packages, removed 32 packages, changed 41 packages, and audited 485 packages in 27s\n\n41 packages are looking for funding\n  run `npm fund` for details\n\n3 moderate severity vulnerabilities\n\nTo address all issues (including breaking changes), run:\n  npm audit fix --force\n\nRun `npm audit` for details.\n› Added config plugin: expo-status-bar\n> npm install\n\nchanged 1 package, and audited 485 packages in 3s\n\n41 packages are looking for funding\n  run `npm fund` for details\n\n3 moderate severity vulnerabilities\n\nTo address all issues (including breaking changes), run:\n  npm audit fix --force\n\nRun `npm audit` for details.\n",
+  "stderr": "(node:18744) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\nThe following packages should be updated for best compatibility with the installed expo version:\n  expo-dev-client@57.0.19 - expected version: ~58.0.22\n  expo-image-picker@57.0.20 - expected version: ~58.0.10\n  expo-status-bar@57.0.1 - expected version: ~58.0.5\n  expo-video@57.0.5 - expected version: ~58.0.14\n  react@19.2.3 - expected version: 19.3.0\n  react-native@0.86.3 - expected version: 0.88.1\n  react-native-safe-area-context@5.7.0 - expected version: ~5.11.1\n  @types/react@19.2.18 - expected version: ~19.3.0\nYour project may not work correctly until you install the expected versions of the packages.\n"
+}

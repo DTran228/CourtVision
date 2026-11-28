@@ -2,12 +2,18 @@
 
 ## Current integrated workflow
 
+Upload/history now opens **Automatic analysis** without a required review/save
+step. **Optional corrections** preserves the previous editor. Reliable automatic
+moving-camera game totals remain unavailable; see
+[the current accuracy status](../docs/AUTOMATIC_ANALYSIS.md). The lessons below
+are historical and do not describe the new acceptance target.
+
 See [the current runbook](../docs/RUNBOOK.md) for API + worker startup, LAN URL,
 upload/status, video seeking, corrections and history. This app uses expo-video
-~57.0.5 with SDK 57. Native device playback/upload still needs a phone walk-through.
+~58.0.14 with SDK 58. Native device playback/upload still needs a phone walk-through.
 The learning notes below preserve the original selection-only milestone.
 
-This is the mobile part of Milestone 1. It uses React Native, Expo SDK 57, and
+This is the mobile part of Milestone 1. It uses React Native, Expo SDK 58, and
 TypeScript. The flow is **Home -> Choose video -> View video details**.
 
 The app selects an existing video from the phone's photo library. Recording,
@@ -51,14 +57,17 @@ Store release or an iOS build on this Windows computer for this lesson. The
 development server sends the app's JavaScript to your phone. Saving a screen's
 code normally refreshes it on the phone. Stop the server with Ctrl+C.
 
-As of September 2026, Expo Go on iPhone supports SDK 57 and requires the same
-account in the CLI and on the phone. See the
-[official Expo announcement](https://expo.dev/changelog/expo-go-57-login).
+This project now targets SDK 58. Verify the installed Expo Go version supports
+SDK 58 before testing. The agent CLI flags the existing dev-client native
+packages as incompatible with Expo Go; exports alone cannot establish phone
+compatibility. Any existing development build must be rebuilt for SDK 58.
+See the [SDK 58 release notes](https://expo.dev/changelog/sdk-58) and the
+[current phone acceptance guide](../docs/PHONE_ACCEPTANCE.md).
 
 ### If the app does not open
 
 - **Login error:** check that both devices use the same Expo account.
-- **SDK mismatch:** check that Expo Go supports SDK 57. Update Expo Go if needed.
+- **SDK mismatch:** check that the installed Expo Go supports SDK 58. Update Expo Go if needed.
 - **Connection timeout:** confirm the devices share Wi-Fi and Expo Go has local
   network permission. A guest or school network may block device-to-device
   connections. On your own trusted network, Windows may also ask you to allow
@@ -161,10 +170,14 @@ npm installation on this machine:
 & 'C:\Program Files\nodejs\node.exe' 'C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js' ci
 ```
 
-The initial npm audit reports 10 moderate entries stemming from the transitive
-`uuid` dependency used by Expo's Xcode tooling. npm suggests a breaking downgrade
-to Expo 46. We have not applied it or overridden Expo's dependency versions.
-Recheck this when updating Expo; do not use `npm audit fix --force` blindly.
+The SDK 58 audit on 2026-11-27 reports three moderate entries in one chain:
+`expo` → `@expo/fingerprint` → `minimatch@10.2.6`. Fingerprinting handles local
+project file patterns; CourtVision does not pass uploaded video data to it.
+The advisory requires attacker-controlled glob patterns and optimization level
+2 or above; the inspected fingerprint calls use default options. This is a
+residual tooling risk, not a clean audit. npm suggests an SDK 52 downgrade,
+which would break this upgrade. No override or forced audit fix was applied.
+See [the retained audit](../docs/evidence/sdk58-audit-2026-11-27.json).
 
-References: [Expo ImagePicker](https://docs.expo.dev/versions/latest/sdk/imagepicker/),
+References: [Expo ImagePicker](https://docs.expo.dev/versions/v58.0.0/sdk/imagepicker/),
 [creating an Expo project](https://docs.expo.dev/get-started/create-a-project/).

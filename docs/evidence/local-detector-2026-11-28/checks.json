@@ -1,0 +1,24 @@
+{
+  "targeted_tests": 10,
+  "test_exit_code": 0,
+  "source_and_source_label_pairs_verified": 96,
+  "identical_validation_images": 32,
+  "identical_validation_tensor_batches": 16,
+  "optimizer_steps": 96,
+  "observed_torch_threads": 4,
+  "training_seconds": 176.93755080003757,
+  "training_subprocess_limit_seconds": 300,
+  "training_subprocess_exit_code": 0,
+  "comparison_exit_code": 0,
+  "reserved_test_images_opened_by_this_experiment": 0,
+  "frozen_manifest_and_recipe_unchanged": true,
+  "model_hashes_unchanged": true,
+  "syntax_and_trailing_whitespace": "pass",
+  "preexisting_files_checked": 518,
+  "concurrent_owner_changes_observed": [
+    "cv/src/dataset.py",
+    "docs/AUTOMATIC_ANALYSIS.md",
+    "docs/PROGRESS.md"
+  ],
+  "head": "fd61bf57626e67e6cac0daa9e8a96b577d150910"
+}

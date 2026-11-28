@@ -14,7 +14,11 @@
           "microphonePermission": false
         }
       ],
-      "expo-video"
-    ]
+      "expo-video",
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "reactCompiler": true
+    }
   }
 }

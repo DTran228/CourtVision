@@ -1,0 +1,63 @@
+{
+  "outcome": "epoch-end loss audit callback TypeError; no candidate",
+  "baseline": [
+    {
+      "Class": "basketball",
+      "Images": 25,
+      "Instances": 25,
+      "Box-P": 0.725349171,
+      "Box-R": 0.73986835,
+      "Box-F1": 0.732536824,
+      "mAP50": 0.721265685,
+      "mAP75": 0.374639308,
+      "mAP50-95": 0.393522271
+    },
+    {
+      "Class": "hoop",
+      "Images": 28,
+      "Instances": 28,
+      "Box-P": 0.970829444,
+      "Box-R": 0.964285714,
+      "Box-F1": 0.967546515,
+      "mAP50": 0.965,
+      "mAP75": 0.814109312,
+      "mAP50-95": 0.675101322
+    }
+  ],
+  "candidate": null,
+  "matched_candidate_inputs": null,
+  "corrected_training_attempts": 1,
+  "completed_training_batches": 32,
+  "optimizer_updates_reconstructed": 32,
+  "durable_post_step_counter": null,
+  "update_evidence": "All 32 progress entries follow optimizer_step; accumulation=1, no warmup, AMP disabled, no recovery/skip. Post-step finite-parameter and frozen-state guards raised no error. In-memory counter was not saved before callback exception.",
+  "rounded_final_running_losses": {
+    "box_loss": 0.6929,
+    "cls_loss": 0.3967,
+    "dfl_loss": 0.9056
+  },
+  "candidate_finiteness": null,
+  "completed_epochs_with_validation_and_save": 0,
+  "initialization_identity": {
+    "exact_full_state": true,
+    "state_sha256": "0c6de3fc05a0e7abd6835a6d4260f8186864f04c70f31155ef67cf365bc958cc",
+    "maximum_eval_error": 0.0,
+    "eval_tensor_count": 6,
+    "tolerance": {
+      "atol": 1e-06,
+      "rtol": 1e-06
+    },
+    "sample_files": [
+      "validation/images/den-vs-por-0022400371_000937.jpg",
+      "validation/images/phi-vs-uta-0022400433_004505.jpg"
+    ],
+    "sample_tensor_sha256": "996b3a9cce65eb0e1a909a54d45d9c5b27f3bd9fe4372a5a197660ce6f49a503",
+    "trainable_tensors": 72,
+    "frozen_tensors": 55,
+    "optimizer_steps": 0
+  },
+  "elapsed_seconds": 30.899116399988998,
+  "recipe_sha256": "4bbf27c28367bc9145f4b36a7b2b4fe5438fecb3390e54fe024ab1f11d368f3f",
+  "reserved_media_opened": false,
+  "promotion": false
+}

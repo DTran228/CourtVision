@@ -27,10 +27,10 @@ export default function HomeScreen({ onContinue, connection, setConnection, onSe
   useEffect(() => { void refresh(); }, []);
   return (
     <ScrollView contentContainerStyle={styles.content}>
-      <Text style={styles.label}>BASKETBALL PRACTICE</Text>
+      <Text style={styles.label}>BASKETBALL VIDEO ANALYSIS</Text>
       <Text style={styles.title}>CourtVision</Text>
       <Text style={styles.description}>
-        Start with a short video from your practice session.
+        Upload a short basketball clip to see automatic shot candidates.
       </Text>
       <Button title="Get started" onPress={onContinue} color="#b45309" />
       <Text>Computer's LAN URL (phone localhost points to the phone)</Text>
@@ -42,15 +42,12 @@ export default function HomeScreen({ onContinue, connection, setConnection, onSe
       {jobs.filter(j => j.status !== 'succeeded').map(job => <Button key={job.id} title={`${job.status} · ${job.id.slice(0, 8)}`} onPress={() => onJob(job.id)} />)}
       <Text style={styles.label}>SESSION HISTORY</Text>
       {sessions.map(s => <View key={s.id}>
-        <Button title={`Review ${s.id.slice(0, 8)} · revision ${s.revision}`} onPress={() => onSession(s.id)} />
-        <Text>{s.review_summary.makes}/{s.review_summary.candidates} reviewed estimates · {s.review_summary.unknown} unknown · FG% {s.review_summary.fg_percent == null ? 'pending review' : s.review_summary.fg_percent.toFixed(1)}</Text>
+        <Button title={`Analysis ${s.id.slice(0, 8)}`} onPress={() => onSession(s.id)} />
+        <Text>{s.automatic_summary.candidates} AI candidates · {s.automatic_summary.unknown} unknown · final game statistics unavailable</Text>
       </View>)}
-      {sessions.filter(s => s.review_summary.fg_percent != null).length >= 2 && <Text>
-        Recent completed sessions (newest first): {sessions.filter(s => s.review_summary.fg_percent != null).map(s => `${s.review_summary.fg_percent!.toFixed(1)}% (${s.review_summary.makes}/${s.review_summary.candidates})`).join(' → ')}
-      </Text>}
       <Text style={styles.note}>
-        Upload, analyze, then inspect the original clip and correct attempts.
-        Incomplete sessions and unknown outcomes do not contribute a definitive FG%.
+        Upload and view analysis without a required review step. The current model has not been validated
+        for moving-camera games. AI candidate counts are not final game statistics.
       </Text>
     </ScrollView>
   );

@@ -1,0 +1,656 @@
+{
+  "manifest_sha256": "fff877ccfbd522e06c3a11f1a25065f4a21874c5714e66ed171103ddaf627cf8",
+  "settings": {
+    "confidence": 0.25,
+    "image_size": 704,
+    "tracker": "baseline",
+    "recovery": false
+  },
+  "config_sha256": "7d722584999fecaf3f81d8bd159a90321b6067e1bd1790a8870c46b14b6b43ed",
+  "model_sha256": "dfe3534d51bb21024d1a400c37f0c1fbf0c8b96ea9a56a5f3cb5454813bfd641",
+  "code_sha256": "1b851ba92c3a823afcdb7e97148e4cb6c45fef24de7b605b4e2bddcc0e311a4e",
+  "utility_sha256": "8cdbf3c8512833741f27997cd09c24a13faf48308a63f3617df11b1fe998fbfe",
+  "source_manifest": {
+    "source": "sarbagyashakya/basketball-51-dataset",
+    "version": 1,
+    "publisher_license": "Apache 2.0",
+    "metadata_sha256": "b502267b27969f554155b569bedbbd34f03aed068540ef3d63f54cd5adf3eebe",
+    "metadata_pages": {
+      "basketball51-page-10.json": "a3388d50de9001761c2307da3226b138816c2882382dc0e77853c26b8d8a6ef8",
+      "basketball51-page-11.json": "4ed7a84e7bd24731de90cf0ba423c031c6541dbdd3952273dea8c3af4afd6ebe",
+      "basketball51-page-12.json": "9b68c37cd313ddc1694ba63a2b7a3500427ec12880020573182d241db5d997f2",
+      "basketball51-page-13.json": "81eaa7ad1c147141e536fb5a89070cc55d4842720edeaf44c9762b2642ed9ae4",
+      "basketball51-page-14.json": "9eaea29d640ffae26b034aec893966172081237f4b359c8025045a642dbb1102",
+      "basketball51-page-15.json": "8b4a70931965ae6cdae84aba6635ba0507e15e654c1ac073c52733e74e9709d9",
+      "basketball51-page-16.json": "11f556bd8b12fb5dcd89bc21a0275c9d724d75f5f0bf9570d06c15cc99c610e5",
+      "basketball51-page-17.json": "b7456843ceabd6bc1ba071c80a03d26f1d2c1a1a73e656702db63bcfc92c8267",
+      "basketball51-page-18.json": "7ff52dc0019e97cc8c82d67f8cafd0efbcb286468a25885ec633031c44a572b4",
+      "basketball51-page-19.json": "bff3eff6da3adbedde558dda8effe205f974cfe1f054e2a2ff2df685bea14317",
+      "basketball51-page-2.json": "cc283f2bb076d4c3a2345e74ada042fe85c2a61a51c2c19e9490e0b592a66193",
+      "basketball51-page-20.json": "6b3c1e99e4baf8620ed650bf4955f1ba6b211708560df71f710975d68fdffcb4",
+      "basketball51-page-21.json": "77a5e8564a8a4154605ccbf216eb6c05a661a9c17ae9b3de9c08f553d4e4dac6",
+      "basketball51-page-22.json": "fc7028524cc2aa1218f9889f3723eb35d9b4b83e2480560f6b7ca3824550e101",
+      "basketball51-page-23.json": "b06635db59d57e9cc814c8bec4b9ab6be41b403020ca03140c63a5045bb57691",
+      "basketball51-page-24.json": "4a597516d2542c8f26405dc1b14c6a16cc0d86f67bf35aca7a1005e0e54d8218",
+      "basketball51-page-25.json": "3b4ab0112310a63568471258674cdfa3250fef01f1e5f3cc769782867790379b",
+      "basketball51-page-26.json": "419f9c8dd7fd2064bff79751a0dedddea07cd07b8925c6cb70c9a0cf10e36ef9",
+      "basketball51-page-27.json": "2049a28c7d0a6549dfd53186e2ea99d1e1b8fbdeafd034ebda18da2402819609",
+      "basketball51-page-28.json": "d683f58370eefb7c9fa532e31da817aa27245db002355f3b0f717f7510cad38b",
+      "basketball51-page-29.json": "4bcfffdca9f4a39e17c499403f2d1ff858a1d3203d4bc219b6374abb4ee85afc",
+      "basketball51-page-3.json": "7d7853ed8601cf62596055e49ec64705af2cbb2826719ccfd30be0ddae5b1fd5",
+      "basketball51-page-30.json": "9182e3bc804ae81a9877075aa5fcb3771dbdc5b060b96ff6171fc20e7d9fdb78",
+      "basketball51-page-31.json": "85d10a107322b5b4ef54389fad91f7662528a2fb937dbb80eb4b08b98f99a965",
+      "basketball51-page-32.json": "bc47525df9c4a8f9ef4df00d153c562392af9f0688afbac77928d15636ae6b22",
+      "basketball51-page-33.json": "0c067ddf5d800608979932213820d4ae0c945dbc3a8455c45e11359f44a5681f",
+      "basketball51-page-34.json": "cf342ca9891fe1cb30f0514fb1ffd5442661550457efc8bde2311f33a08a8b27",
+      "basketball51-page-35.json": "fc3405cea83ca70dbb4cbef101a87b97a2a685f31c5c5be69850306266c6acbb",
+      "basketball51-page-36.json": "21bbfd2bb05fd4adbaa1e4c01ef27841a9a93a549b5241f0a8465a94dae6e0b5",
+      "basketball51-page-37.json": "df40b4901ccae3782ae1189a42df0bd636edbb4125a48638596cbd8df5695d64",
+      "basketball51-page-4.json": "21084047ecb0921e0357a8348cca62545efca5dadfe2e286991cead04b8c2c4c",
+      "basketball51-page-5.json": "722093f003317f6610881dff1f98a3bf678a1b1516c2bf8db25caf6b63387e96",
+      "basketball51-page-6.json": "adc21e105228562d597a148ed64de52265c59dab4c4e92fe444d91a54f301a02",
+      "basketball51-page-7.json": "9484c5a42c238601d127696947dd503451d24702f884ce2d46367b61d594e21e",
+      "basketball51-page-8.json": "d4cd58cf45ef3dcf2eef131a649790b2b96b353642c55a050acdd5400d0d2f2c",
+      "basketball51-page-9.json": "2de3dc271aa53ef35be3242e23335476a532cad091764234e791901adc78711a",
+      "basketball51-page200.json": "fc51009a49149c2b3e8469acb301c94b786388e8b766796d526dd21ef6c81aea"
+    },
+    "grouping": "Filename vNNN hints only, provisional; no confirmed game/session IDs or held-out split.",
+    "labels": "Exact publisher class names; clip-level only, not human-reviewed contact-window truth.",
+    "selection": "Lexical first <=5MiB file per distinct hint, two hints per class; development sample.",
+    "prior_exclusion": "NSVA HTTP200 VIDEO NOT AVAILABLE placeholder is excluded, not an acquired Basketball-51 clip.",
+    "clips": [
+      {
+        "source_file": "Basketball_51 dataset/2p0/2p0_v108_000437_x264.mp4",
+        "source_class": "2p0",
+        "publisher_label": "Two point miss",
+        "group_hint": "v108",
+        "group_status": "provisional_filename_hint",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2F2p0%2F2p0_v108_000437_x264.mp4?datasetVersionNumber=1",
+        "path": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\2p0_v108_000437_x264.mp4",
+        "advertised_bytes": 637758,
+        "inspection": {
+          "decision": "basketball_footage",
+          "note": "Real broadcast basketball, moving framing and/or cuts; no unavailable-video placeholder observed.",
+          "sheet": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\2p0_v108_000437_x264-inspection.jpg",
+          "sampled_frames": [
+            0,
+            13,
+            26,
+            40,
+            53,
+            66,
+            79,
+            92,
+            105,
+            119,
+            132,
+            145
+          ],
+          "reviewer": "CourtVision engineer agent",
+          "scope": "12 evenly spaced decoded frames inspected for media eligibility only; no contact/outcome ground truth",
+          "sheet_sha256": "b9a0ba9db42c5ca8d5d8c5eab1bc86283d23cf2185e248969297e025554fc8fa"
+        },
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 637758,
+        "sha256": "f7d5100c95c9f3a12271c7e9218265518273d2057c41133851b406cbe476a175",
+        "decode": {
+          "valid": true,
+          "frames": 146,
+          "width": 320,
+          "height": 240
+        }
+      },
+      {
+        "source_file": "Basketball_51 dataset/2p0/2p0_v111_000349_x264.mp4",
+        "source_class": "2p0",
+        "publisher_label": "Two point miss",
+        "group_hint": "v111",
+        "group_status": "provisional_filename_hint",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2F2p0%2F2p0_v111_000349_x264.mp4?datasetVersionNumber=1",
+        "path": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\2p0_v111_000349_x264.mp4",
+        "advertised_bytes": 601103,
+        "inspection": {
+          "decision": "basketball_footage",
+          "note": "Real broadcast basketball, moving framing and/or cuts; no unavailable-video placeholder observed.",
+          "sheet": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\2p0_v111_000349_x264-inspection.jpg",
+          "sampled_frames": [
+            0,
+            16,
+            33,
+            49,
+            65,
+            81,
+            98,
+            114,
+            130,
+            146,
+            163,
+            179
+          ],
+          "reviewer": "CourtVision engineer agent",
+          "scope": "12 evenly spaced decoded frames inspected for media eligibility only; no contact/outcome ground truth",
+          "sheet_sha256": "437fc63cba5c5521a2d480314a4948772125c4f1ab3c574c521180c94aca4e42"
+        },
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 601103,
+        "sha256": "714f2e91b212b9691d14abec3430ffcea4368485b657b0ead6249d56af12b5f1",
+        "decode": {
+          "valid": true,
+          "frames": 180,
+          "width": 320,
+          "height": 240
+        }
+      },
+      {
+        "source_file": "Basketball_51 dataset/2p1/2p1_v108_000340_x264.mp4",
+        "source_class": "2p1",
+        "publisher_label": "Two point make",
+        "group_hint": "v108",
+        "group_status": "provisional_filename_hint",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2F2p1%2F2p1_v108_000340_x264.mp4?datasetVersionNumber=1",
+        "path": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\2p1_v108_000340_x264.mp4",
+        "advertised_bytes": 631360,
+        "inspection": {
+          "decision": "basketball_footage",
+          "note": "Real broadcast basketball, moving framing and/or cuts; no unavailable-video placeholder observed.",
+          "sheet": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\2p1_v108_000340_x264-inspection.jpg",
+          "sampled_frames": [
+            0,
+            13,
+            26,
+            40,
+            53,
+            66,
+            79,
+            92,
+            105,
+            119,
+            132,
+            145
+          ],
+          "reviewer": "CourtVision engineer agent",
+          "scope": "12 evenly spaced decoded frames inspected for media eligibility only; no contact/outcome ground truth",
+          "sheet_sha256": "044a9f4f9a68178518a96abd8d17ca2c3b6826ad5f1c0ee09db12f48468810fc"
+        },
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 631360,
+        "sha256": "e88e706e9efe97e27747c8949520b166d0cf4ee308cfceb90ed5b29adcc7b542",
+        "decode": {
+          "valid": true,
+          "frames": 146,
+          "width": 320,
+          "height": 240
+        }
+      },
+      {
+        "source_file": "Basketball_51 dataset/2p1/2p1_v111_000459_x264.mp4",
+        "source_class": "2p1",
+        "publisher_label": "Two point make",
+        "group_hint": "v111",
+        "group_status": "provisional_filename_hint",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2F2p1%2F2p1_v111_000459_x264.mp4?datasetVersionNumber=1",
+        "path": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\2p1_v111_000459_x264.mp4",
+        "advertised_bytes": 624231,
+        "inspection": {
+          "decision": "basketball_footage",
+          "note": "Real broadcast basketball, moving framing and/or cuts; no unavailable-video placeholder observed.",
+          "sheet": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\2p1_v111_000459_x264-inspection.jpg",
+          "sampled_frames": [
+            0,
+            16,
+            33,
+            49,
+            65,
+            81,
+            98,
+            114,
+            130,
+            146,
+            163,
+            179
+          ],
+          "reviewer": "CourtVision engineer agent",
+          "scope": "12 evenly spaced decoded frames inspected for media eligibility only; no contact/outcome ground truth",
+          "sheet_sha256": "491d2245e2ceab3f6b20822c19930ab8e960e01940c840cc0cc0463b898cdc52"
+        },
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 624231,
+        "sha256": "773b8ed16c1174b53f93ad36cb7be86ca9cd13748fc2e9870a04c352b5981bb3",
+        "decode": {
+          "valid": true,
+          "frames": 180,
+          "width": 320,
+          "height": 240
+        }
+      },
+      {
+        "source_file": "Basketball_51 dataset/3p0/3p0_v108_000322_x264.mp4",
+        "source_class": "3p0",
+        "publisher_label": "Three point miss",
+        "group_hint": "v108",
+        "group_status": "provisional_filename_hint",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2F3p0%2F3p0_v108_000322_x264.mp4?datasetVersionNumber=1",
+        "path": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\3p0_v108_000322_x264.mp4",
+        "advertised_bytes": 627873,
+        "inspection": {
+          "decision": "basketball_footage",
+          "note": "Real broadcast basketball, moving framing and/or cuts; no unavailable-video placeholder observed.",
+          "sheet": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\3p0_v108_000322_x264-inspection.jpg",
+          "sampled_frames": [
+            0,
+            13,
+            26,
+            40,
+            53,
+            66,
+            79,
+            92,
+            105,
+            119,
+            132,
+            145
+          ],
+          "reviewer": "CourtVision engineer agent",
+          "scope": "12 evenly spaced decoded frames inspected for media eligibility only; no contact/outcome ground truth",
+          "sheet_sha256": "4107b760eedd4649149a8ce34ea5844f5858c82a198a0269ca5c3b8a1c17f8cd"
+        },
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 627873,
+        "sha256": "1c4654dab5cc7d4e202d012a32615ca6af4345157d59443e624880e8cbb1ef93",
+        "decode": {
+          "valid": true,
+          "frames": 146,
+          "width": 320,
+          "height": 240
+        }
+      },
+      {
+        "source_file": "Basketball_51 dataset/3p0/3p0_v111_000251_x264.mp4",
+        "source_class": "3p0",
+        "publisher_label": "Three point miss",
+        "group_hint": "v111",
+        "group_status": "provisional_filename_hint",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2F3p0%2F3p0_v111_000251_x264.mp4?datasetVersionNumber=1",
+        "path": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\3p0_v111_000251_x264.mp4",
+        "advertised_bytes": 616258,
+        "inspection": {
+          "decision": "basketball_footage",
+          "note": "Real broadcast basketball, moving framing and/or cuts; no unavailable-video placeholder observed.",
+          "sheet": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\3p0_v111_000251_x264-inspection.jpg",
+          "sampled_frames": [
+            0,
+            16,
+            33,
+            49,
+            65,
+            81,
+            98,
+            114,
+            130,
+            146,
+            163,
+            179
+          ],
+          "reviewer": "CourtVision engineer agent",
+          "scope": "12 evenly spaced decoded frames inspected for media eligibility only; no contact/outcome ground truth",
+          "sheet_sha256": "c81718763a4db84e8d691a348bd834337f91748bab4cc179df08c9684dd140cb"
+        },
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 616258,
+        "sha256": "a73f2a4a44ebcf25bcfc5af37c41f13089f4c44b7afd2056fa91d071bee4cfe8",
+        "decode": {
+          "valid": true,
+          "frames": 180,
+          "width": 320,
+          "height": 240
+        }
+      },
+      {
+        "source_file": "Basketball_51 dataset/3p1/3p1_v108_001141_x264.mp4",
+        "source_class": "3p1",
+        "publisher_label": "Three point make",
+        "group_hint": "v108",
+        "group_status": "provisional_filename_hint",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2F3p1%2F3p1_v108_001141_x264.mp4?datasetVersionNumber=1",
+        "path": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\3p1_v108_001141_x264.mp4",
+        "advertised_bytes": 627042,
+        "inspection": {
+          "decision": "basketball_footage",
+          "note": "Real broadcast basketball, moving framing and/or cuts; no unavailable-video placeholder observed.",
+          "sheet": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\3p1_v108_001141_x264-inspection.jpg",
+          "sampled_frames": [
+            0,
+            13,
+            26,
+            40,
+            53,
+            66,
+            79,
+            92,
+            105,
+            119,
+            132,
+            145
+          ],
+          "reviewer": "CourtVision engineer agent",
+          "scope": "12 evenly spaced decoded frames inspected for media eligibility only; no contact/outcome ground truth",
+          "sheet_sha256": "ccc703b113996598334143a94153577302741b5dabac0c67ac6bc145dddfb62f"
+        },
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 627042,
+        "sha256": "c34e40e6cc8a2f67a6e8cbb59c660aa98a930242faa91c29cd620a0bcce3b95a",
+        "decode": {
+          "valid": true,
+          "frames": 146,
+          "width": 320,
+          "height": 240
+        }
+      },
+      {
+        "source_file": "Basketball_51 dataset/3p1/3p1_v111_000323_x264.mp4",
+        "source_class": "3p1",
+        "publisher_label": "Three point make",
+        "group_hint": "v111",
+        "group_status": "provisional_filename_hint",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2F3p1%2F3p1_v111_000323_x264.mp4?datasetVersionNumber=1",
+        "path": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\3p1_v111_000323_x264.mp4",
+        "advertised_bytes": 609340,
+        "inspection": {
+          "decision": "basketball_footage",
+          "note": "Real broadcast basketball, moving framing and/or cuts; no unavailable-video placeholder observed.",
+          "sheet": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\3p1_v111_000323_x264-inspection.jpg",
+          "sampled_frames": [
+            0,
+            16,
+            33,
+            49,
+            65,
+            81,
+            98,
+            114,
+            130,
+            146,
+            163,
+            179
+          ],
+          "reviewer": "CourtVision engineer agent",
+          "scope": "12 evenly spaced decoded frames inspected for media eligibility only; no contact/outcome ground truth",
+          "sheet_sha256": "1d0347677c2c8b491739df55620c356da6254818e5233c184cfcd03ac1ea8131"
+        },
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 609340,
+        "sha256": "15b5d83ca383b0cc8f5eee5f095806a6b4fd4dcea1556c9a729315fe9c76596c",
+        "decode": {
+          "valid": true,
+          "frames": 180,
+          "width": 320,
+          "height": 240
+        }
+      },
+      {
+        "source_file": "Basketball_51 dataset/ft0/ft0_v108_002649_x264.mp4",
+        "source_class": "ft0",
+        "publisher_label": "Free throw miss",
+        "group_hint": "v108",
+        "group_status": "provisional_filename_hint",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2Fft0%2Fft0_v108_002649_x264.mp4?datasetVersionNumber=1",
+        "path": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\ft0_v108_002649_x264.mp4",
+        "advertised_bytes": 598365,
+        "inspection": {
+          "decision": "basketball_footage",
+          "note": "Real broadcast basketball, moving framing and/or cuts; no unavailable-video placeholder observed.",
+          "sheet": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\ft0_v108_002649_x264-inspection.jpg",
+          "sampled_frames": [
+            0,
+            13,
+            26,
+            40,
+            53,
+            66,
+            79,
+            92,
+            105,
+            119,
+            132,
+            145
+          ],
+          "reviewer": "CourtVision engineer agent",
+          "scope": "12 evenly spaced decoded frames inspected for media eligibility only; no contact/outcome ground truth",
+          "sheet_sha256": "bbf442241e241b031280cf319e446018b213d3fa8bbf376aea83d58411961f3a"
+        },
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 598365,
+        "sha256": "7687f52d154299bf8c772ee060d307feb2026ea568555e18a30696532a70d0d7",
+        "decode": {
+          "valid": true,
+          "frames": 146,
+          "width": 320,
+          "height": 240
+        }
+      },
+      {
+        "source_file": "Basketball_51 dataset/ft0/ft0_v111_001758_x264.mp4",
+        "source_class": "ft0",
+        "publisher_label": "Free throw miss",
+        "group_hint": "v111",
+        "group_status": "provisional_filename_hint",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2Fft0%2Fft0_v111_001758_x264.mp4?datasetVersionNumber=1",
+        "path": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\ft0_v111_001758_x264.mp4",
+        "advertised_bytes": 609073,
+        "inspection": {
+          "decision": "basketball_footage",
+          "note": "Real broadcast basketball, moving framing and/or cuts; no unavailable-video placeholder observed.",
+          "sheet": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\ft0_v111_001758_x264-inspection.jpg",
+          "sampled_frames": [
+            0,
+            16,
+            33,
+            49,
+            65,
+            81,
+            98,
+            114,
+            130,
+            146,
+            163,
+            179
+          ],
+          "reviewer": "CourtVision engineer agent",
+          "scope": "12 evenly spaced decoded frames inspected for media eligibility only; no contact/outcome ground truth",
+          "sheet_sha256": "2b71770550d90a88bd4cf08acc3cbb425d1de8792db75ab4eb3266266710ffa7"
+        },
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 609073,
+        "sha256": "2a3900b40b2cc8538070e493821bb4d76b32d46c244ef56a9c90e405e04793d4",
+        "decode": {
+          "valid": true,
+          "frames": 180,
+          "width": 320,
+          "height": 240
+        }
+      },
+      {
+        "source_file": "Basketball_51 dataset/ft1/ft1_v108_000302_x264.mp4",
+        "source_class": "ft1",
+        "publisher_label": "Free throw make",
+        "group_hint": "v108",
+        "group_status": "provisional_filename_hint",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2Fft1%2Fft1_v108_000302_x264.mp4?datasetVersionNumber=1",
+        "path": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\ft1_v108_000302_x264.mp4",
+        "advertised_bytes": 627082,
+        "inspection": {
+          "decision": "basketball_footage",
+          "note": "Real broadcast basketball, moving framing and/or cuts; no unavailable-video placeholder observed.",
+          "sheet": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\ft1_v108_000302_x264-inspection.jpg",
+          "sampled_frames": [
+            0,
+            13,
+            26,
+            40,
+            53,
+            66,
+            79,
+            92,
+            105,
+            119,
+            132,
+            145
+          ],
+          "reviewer": "CourtVision engineer agent",
+          "scope": "12 evenly spaced decoded frames inspected for media eligibility only; no contact/outcome ground truth",
+          "sheet_sha256": "d7263c4f86d1b8efd99e41c266ecf7600f7efc3c4e3b1f5b1777c933bd052c80"
+        },
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 627082,
+        "sha256": "eb7eab17f47d3d10e06334c095ef738f2a7a29a6472abbac394734ad275cc83b",
+        "decode": {
+          "valid": true,
+          "frames": 146,
+          "width": 320,
+          "height": 240
+        }
+      },
+      {
+        "source_file": "Basketball_51 dataset/ft1/ft1_v111_000411_x264.mp4",
+        "source_class": "ft1",
+        "publisher_label": "Free throw make",
+        "group_hint": "v111",
+        "group_status": "provisional_filename_hint",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sarbagyashakya/basketball-51-dataset/Basketball_51%20dataset%2Fft1%2Fft1_v111_000411_x264.mp4?datasetVersionNumber=1",
+        "path": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\ft1_v111_000411_x264.mp4",
+        "advertised_bytes": 601132,
+        "inspection": {
+          "decision": "basketball_footage",
+          "note": "Real broadcast basketball, moving framing and/or cuts; no unavailable-video placeholder observed.",
+          "sheet": "C:\\dev\\CourtVision\\data\\game-baseline-v2\\ft1_v111_000411_x264-inspection.jpg",
+          "sampled_frames": [
+            0,
+            16,
+            33,
+            49,
+            65,
+            81,
+            98,
+            114,
+            130,
+            146,
+            163,
+            179
+          ],
+          "reviewer": "CourtVision engineer agent",
+          "scope": "12 evenly spaced decoded frames inspected for media eligibility only; no contact/outcome ground truth",
+          "sheet_sha256": "e88fedde0694793475b18b0fee90d2da424378189e8efccd7127a29013b1d41e"
+        },
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 601132,
+        "sha256": "4668a33b65f279052f8b8d6518c615def9842d871534f0f05bfca2993027d86d",
+        "decode": {
+          "valid": true,
+          "frames": 180,
+          "width": 320,
+          "height": 240
+        }
+      }
+    ],
+    "raw_transfer_bytes": 7410617,
+    "uninspected_manifest_sha256": "2a17472bebd7266d9e45878fccae97937fa198ee2153f9e2863752be3fbcad3f"
+  },
+  "clips": [
+    {
+      "index": 0,
+      "source_file": "Basketball_51 dataset/2p0/2p0_v108_000437_x264.mp4",
+      "status": "failed",
+      "reason": "RuntimeError: Could not determine home directory.",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\dev\\CourtVision\\tools\\game_baseline.py\", line 216, in run\n    result = analyze_video(path, settings, target)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\cv\\src\\pipeline.py\", line 69, in analyze_video\n    from cv.src.detector import Detector\n  File \"C:\\dev\\CourtVision\\cv\\src\\detector.py\", line 5, in <module>\n    from ultralytics import YOLO\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\__init__.py\", line 14, in <module>\n    from ultralytics.utils import ASSETS, SETTINGS\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 1013, in <module>\n    USER_CONFIG_DIR = get_user_config_dir()  # Ultralytics settings dir\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 971, in get_user_config_dir\n    p = Path.home() / \"AppData\" / \"Roaming\" / sub_dir\n        ^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1202, in home\n    return cls(\"~\").expanduser()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1406, in expanduser\n    raise RuntimeError(\"Could not determine home directory.\")\nRuntimeError: Could not determine home directory.\n"
+    },
+    {
+      "index": 1,
+      "source_file": "Basketball_51 dataset/2p0/2p0_v111_000349_x264.mp4",
+      "status": "failed",
+      "reason": "RuntimeError: Could not determine home directory.",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\dev\\CourtVision\\tools\\game_baseline.py\", line 216, in run\n    result = analyze_video(path, settings, target)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\cv\\src\\pipeline.py\", line 69, in analyze_video\n    from cv.src.detector import Detector\n  File \"C:\\dev\\CourtVision\\cv\\src\\detector.py\", line 5, in <module>\n    from ultralytics import YOLO\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\__init__.py\", line 14, in <module>\n    from ultralytics.utils import ASSETS, SETTINGS\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 1013, in <module>\n    USER_CONFIG_DIR = get_user_config_dir()  # Ultralytics settings dir\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 971, in get_user_config_dir\n    p = Path.home() / \"AppData\" / \"Roaming\" / sub_dir\n        ^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1202, in home\n    return cls(\"~\").expanduser()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1406, in expanduser\n    raise RuntimeError(\"Could not determine home directory.\")\nRuntimeError: Could not determine home directory.\n"
+    },
+    {
+      "index": 2,
+      "source_file": "Basketball_51 dataset/2p1/2p1_v108_000340_x264.mp4",
+      "status": "failed",
+      "reason": "RuntimeError: Could not determine home directory.",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\dev\\CourtVision\\tools\\game_baseline.py\", line 216, in run\n    result = analyze_video(path, settings, target)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\cv\\src\\pipeline.py\", line 69, in analyze_video\n    from cv.src.detector import Detector\n  File \"C:\\dev\\CourtVision\\cv\\src\\detector.py\", line 5, in <module>\n    from ultralytics import YOLO\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\__init__.py\", line 14, in <module>\n    from ultralytics.utils import ASSETS, SETTINGS\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 1013, in <module>\n    USER_CONFIG_DIR = get_user_config_dir()  # Ultralytics settings dir\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 971, in get_user_config_dir\n    p = Path.home() / \"AppData\" / \"Roaming\" / sub_dir\n        ^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1202, in home\n    return cls(\"~\").expanduser()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1406, in expanduser\n    raise RuntimeError(\"Could not determine home directory.\")\nRuntimeError: Could not determine home directory.\n"
+    },
+    {
+      "index": 3,
+      "source_file": "Basketball_51 dataset/2p1/2p1_v111_000459_x264.mp4",
+      "status": "failed",
+      "reason": "RuntimeError: Could not determine home directory.",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\dev\\CourtVision\\tools\\game_baseline.py\", line 216, in run\n    result = analyze_video(path, settings, target)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\cv\\src\\pipeline.py\", line 69, in analyze_video\n    from cv.src.detector import Detector\n  File \"C:\\dev\\CourtVision\\cv\\src\\detector.py\", line 5, in <module>\n    from ultralytics import YOLO\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\__init__.py\", line 14, in <module>\n    from ultralytics.utils import ASSETS, SETTINGS\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 1013, in <module>\n    USER_CONFIG_DIR = get_user_config_dir()  # Ultralytics settings dir\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 971, in get_user_config_dir\n    p = Path.home() / \"AppData\" / \"Roaming\" / sub_dir\n        ^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1202, in home\n    return cls(\"~\").expanduser()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1406, in expanduser\n    raise RuntimeError(\"Could not determine home directory.\")\nRuntimeError: Could not determine home directory.\n"
+    },
+    {
+      "index": 4,
+      "source_file": "Basketball_51 dataset/3p0/3p0_v108_000322_x264.mp4",
+      "status": "failed",
+      "reason": "RuntimeError: Could not determine home directory.",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\dev\\CourtVision\\tools\\game_baseline.py\", line 216, in run\n    result = analyze_video(path, settings, target)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\cv\\src\\pipeline.py\", line 69, in analyze_video\n    from cv.src.detector import Detector\n  File \"C:\\dev\\CourtVision\\cv\\src\\detector.py\", line 5, in <module>\n    from ultralytics import YOLO\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\__init__.py\", line 14, in <module>\n    from ultralytics.utils import ASSETS, SETTINGS\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 1013, in <module>\n    USER_CONFIG_DIR = get_user_config_dir()  # Ultralytics settings dir\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 971, in get_user_config_dir\n    p = Path.home() / \"AppData\" / \"Roaming\" / sub_dir\n        ^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1202, in home\n    return cls(\"~\").expanduser()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1406, in expanduser\n    raise RuntimeError(\"Could not determine home directory.\")\nRuntimeError: Could not determine home directory.\n"
+    },
+    {
+      "index": 5,
+      "source_file": "Basketball_51 dataset/3p0/3p0_v111_000251_x264.mp4",
+      "status": "failed",
+      "reason": "RuntimeError: Could not determine home directory.",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\dev\\CourtVision\\tools\\game_baseline.py\", line 216, in run\n    result = analyze_video(path, settings, target)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\cv\\src\\pipeline.py\", line 69, in analyze_video\n    from cv.src.detector import Detector\n  File \"C:\\dev\\CourtVision\\cv\\src\\detector.py\", line 5, in <module>\n    from ultralytics import YOLO\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\__init__.py\", line 14, in <module>\n    from ultralytics.utils import ASSETS, SETTINGS\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 1013, in <module>\n    USER_CONFIG_DIR = get_user_config_dir()  # Ultralytics settings dir\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 971, in get_user_config_dir\n    p = Path.home() / \"AppData\" / \"Roaming\" / sub_dir\n        ^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1202, in home\n    return cls(\"~\").expanduser()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1406, in expanduser\n    raise RuntimeError(\"Could not determine home directory.\")\nRuntimeError: Could not determine home directory.\n"
+    },
+    {
+      "index": 6,
+      "source_file": "Basketball_51 dataset/3p1/3p1_v108_001141_x264.mp4",
+      "status": "failed",
+      "reason": "RuntimeError: Could not determine home directory.",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\dev\\CourtVision\\tools\\game_baseline.py\", line 216, in run\n    result = analyze_video(path, settings, target)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\cv\\src\\pipeline.py\", line 69, in analyze_video\n    from cv.src.detector import Detector\n  File \"C:\\dev\\CourtVision\\cv\\src\\detector.py\", line 5, in <module>\n    from ultralytics import YOLO\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\__init__.py\", line 14, in <module>\n    from ultralytics.utils import ASSETS, SETTINGS\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 1013, in <module>\n    USER_CONFIG_DIR = get_user_config_dir()  # Ultralytics settings dir\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 971, in get_user_config_dir\n    p = Path.home() / \"AppData\" / \"Roaming\" / sub_dir\n        ^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1202, in home\n    return cls(\"~\").expanduser()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1406, in expanduser\n    raise RuntimeError(\"Could not determine home directory.\")\nRuntimeError: Could not determine home directory.\n"
+    },
+    {
+      "index": 7,
+      "source_file": "Basketball_51 dataset/3p1/3p1_v111_000323_x264.mp4",
+      "status": "failed",
+      "reason": "RuntimeError: Could not determine home directory.",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\dev\\CourtVision\\tools\\game_baseline.py\", line 216, in run\n    result = analyze_video(path, settings, target)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\cv\\src\\pipeline.py\", line 69, in analyze_video\n    from cv.src.detector import Detector\n  File \"C:\\dev\\CourtVision\\cv\\src\\detector.py\", line 5, in <module>\n    from ultralytics import YOLO\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\__init__.py\", line 14, in <module>\n    from ultralytics.utils import ASSETS, SETTINGS\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 1013, in <module>\n    USER_CONFIG_DIR = get_user_config_dir()  # Ultralytics settings dir\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 971, in get_user_config_dir\n    p = Path.home() / \"AppData\" / \"Roaming\" / sub_dir\n        ^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1202, in home\n    return cls(\"~\").expanduser()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1406, in expanduser\n    raise RuntimeError(\"Could not determine home directory.\")\nRuntimeError: Could not determine home directory.\n"
+    },
+    {
+      "index": 8,
+      "source_file": "Basketball_51 dataset/ft0/ft0_v108_002649_x264.mp4",
+      "status": "failed",
+      "reason": "RuntimeError: Could not determine home directory.",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\dev\\CourtVision\\tools\\game_baseline.py\", line 216, in run\n    result = analyze_video(path, settings, target)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\cv\\src\\pipeline.py\", line 69, in analyze_video\n    from cv.src.detector import Detector\n  File \"C:\\dev\\CourtVision\\cv\\src\\detector.py\", line 5, in <module>\n    from ultralytics import YOLO\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\__init__.py\", line 14, in <module>\n    from ultralytics.utils import ASSETS, SETTINGS\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 1013, in <module>\n    USER_CONFIG_DIR = get_user_config_dir()  # Ultralytics settings dir\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 971, in get_user_config_dir\n    p = Path.home() / \"AppData\" / \"Roaming\" / sub_dir\n        ^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1202, in home\n    return cls(\"~\").expanduser()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1406, in expanduser\n    raise RuntimeError(\"Could not determine home directory.\")\nRuntimeError: Could not determine home directory.\n"
+    },
+    {
+      "index": 9,
+      "source_file": "Basketball_51 dataset/ft0/ft0_v111_001758_x264.mp4",
+      "status": "failed",
+      "reason": "RuntimeError: Could not determine home directory.",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\dev\\CourtVision\\tools\\game_baseline.py\", line 216, in run\n    result = analyze_video(path, settings, target)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\cv\\src\\pipeline.py\", line 69, in analyze_video\n    from cv.src.detector import Detector\n  File \"C:\\dev\\CourtVision\\cv\\src\\detector.py\", line 5, in <module>\n    from ultralytics import YOLO\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\__init__.py\", line 14, in <module>\n    from ultralytics.utils import ASSETS, SETTINGS\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 1013, in <module>\n    USER_CONFIG_DIR = get_user_config_dir()  # Ultralytics settings dir\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 971, in get_user_config_dir\n    p = Path.home() / \"AppData\" / \"Roaming\" / sub_dir\n        ^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1202, in home\n    return cls(\"~\").expanduser()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1406, in expanduser\n    raise RuntimeError(\"Could not determine home directory.\")\nRuntimeError: Could not determine home directory.\n"
+    },
+    {
+      "index": 10,
+      "source_file": "Basketball_51 dataset/ft1/ft1_v108_000302_x264.mp4",
+      "status": "failed",
+      "reason": "RuntimeError: Could not determine home directory.",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\dev\\CourtVision\\tools\\game_baseline.py\", line 216, in run\n    result = analyze_video(path, settings, target)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\cv\\src\\pipeline.py\", line 69, in analyze_video\n    from cv.src.detector import Detector\n  File \"C:\\dev\\CourtVision\\cv\\src\\detector.py\", line 5, in <module>\n    from ultralytics import YOLO\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\__init__.py\", line 14, in <module>\n    from ultralytics.utils import ASSETS, SETTINGS\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 1013, in <module>\n    USER_CONFIG_DIR = get_user_config_dir()  # Ultralytics settings dir\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 971, in get_user_config_dir\n    p = Path.home() / \"AppData\" / \"Roaming\" / sub_dir\n        ^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1202, in home\n    return cls(\"~\").expanduser()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1406, in expanduser\n    raise RuntimeError(\"Could not determine home directory.\")\nRuntimeError: Could not determine home directory.\n"
+    },
+    {
+      "index": 11,
+      "source_file": "Basketball_51 dataset/ft1/ft1_v111_000411_x264.mp4",
+      "status": "failed",
+      "reason": "RuntimeError: Could not determine home directory.",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\dev\\CourtVision\\tools\\game_baseline.py\", line 216, in run\n    result = analyze_video(path, settings, target)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\cv\\src\\pipeline.py\", line 69, in analyze_video\n    from cv.src.detector import Detector\n  File \"C:\\dev\\CourtVision\\cv\\src\\detector.py\", line 5, in <module>\n    from ultralytics import YOLO\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\__init__.py\", line 14, in <module>\n    from ultralytics.utils import ASSETS, SETTINGS\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 1013, in <module>\n    USER_CONFIG_DIR = get_user_config_dir()  # Ultralytics settings dir\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\dev\\CourtVision\\.venv\\Lib\\site-packages\\ultralytics\\utils\\__init__.py\", line 971, in get_user_config_dir\n    p = Path.home() / \"AppData\" / \"Roaming\" / sub_dir\n        ^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1202, in home\n    return cls(\"~\").expanduser()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Duc Tran\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1406, in expanduser\n    raise RuntimeError(\"Could not determine home directory.\")\nRuntimeError: Could not determine home directory.\n"
+    }
+  ]
+}

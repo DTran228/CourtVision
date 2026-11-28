@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-27T09:30:57.6408264Z",
+  "session_id": "fd7fc5e7-e983-4edf-b8db-a61f13afdff0",
+  "revision": 0,
+  "automatic_status": "not_qualified",
+  "requires_user_review": false,
+  "final_statistics": null,
+  "candidate_summary": {
+    "candidates": 2,
+    "makes": 0,
+    "misses": 0,
+    "unknown": 2,
+    "review_complete": false,
+    "fg_percent": null
+  },
+  "history_count": 1,
+  "authenticated_media_range_status": 206,
+  "unauthenticated_history_status": 401,
+  "scope": "Host staging API/media only; no new native screen or model-accuracy acceptance"
+}

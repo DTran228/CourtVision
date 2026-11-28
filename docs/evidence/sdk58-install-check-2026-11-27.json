@@ -1,0 +1,10 @@
+{
+  "args": [
+    "install",
+    "--check",
+    "--no-agent-skills"
+  ],
+  "exitCode": 0,
+  "stdout": "Dependencies are up to date\n",
+  "stderr": "(node:36984) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n"
+}

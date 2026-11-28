@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "run_id": "2fee0b83-83a3-4873-998e-0ad841bce1cc",
+  "complete": true,
+  "artifacts": {
+    "detections.jsonl": "85045d8a7052dc8e8785eea42171d3b75f0711de2778a58b7d967b65c601cc62",
+    "media.json": "5b91efae8a25221b709ed05bfbdb2bde85d4995ca212cdc5899505a448719d5c",
+    "result.json": "065c164493d96dc1286621993186d3cc8ccafb8a1b10d9d91b52daab5ddaf72b",
+    "scenes.jsonl": "1a5ca1f0a8afefa5b22271973426dbb3b5ef3c378593c5457c53b9867438f7b3",
+    "states.jsonl": "4ea9337abcb18ab2bfc2e745b564af0dfd09227681a2e6ba60ac0642124934f8",
+    "tracks.jsonl": "8429d2c2aa443f34a8b2e27b38ce38d6bd5accded8b77def9f2d20389b1f37a1"
+  }
+}

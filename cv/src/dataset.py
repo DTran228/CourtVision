@@ -31,6 +31,8 @@ def validate_dataset(rows):
         duration = row["duration_seconds"]
         if not finite(duration) or duration <= 0:
             raise ValueError("Invalid duration")
+        if type(row["fully_reviewed"]) is not bool:
+            raise ValueError("fully_reviewed must be a boolean")
         intervals = row["reviewed_intervals"]
         for start, end in intervals:
             if not finite(start) or not finite(end) or not 0 <= start < end <= duration:
@@ -96,6 +98,10 @@ def score_clip(label, events):
     minutes = sum(b-a for a, b in label["reviewed_intervals"]) / 60
     correct = confusion["made"]["made"] + confusion["missed"]["missed"]
     known = sum(a["outcome"] != "unknown" for a in attempts)
+    resolved = sum(e["outcome"] != "unknown" for e in in_scope)
+    unverifiable = confusion["unknown"]["made"] + confusion["unknown"]["missed"]
+    resolved_fp = sum(e["outcome"] != "unknown" for i, e in enumerate(in_scope) if i not in used_events)
+    reviewed_seconds = minutes * 60
     return {"video_sha256": label["video_sha256"], "recording_session_id": label["recording_session_id"],
             "tp": tp, "fp": fp, "fn": fn, "labeled_attempts": len(attempts), "known_outcomes": known,
             "predictions_in_reviewed_intervals": len(in_scope), "predictions_excluded": len(events)-len(in_scope),
@@ -106,6 +112,16 @@ def score_clip(label, events):
             "correct_over_known_outcomes": correct/known if known else None,
             "unknown_predictions": sum(e["outcome"] == "unknown" for e in in_scope),
             "unknown_rate": sum(e["outcome"] == "unknown" for e in in_scope)/len(in_scope) if in_scope else None,
+            # A confident duplicate/phantom is still a bad decision. Do not score
+            # only matched shots, which would hide these errors. Unknown truth
+            # cannot verify a decision and remains explicit in the denominator.
+            "resolved_predictions": resolved, "resolved_false_positives": resolved_fp,
+            "unverifiable_resolved_predictions": unverifiable,
+            "verified_resolved_precision": correct/resolved if resolved else None,
+            "resolved_attempt_coverage": sum(confusion[a][b] for a in confusion for b in ("made", "missed"))/len(attempts) if attempts else None,
+            "prediction_resolution_rate": resolved/len(in_scope) if in_scope else None,
+            "reviewed_seconds": reviewed_seconds, "duration_seconds": label["duration_seconds"],
+            "reviewed_fraction": reviewed_seconds/label["duration_seconds"],
             "false_positives_per_minute": fp/minutes if minutes and label["fully_reviewed"] else None,
             "reviewed_minutes": minutes, "fully_reviewed": label["fully_reviewed"],
             "count_error": len(in_scope)-len(attempts), "matches": matches,
@@ -116,7 +132,7 @@ def score_clip(label, events):
 def summarize(scores):
     sums = Counter()
     for s in scores:
-        for k in ("tp", "fp", "fn", "labeled_attempts", "known_outcomes", "correctly_detected_and_classified", "unknown_predictions", "predictions_in_reviewed_intervals"):
+        for k in ("tp", "fp", "fn", "labeled_attempts", "known_outcomes", "correctly_detected_and_classified", "unknown_predictions", "predictions_in_reviewed_intervals", "resolved_predictions", "resolved_false_positives", "unverifiable_resolved_predictions"):
             sums[k] += s[k]
     tp, fp, fn = (sums[k] for k in ("tp", "fp", "fn"))
     attempts, predictions = sums["labeled_attempts"], sums["predictions_in_reviewed_intervals"]
@@ -128,6 +144,11 @@ def summarize(scores):
             "f1": 2*tp/(2*tp+fp+fn) if 2*tp+fp+fn else None,
             "correct_over_all_labeled": sums["correctly_detected_and_classified"]/attempts if attempts else None,
             "unknown_rate": sums["unknown_predictions"]/predictions if predictions else None,
+            "verified_resolved_precision": sums["correctly_detected_and_classified"]/sums["resolved_predictions"] if sums["resolved_predictions"] else None,
+            "prediction_resolution_rate": sums["resolved_predictions"]/predictions if predictions else None,
+            "resolved_attempt_coverage": sum(sum(s["confusion"][a][b] for a in s["confusion"] for b in ("made", "missed")) for s in scores)/attempts if attempts else None,
+            "reviewed_fraction": sum(s["reviewed_seconds"] for s in scores)/sum(s["duration_seconds"] for s in scores) if scores else None,
+            "fully_reviewed_clips": sum(s["fully_reviewed"] for s in scores),
             "count_error_by_recording_session": dict(session_errors)}
 
 

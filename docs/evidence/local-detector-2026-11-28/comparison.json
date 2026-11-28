@@ -1,0 +1,512 @@
+{
+  "models": {
+    "shipped": {
+      "weights_sha256": "dfe3534d51bb21024d1a400c37f0c1fbf0c8b96ea9a56a5f3cb5454813bfd641",
+      "per_class": [
+        {
+          "Class": "basketball",
+          "Images": 25,
+          "Instances": 25,
+          "Box-P": 0.594177915,
+          "Box-R": 0.468938038,
+          "Box-F1": 0.524181064,
+          "mAP50": 0.573755302,
+          "mAP75": 0.025299539,
+          "mAP50-95": 0.163813473
+        },
+        {
+          "Class": "hoop",
+          "Images": 28,
+          "Instances": 28,
+          "Box-P": 0.967286982,
+          "Box-R": 0.964285714,
+          "Box-F1": 0.965784017,
+          "mAP50": 0.965,
+          "mAP75": 0.481801347,
+          "mAP50-95": 0.476731061
+        }
+      ],
+      "aggregate": {
+        "metrics/precision(B)": 0.7807324485697829,
+        "metrics/recall(B)": 0.716611876168415,
+        "metrics/mAP50(B)": 0.7693776508373695,
+        "metrics/mAP50-95(B)": 0.32027226663430125,
+        "fitness": 0.32027226663430125
+      }
+    },
+    "candidate": {
+      "weights_sha256": "ca89d0fc323460300c2369ab7d81bd448c260f02a66dfac7891aa4b635779145",
+      "per_class": [
+        {
+          "Class": "basketball",
+          "Images": 25,
+          "Instances": 25,
+          "Box-P": 0.470394457,
+          "Box-R": 0.52,
+          "Box-F1": 0.493954941,
+          "mAP50": 0.468908085,
+          "mAP75": 0.113527564,
+          "mAP50-95": 0.210622992
+        },
+        {
+          "Class": "hoop",
+          "Images": 28,
+          "Instances": 28,
+          "Box-P": 0.91071901,
+          "Box-R": 0.821428571,
+          "Box-F1": 0.863772375,
+          "mAP50": 0.913043365,
+          "mAP75": 0.376233854,
+          "mAP50-95": 0.419144397
+        }
+      ],
+      "aggregate": {
+        "metrics/precision(B)": 0.6905567333403153,
+        "metrics/recall(B)": 0.6707142857142857,
+        "metrics/mAP50(B)": 0.6909757250594448,
+        "metrics/mAP50-95(B)": 0.3148836947777055,
+        "fitness": 0.3148836947777055
+      }
+    }
+  },
+  "validation_batches": {
+    "shipped": [
+      {
+        "files": [
+          "bkn-vs-det-0022400861_000000.jpg",
+          "bkn-vs-det-0022400861_000002.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "75925e2053e9f140b3b45a40a1766a692b3581ff9ad0e715b8d54d4a39858e07"
+      },
+      {
+        "files": [
+          "bkn-vs-det-0022400861_000013.jpg",
+          "bkn-vs-det-0022400861_000024.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "47b3d214fe99b8c67522200d5bff7bf2d252e8a298f478132811d9c6488d9cad"
+      },
+      {
+        "files": [
+          "den-vs-por-0022400371_000903.jpg",
+          "den-vs-por-0022400371_000937.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "b764d3766249358b68471115788f873434d82692cea3ed1656a29c6f3a19e5f3"
+      },
+      {
+        "files": [
+          "den-vs-por-0022400371_000939.jpg",
+          "den-vs-por-0022400371_000962.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "c596e9d3a0bd76eb77c431774e25a643f43b4e02748fc010babc34ba2b0a405c"
+      },
+      {
+        "files": [
+          "mia-vs-det-0022401221_002425.jpg",
+          "mia-vs-det-0022401221_002451.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "51277dc35168b9abac28842a3b1120923d70f12d7121de701ab4581dd1e2a822"
+      },
+      {
+        "files": [
+          "mia-vs-det-0022401221_002464.jpg",
+          "mil-vs-okc-0062400001_002900.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "c602692ca3b7a7e3bf76a574cef6cb7b38b71aca2bac0f1bcd22329efd0a32fd"
+      },
+      {
+        "files": [
+          "mil-vs-okc-0062400001_002901.jpg",
+          "mil-vs-okc-0062400001_002924.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "44f2857caf0a87ac20afd304ad1a5db533d46ce2383984323df47a566341b1e4"
+      },
+      {
+        "files": [
+          "min-vs-den-0022400952_003004.jpg",
+          "min-vs-den-0022400952_003060.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "182d80e7ea8ae30bbf1f65272cb9407c8df68d6df418bf119312bde93e063798"
+      },
+      {
+        "files": [
+          "min-vs-den-0022400952_003083.jpg",
+          "min-vs-phx-0022400873_003128.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "29e37875725f65bd3d7e5d4bcf57d2496873f2f93adbfc1da65dbe0baa687277"
+      },
+      {
+        "files": [
+          "min-vs-phx-0022400873_003129.jpg",
+          "min-vs-phx-0022400873_003164.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "3ab35805f7921b93db0c5cd2f5760c81f5173ddef9e9cd06b98e48e67b2cfe9a"
+      },
+      {
+        "files": [
+          "nyk-vs-mia-0022400869_003607.jpg",
+          "nyk-vs-mia-0022400869_003620.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "29544d6d51ace2e8c5235523faa2b4d27ba425dc89dcf030cc14a254d6b7fd7c"
+      },
+      {
+        "files": [
+          "nyk-vs-mia-0022400869_003634.jpg",
+          "nyk-vs-mia-0022400869_003649.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "498b604b0de9d0dbf3dbe7dbac2e99caf558de876ea2a5367fe75c9e200d3d08"
+      },
+      {
+        "files": [
+          "phi-vs-uta-0022400433_004500.jpg",
+          "phi-vs-uta-0022400433_004502.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "5b2be3f25cafaf15fa390495e0191b49195b88581fdc6bc4b4ddb2ca564304dd"
+      },
+      {
+        "files": [
+          "phi-vs-uta-0022400433_004505.jpg",
+          "phi-vs-uta-0022400433_004574.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "43573862278a706752c6cbcdd20a17826111bba3822c5d9e8913fc3a25133444"
+      },
+      {
+        "files": [
+          "sac-vs-hou-0022400862_004900.jpg",
+          "sac-vs-hou-0022400862_004924.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "0467353542001379d0f83baf7ffb13976deacfd53ad48ccc07567c6157a91c23"
+      },
+      {
+        "files": [
+          "sac-vs-hou-0022400862_004975.jpg",
+          "sac-vs-hou-0022400862_004976.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "c92aab82ee132cd1e634f6cfd5cda0a749f651303dc2f446f369788f12dd3cc2"
+      }
+    ],
+    "candidate": [
+      {
+        "files": [
+          "bkn-vs-det-0022400861_000000.jpg",
+          "bkn-vs-det-0022400861_000002.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "75925e2053e9f140b3b45a40a1766a692b3581ff9ad0e715b8d54d4a39858e07"
+      },
+      {
+        "files": [
+          "bkn-vs-det-0022400861_000013.jpg",
+          "bkn-vs-det-0022400861_000024.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "47b3d214fe99b8c67522200d5bff7bf2d252e8a298f478132811d9c6488d9cad"
+      },
+      {
+        "files": [
+          "den-vs-por-0022400371_000903.jpg",
+          "den-vs-por-0022400371_000937.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "b764d3766249358b68471115788f873434d82692cea3ed1656a29c6f3a19e5f3"
+      },
+      {
+        "files": [
+          "den-vs-por-0022400371_000939.jpg",
+          "den-vs-por-0022400371_000962.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "c596e9d3a0bd76eb77c431774e25a643f43b4e02748fc010babc34ba2b0a405c"
+      },
+      {
+        "files": [
+          "mia-vs-det-0022401221_002425.jpg",
+          "mia-vs-det-0022401221_002451.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "51277dc35168b9abac28842a3b1120923d70f12d7121de701ab4581dd1e2a822"
+      },
+      {
+        "files": [
+          "mia-vs-det-0022401221_002464.jpg",
+          "mil-vs-okc-0062400001_002900.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "c602692ca3b7a7e3bf76a574cef6cb7b38b71aca2bac0f1bcd22329efd0a32fd"
+      },
+      {
+        "files": [
+          "mil-vs-okc-0062400001_002901.jpg",
+          "mil-vs-okc-0062400001_002924.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "44f2857caf0a87ac20afd304ad1a5db533d46ce2383984323df47a566341b1e4"
+      },
+      {
+        "files": [
+          "min-vs-den-0022400952_003004.jpg",
+          "min-vs-den-0022400952_003060.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "182d80e7ea8ae30bbf1f65272cb9407c8df68d6df418bf119312bde93e063798"
+      },
+      {
+        "files": [
+          "min-vs-den-0022400952_003083.jpg",
+          "min-vs-phx-0022400873_003128.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "29e37875725f65bd3d7e5d4bcf57d2496873f2f93adbfc1da65dbe0baa687277"
+      },
+      {
+        "files": [
+          "min-vs-phx-0022400873_003129.jpg",
+          "min-vs-phx-0022400873_003164.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "3ab35805f7921b93db0c5cd2f5760c81f5173ddef9e9cd06b98e48e67b2cfe9a"
+      },
+      {
+        "files": [
+          "nyk-vs-mia-0022400869_003607.jpg",
+          "nyk-vs-mia-0022400869_003620.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "29544d6d51ace2e8c5235523faa2b4d27ba425dc89dcf030cc14a254d6b7fd7c"
+      },
+      {
+        "files": [
+          "nyk-vs-mia-0022400869_003634.jpg",
+          "nyk-vs-mia-0022400869_003649.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "498b604b0de9d0dbf3dbe7dbac2e99caf558de876ea2a5367fe75c9e200d3d08"
+      },
+      {
+        "files": [
+          "phi-vs-uta-0022400433_004500.jpg",
+          "phi-vs-uta-0022400433_004502.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "5b2be3f25cafaf15fa390495e0191b49195b88581fdc6bc4b4ddb2ca564304dd"
+      },
+      {
+        "files": [
+          "phi-vs-uta-0022400433_004505.jpg",
+          "phi-vs-uta-0022400433_004574.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "43573862278a706752c6cbcdd20a17826111bba3822c5d9e8913fc3a25133444"
+      },
+      {
+        "files": [
+          "sac-vs-hou-0022400862_004900.jpg",
+          "sac-vs-hou-0022400862_004924.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "0467353542001379d0f83baf7ffb13976deacfd53ad48ccc07567c6157a91c23"
+      },
+      {
+        "files": [
+          "sac-vs-hou-0022400862_004975.jpg",
+          "sac-vs-hou-0022400862_004976.jpg"
+        ],
+        "shape": [
+          2,
+          3,
+          640,
+          640
+        ],
+        "tensor_sha256": "c92aab82ee132cd1e634f6cfd5cda0a749f651303dc2f446f369788f12dd3cc2"
+      }
+    ]
+  },
+  "identical_model_inputs": true,
+  "recipe_sha256": "0401b116d14ebbafab44393ed067564ed2246c38b40436e2b6f1ec484a2fc289",
+  "reporting_utility_sha256": "7dfdef243bc785ba22600f465c41a09f02e28605016bf685e13def03b8b806dc",
+  "training": {
+    "optimizer_steps": 96,
+    "head_nc": 2,
+    "accumulate": 1,
+    "threads": 4,
+    "changed_trainable_tensors": 151,
+    "elapsed_seconds": 176.93755080003757,
+    "checkpoint_sha256": "ca89d0fc323460300c2369ab7d81bd448c260f02a66dfac7891aa4b635779145",
+    "recipe_sha256": "0401b116d14ebbafab44393ed067564ed2246c38b40436e2b6f1ec484a2fc289",
+    "reserved_test_used": false,
+    "production_model_changed": false
+  },
+  "reserved_test_used": false,
+  "production_model_changed": false,
+  "scope": "Object boxes only, not shot outcomes; P/R at validator best-F1 operating point"
+}

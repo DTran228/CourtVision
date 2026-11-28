@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "run_id": "30054760-a89e-4659-a0bd-9faf25cf9630",
+  "video_sha256": "7687f52d154299bf8c772ee060d307feb2026ea568555e18a30696532a70d0d7",
+  "model_sha256": "dfe3534d51bb21024d1a400c37f0c1fbf0c8b96ea9a56a5f3cb5454813bfd641",
+  "code_sha256": "1b851ba92c3a823afcdb7e97148e4cb6c45fef24de7b605b4e2bddcc0e311a4e",
+  "config_sha256": "7d722584999fecaf3f81d8bd159a90321b6067e1bd1790a8870c46b14b6b43ed",
+  "settings": {
+    "confidence": 0.25,
+    "image_size": 704,
+    "tracker": "baseline",
+    "recovery": false
+  },
+  "device": "cpu",
+  "timebase": {
+    "fps": 23.976,
+    "width": 320,
+    "height": 240,
+    "frames": 146,
+    "duration_seconds": 6.089422756089423,
+    "source_start_seconds": 0.0,
+    "constant_frame_rate": true,
+    "zero_start": true,
+    "mapping": "decoded presentation timestamps; no transforms"
+  },
+  "events": [
+    {
+      "id": "1",
+      "scene_id": 0,
+      "start_seconds": 3.0864197530864197,
+      "contact_seconds": 3.0864197530864197,
+      "end_seconds": 3.795462128795462,
+      "outcome": "unknown",
+      "automatic_estimate": true,
+      "reason": "Ball or hoop observation missing beyond gap allowance.",
+      "uncertainty_reason": "Ball or hoop observation missing beyond gap allowance.",
+      "evidence": [
+        {
+          "frame": 74,
+          "timestamp_seconds": 3.0864197530864197,
+          "track_id": 2,
+          "ball_center": [
+            142.97500000000002,
+            21.305
+          ],
+          "hoop_bbox": [
+            99.34,
+            47.26,
+            117.88,
+            70.83
+          ],
+          "source": "model",
+          "x": 1.853559870550164,
+          "y": -1.3999460625674223,
+          "status": "observed",
+          "reference": "detections.jsonl#74"
+        },
+        {
+          "frame": 75,
+          "timestamp_seconds": 3.1281281281281283,
+          "track_id": 2,
+          "ball_center": [
+            139.54000000000002,
+            22.67
+          ],
+          "hoop_bbox": [
+            99.34,
+            47.22,
+            117.94,
+            70.89
+          ],
+          "source": "model",
+          "x": 1.6612903225806468,
+          "y": -1.3198924731182797,
+          "status": "observed",
+          "reference": "detections.jsonl#75"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "candidates": 1,
+    "makes": 0,
+    "misses": 0,
+    "unknown": 1,
+    "review_complete": false,
+    "fg_percent": null
+  },
+  "timings": {
+    "media_validation_seconds": 0.10816599999088794,
+    "model_initialization_seconds": 0.0399308999767527,
+    "decode_seconds": 0.14896939950995147,
+    "inference_seconds": 13.38622150052106,
+    "tracking_classification_seconds": 0.08545689977472648,
+    "artifact_write_seconds": 0.0127578005194664,
+    "encode_seconds": null,
+    "pipeline_seconds": 13.793746799987275
+  },
+  "scene_analysis": {
+    "method": "thumbnail_color_change_v1",
+    "status": "experimental",
+    "scene_count": 1,
+    "boundaries": [],
+    "note": "Heuristic hard cuts only; not complete segmentation, camera stabilization or replay deduplication."
+  }
+}

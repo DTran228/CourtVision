@@ -1,0 +1,14 @@
+{
+  "command": "python -m tools.checks",
+  "utc": "2026-11-27T21:46:21.259002+00:00",
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "tests_run": 97,
+  "failures": 1,
+  "errors": 3,
+  "skipped": 0,
+  "successful": false,
+  "elapsed_seconds": 9.705820100032724,
+  "pipeline_code_sha256": "1b851ba92c3a823afcdb7e97148e4cb6c45fef24de7b605b4e2bddcc0e311a4e",
+  "scope": "Offline unittest suite; no paid cloud or phone interaction"
+}
